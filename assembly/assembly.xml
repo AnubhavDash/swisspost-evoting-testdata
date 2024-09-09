@@ -15,11 +15,10 @@
             </includes>
             <excludes>
                 <exclude>.idea/**</exclude>
+                <exclude>assembly/**</exclude>
                 <exclude>jenkins/**</exclude>
-                <exclude>src/**</exclude>
                 <exclude>target/**</exclude>
                 <exclude>pom.xml</exclude>
-                <exclude>target/**</exclude>
             </excludes>
         </fileSet>
     </fileSets>
