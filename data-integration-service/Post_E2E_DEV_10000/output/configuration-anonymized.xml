@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2024-10-31T16:45:37.581+01:00</fileDate>
+    <fileDate>2024-11-08T15:06:14.759+01:00</fileDate>
     <voterTotal>10000</voterTotal>
   </header>
   <contest>
@@ -66,6 +66,7 @@
         </electionGroupDescriptionInfo>
       </electionGroupDescription>
       <electionGroupPosition>2</electionGroupPosition>
+      <abstentionAllowed>false</abstentionAllowed>
       <electionInformation>
         <election>
           <electionIdentification>nrw_test</electionIdentification>
@@ -2653,6 +2654,54 @@
               </candidateTextInfo>
             </candidateTextOnPosition>
           </candidatePosition>
+          <candidatePosition>
+            <candidateListIdentification>45364b88-caa2-375d-9d28-90ece22d18a9</candidateListIdentification>
+            <positionOnList>3</positionOnList>
+            <candidateReferenceOnPosition>10.02</candidateReferenceOnPosition>
+            <candidateIdentification>ff671047-7e0f-4198-974f-0041a55f1c70</candidateIdentification>
+            <candidateTextOnPosition>
+              <candidateTextInfo>
+                <language>de</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>fr</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>it</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>rm</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+            </candidateTextOnPosition>
+          </candidatePosition>
+          <candidatePosition>
+            <candidateListIdentification>8f1a8aa8-a7fb-349e-aadc-a326e95765b9</candidateListIdentification>
+            <positionOnList>4</positionOnList>
+            <candidateReferenceOnPosition>10.01</candidateReferenceOnPosition>
+            <candidateIdentification>e5b16bd6-815b-4e02-8e9e-04064a19b6d0</candidateIdentification>
+            <candidateTextOnPosition>
+              <candidateTextInfo>
+                <language>de</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>fr</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>it</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>rm</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+            </candidateTextOnPosition>
+          </candidatePosition>
           <displayListLine1>
             <displayLineInfo>
               <language>de</language>
@@ -3074,7 +3123,7 @@
           <variantBallot>
             <standardQuestion>
               <questionIdentification>16f99be5-0ce6-4a81-ae8b-1817ceecaebc</questionIdentification>
-              <questionPosition>2</questionPosition>
+              <questionPosition>1</questionPosition>
               <questionNumber>2a</questionNumber>
               <answerType>2</answerType>
               <ballotQuestion>
@@ -3166,7 +3215,7 @@
             </standardQuestion>
             <standardQuestion>
               <questionIdentification>b173aebb-7b2c-476a-97fa-c81d640e498a</questionIdentification>
-              <questionPosition>3</questionPosition>
+              <questionPosition>2</questionPosition>
               <questionNumber>2b</questionNumber>
               <answerType>2</answerType>
               <ballotQuestion>
@@ -3258,7 +3307,7 @@
             </standardQuestion>
             <tieBreakQuestion>
               <questionIdentification>1129f74b-1e49-4636-9731-84dba618bec6</questionIdentification>
-              <questionPosition>4</questionPosition>
+              <questionPosition>3</questionPosition>
               <questionNumber>2c</questionNumber>
               <answerType>4</answerType>
               <ballotQuestion>
@@ -3349,6 +3398,7 @@
             </tieBreakQuestion>
           </variantBallot>
         </ballot>
+        <abstentionAllowed>false</abstentionAllowed>
       </vote>
     </voteInformation>
   </contest>
@@ -123375,5 +123425,5 @@
       <voterType>SWISSRESIDENT</voterType>
     </voter>
   </register>
-  <signature>XILQl0Sbh4hu0rJwFnKgp7q022OVqwobbGtC2Qc5S3qHDX8ObUyGZbsV4Bn6dTZTO/xEF+HIbnWGKrpfSfytjiBqkPmnSLby8kkf8dkEZ8eTipblpHc7BOSQgWW60AMO6MuVz1INEy/v20Y6BkvXhZuqHxB+wOihcd9ly5tO5UR+seaLlvSD/GqgVLAoQVKXWcaKDjOw9sJ1zHkJeCgew/l+ww/owSNOPsMU1pVqH7YBDaQeL+ay852/u6Exfi/bWUUvEYZjYxIkEp8Bs8m20HBbEN4fCK7g3+vA+4GwHdsjNFgzZahhbxlKSxDq1QJh/nCSr74T6FACiJo3/KPoCVsTUdNLOwkEbIRKQERo/4HJ4ipBS4OiEio27oUDsf1SAtbTH/HfECGVscvKpGynRiLfMpSGTAveNm+KXpcok7CBMa1neM2kMlzXdmoIUK2eU8alqcF5X29Olv2LZrOkweG55fjqlSwnXApVGYy7JFZhOrts2UNF3b91w1UUbqdD</signature>
+  <signature>BF939GnGXObEvo6wdvVRZenBH4qbMPJpvcQ38X8V/O1f3+Bnv5Z24cL6MpC/gjREwYm5lWdTzKMV/awRD662er8HxfT1W+Tib01NS+vgT1H06v6kbwQaM3hwhBHCUFH5kDAbL9haUDrOrEmHSSLbNgBWi9iEIikE9b5PCWZcdEb2Ix+mTPxpBprt4EmcU5eHpTUg0ux9nwcOZW15pxoRsyzb7XNEWXNyXcwZQrqsIjSYDsGwlrKgag9UVPfRAvb82oFer72EfsC5VUuTNbv2TvNWf6YBX4pInOX8c21KWRMA+dfB304dMk6etMy9DeozM6eS7jnTVMWs4mLWE/MDGTE5isAtE+HGY6rJ39kX8nNO4ldC1EQv1HJoBz6EFz7ZBuhD5ZkkcNorNARq65qc/q+a4WmwFQgFPw4Kv0gJYhQF6hQiTyyt5kH+6RFdsDiS6BHS5ggUD5vaMmwMYGWv6TXktAThwiXOAtuTwh1X2WIXPydgwZMGwDgRl3crW7HA</signature>
 </configuration>

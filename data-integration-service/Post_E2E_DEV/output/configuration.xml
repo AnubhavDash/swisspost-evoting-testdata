@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2024-10-31T15:53:40.698+01:00</fileDate>
+    <fileDate>2024-11-08T15:03:16.474+01:00</fileDate>
     <voterTotal>43</voterTotal>
   </header>
   <contest>
@@ -66,6 +66,7 @@
         </electionGroupDescriptionInfo>
       </electionGroupDescription>
       <electionGroupPosition>2</electionGroupPosition>
+      <abstentionAllowed>false</abstentionAllowed>
       <electionInformation>
         <election>
           <electionIdentification>nrw_test</electionIdentification>
@@ -2980,6 +2981,7 @@
         </electionGroupDescriptionInfo>
       </electionGroupDescription>
       <electionGroupPosition>3</electionGroupPosition>
+      <abstentionAllowed>false</abstentionAllowed>
       <electionInformation>
         <election>
           <electionIdentification>majorz_test</electionIdentification>
@@ -3493,7 +3495,7 @@
           <variantBallot>
             <standardQuestion>
               <questionIdentification>16f99be5-0ce6-4a81-ae8b-1817ceecaebc</questionIdentification>
-              <questionPosition>2</questionPosition>
+              <questionPosition>1</questionPosition>
               <questionNumber>2a</questionNumber>
               <answerType>2</answerType>
               <ballotQuestion>
@@ -3585,7 +3587,7 @@
             </standardQuestion>
             <standardQuestion>
               <questionIdentification>b173aebb-7b2c-476a-97fa-c81d640e498a</questionIdentification>
-              <questionPosition>3</questionPosition>
+              <questionPosition>2</questionPosition>
               <questionNumber>2b</questionNumber>
               <answerType>2</answerType>
               <ballotQuestion>
@@ -3677,7 +3679,7 @@
             </standardQuestion>
             <tieBreakQuestion>
               <questionIdentification>1129f74b-1e49-4636-9731-84dba618bec6</questionIdentification>
-              <questionPosition>4</questionPosition>
+              <questionPosition>3</questionPosition>
               <questionNumber>2c</questionNumber>
               <answerType>4</answerType>
               <ballotQuestion>
@@ -3768,6 +3770,7 @@
             </tieBreakQuestion>
           </variantBallot>
         </ballot>
+        <abstentionAllowed>false</abstentionAllowed>
       </vote>
     </voteInformation>
   </contest>
@@ -5453,5 +5456,5 @@
       </person>
     </voter>
   </register>
-  <signature>ORDPBFqx1W3NlUW2ghhf6+e9V0okB4roLxxXrUbVmzr5dkgBG3O/1c5gEOCSqNyOXvJ+aihigSQS24fiiZvCqzBjohljrZ1QqpD/ipdR4C3rQsOgByn94sIOzI0Q/fkkTdPq1jmOR9MI6+fkh2/bdTJuChSLiHZFJicKjX4VAN3xCZ+s5Q8/HiOXJ3EwoMcWBTIl9axb9xuv0J9d+tCDbc/lSFmGxX2EFxk/aOCTcw1VME/LwEaW4PwbQGMPK6VK3Gad3mMSYQmZdTflNcQj/qZOrNurrHHn46poiKPgxpi1Yqw18rJwR5JKNgLbq19lutLZMHSxcOWXTfHIATVYYxVYu5dMMk8CN65cM6VdxQ0yIUMzxvux5UWGwFS+scFCsw4LAgBkq+tPO/aY9IT1j+q8Iehi3MsRFTnKhF+UFbiCDc8NNzijpUnC4i+od0s68/x3ylW7KbPtwB7XS/934PRmSUVlACpR6ezeF5VNjKU9uMLC35YAruUCkCSFZOuw</signature>
+  <signature>SVvLJ/ngbBGmx12oo25LK/FLIPFY2ai4TF7Q6Uxdge+9K2W05B0HSP7KGiHnhLkoOJeZCq6LwWMJmfeq8WDbI44UK80uGocQHHKl1qEXBhgBbOBFTdkoVF6F5U8zcEiqVrW0t+3OYAbRIDJgkONj/oJuT6xjifmT0CB4v/9Pyxjpt7VBhNN93iH6YIA+YvNVR6ivznO2kJmE7KHP0IDW4Gcvj+0k3rKRhW9ZtfeZRoRQaVfwvKF0yvsb1axClPR+XJeKV24wQaFrX2rA8r5e0jas1Q91JHmBn/ddDU8N1nzzkXM4iJp2FMrOqE5p67LlrcvrGrjaJafMY/wMZXbX5SKrpE9iDZSYTRKfj32MHl4Hwz6FCVGZcm22G50O8s3ccbex0gm3T/Hjk35gBEaJ0dpr8fayxDa8uxK0rYOwFUltBfMfz4MLlgWYAOYLxFu862aLFfbmGBXZZXprtHw82uKDOiwy7wi1grtuwfY3EBQ64bFMohBB15KtWh+wYXfj</signature>
 </configuration>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2024-10-31T16:45:08.162+01:00</fileDate>
+    <fileDate>2024-11-08T15:04:58.733+01:00</fileDate>
     <voterTotal>1000</voterTotal>
   </header>
   <contest>
@@ -66,6 +66,7 @@
         </electionGroupDescriptionInfo>
       </electionGroupDescription>
       <electionGroupPosition>2</electionGroupPosition>
+      <abstentionAllowed>false</abstentionAllowed>
       <electionInformation>
         <election>
           <electionIdentification>nrw_test</electionIdentification>
@@ -2653,6 +2654,54 @@
               </candidateTextInfo>
             </candidateTextOnPosition>
           </candidatePosition>
+          <candidatePosition>
+            <candidateListIdentification>45364b88-caa2-375d-9d28-90ece22d18a9</candidateListIdentification>
+            <positionOnList>3</positionOnList>
+            <candidateReferenceOnPosition>10.02</candidateReferenceOnPosition>
+            <candidateIdentification>ff671047-7e0f-4198-974f-0041a55f1c70</candidateIdentification>
+            <candidateTextOnPosition>
+              <candidateTextInfo>
+                <language>de</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>fr</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>it</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>rm</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+            </candidateTextOnPosition>
+          </candidatePosition>
+          <candidatePosition>
+            <candidateListIdentification>8f1a8aa8-a7fb-349e-aadc-a326e95765b9</candidateListIdentification>
+            <positionOnList>4</positionOnList>
+            <candidateReferenceOnPosition>10.01</candidateReferenceOnPosition>
+            <candidateIdentification>e5b16bd6-815b-4e02-8e9e-04064a19b6d0</candidateIdentification>
+            <candidateTextOnPosition>
+              <candidateTextInfo>
+                <language>de</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>fr</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>it</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>rm</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+            </candidateTextOnPosition>
+          </candidatePosition>
           <displayListLine1>
             <displayLineInfo>
               <language>de</language>
@@ -2932,6 +2981,7 @@
         </electionGroupDescriptionInfo>
       </electionGroupDescription>
       <electionGroupPosition>3</electionGroupPosition>
+      <abstentionAllowed>false</abstentionAllowed>
       <electionInformation>
         <election>
           <electionIdentification>majorz_test</electionIdentification>
@@ -3445,7 +3495,7 @@
           <variantBallot>
             <standardQuestion>
               <questionIdentification>16f99be5-0ce6-4a81-ae8b-1817ceecaebc</questionIdentification>
-              <questionPosition>2</questionPosition>
+              <questionPosition>1</questionPosition>
               <questionNumber>2a</questionNumber>
               <answerType>2</answerType>
               <ballotQuestion>
@@ -3537,7 +3587,7 @@
             </standardQuestion>
             <standardQuestion>
               <questionIdentification>b173aebb-7b2c-476a-97fa-c81d640e498a</questionIdentification>
-              <questionPosition>3</questionPosition>
+              <questionPosition>2</questionPosition>
               <questionNumber>2b</questionNumber>
               <answerType>2</answerType>
               <ballotQuestion>
@@ -3629,7 +3679,7 @@
             </standardQuestion>
             <tieBreakQuestion>
               <questionIdentification>1129f74b-1e49-4636-9731-84dba618bec6</questionIdentification>
-              <questionPosition>4</questionPosition>
+              <questionPosition>3</questionPosition>
               <questionNumber>2c</questionNumber>
               <answerType>4</answerType>
               <ballotQuestion>
@@ -3720,6 +3770,7 @@
             </tieBreakQuestion>
           </variantBallot>
         </ballot>
+        <abstentionAllowed>false</abstentionAllowed>
       </vote>
     </voteInformation>
   </contest>
@@ -15814,5 +15865,5 @@
       <voterType>SWISSABROAD</voterType>
     </voter>
   </register>
-  <signature>FlyQpLwLB8Q/h5Ff9XcwZs0j4RkzShqa6O6PQtS0DuF+fBAiTFLYYPa8BYQJmtn2SkalBNjHbY9HI5fouQq0V6OD1csJ4HIow4rrZSKrOzbft0XFCRYTNcaG5CVEmzfXjfAa/adhmBug7lgs3elaznP+aYPrVCbjJT/Qkdwg/xh5eoF1jU/Qots3mEvMw10SXTUQ1SW9Br/l28j+MQwF3vyTfojAEV39ByGa99BjO6rZotZ0GfA/7KIVRgHUecHLPD8S2sGpozLcHGG0+pYWl1x+iQt4ztN0ScPtzm2AThqEJZ163fic8VUDn9wFZy9sR5INsulwBhO24ic32mOreSViZ2iSQjmqvQs/iHt8YeYB3OrojRj71Yw/1TEYX9o/U/14zMeHFHccAtc+mlhH/1XvMdNp+gj/uaeDHGZzCNVMxdErxudP7kqzEYc+AQpUbiAswEDpBDXtwjnT2ecC87AqIHGhImxI821T6v7CRP/uJ2DF8+eezKGdIX0l+ZXa</signature>
+  <signature>jJlTWPKnfXcCYajNxUb4kipt+8qNJ/Rv+JmDE8IEISngtB/Nj09s8mLW9axQtx2G+/JipmlQkJwjOVLZpYmyRtn0E4Gd30orFNZuqEt6ZlydcQJiHWAJeOl28bhJreacHYluvNX7ezJChTaVQJNBuey2b/ltkppvW3qH/Sf6gpoeXkdH97+eny3H/6z8iDN7zAdhqKtvh/t9R0/RTWCDMUHUQ+B/+SqKApebAcq2RaVY8Hfc9ukEn6gY632JyIqoctrN9Zkk9xr1H23x8zJwnccz8ew/pELQqDAcpe02d+7pR8rtoOFJB6kMUtaglfq+Wffvurpf1zSapKg8JP9RAMSsGYXcObUeRFGKWF4VCzp0JuRE1NlBlIsVFwB8WGfaSRZkcLZAdw+qOKPG+QVs0iuBCXxcmK2HfA3FPExUOxW74j6TgfzxeVxFxStctMfg9lTHr4Z8/fv8JXBaZ5kAIIeCP/emE5NmUwCtbcmL2gAiv2sE4fTZV3q/2431TbK5</signature>
 </configuration>
