@@ -1,0 +1,6 @@
+﻿voterId;name;address;municipality;countryCode;blank1;municipalityId;birthdate;votingCardId;status;modification
+"200001";"Nachname 1 Testurne 2 Voll";"Strasse 2";"1111 Testingen";"AM";"";"1111";"1944-06-01";"6717592A0C843DEFB4D2A0A13ECA37FA";"";""
+"200002";"Nachname 2 Testurne 2 Voll";"Strasse 2";"1111 Testingen";"AM";"";"1111";"1944-06-01";"669898AF2DAF65A83DD9D5A13ECA37FA";"";""
+"200003";"Nachname 3 Testurne 2 Voll";"Strasse 3";"1111 Testingen";"AM";"";"1111";"1944-06-01";"A1347025966DF07EB6DA13A13ECA37FA";"";""
+"200004";"Nachname 4 Testurne 2 Voll";"Strasse 4";"1111 Testingen";"AM";"";"1111";"1944-06-01";"689E81F1318DC46EC35228A13ECA37FA";"";""
+"200005";"Nachname 5 Testurne 2 Voll";"Strasse 5";"1111 Testingen";"AM";"";"1111";"1944-06-01";"0839462999EBF81A6C3E2CA13ECA37FA";"";""
