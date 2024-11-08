@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2024-10-31T16:45:08.162+01:00</fileDate>
+    <fileDate>2024-11-08T15:04:58.733+01:00</fileDate>
     <voterTotal>1000</voterTotal>
   </header>
   <contest>
@@ -66,6 +66,7 @@
         </electionGroupDescriptionInfo>
       </electionGroupDescription>
       <electionGroupPosition>2</electionGroupPosition>
+      <abstentionAllowed>false</abstentionAllowed>
       <electionInformation>
         <election>
           <electionIdentification>nrw_test</electionIdentification>
@@ -2653,6 +2654,54 @@
               </candidateTextInfo>
             </candidateTextOnPosition>
           </candidatePosition>
+          <candidatePosition>
+            <candidateListIdentification>45364b88-caa2-375d-9d28-90ece22d18a9</candidateListIdentification>
+            <positionOnList>3</positionOnList>
+            <candidateReferenceOnPosition>10.02</candidateReferenceOnPosition>
+            <candidateIdentification>ff671047-7e0f-4198-974f-0041a55f1c70</candidateIdentification>
+            <candidateTextOnPosition>
+              <candidateTextInfo>
+                <language>de</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>fr</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>it</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>rm</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+            </candidateTextOnPosition>
+          </candidatePosition>
+          <candidatePosition>
+            <candidateListIdentification>8f1a8aa8-a7fb-349e-aadc-a326e95765b9</candidateListIdentification>
+            <positionOnList>4</positionOnList>
+            <candidateReferenceOnPosition>10.01</candidateReferenceOnPosition>
+            <candidateIdentification>e5b16bd6-815b-4e02-8e9e-04064a19b6d0</candidateIdentification>
+            <candidateTextOnPosition>
+              <candidateTextInfo>
+                <language>de</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>fr</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>it</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+              <candidateTextInfo>
+                <language>rm</language>
+                <candidateText>01.01.1975, ?</candidateText>
+              </candidateTextInfo>
+            </candidateTextOnPosition>
+          </candidatePosition>
           <displayListLine1>
             <displayLineInfo>
               <language>de</language>
@@ -2932,6 +2981,7 @@
         </electionGroupDescriptionInfo>
       </electionGroupDescription>
       <electionGroupPosition>3</electionGroupPosition>
+      <abstentionAllowed>false</abstentionAllowed>
       <electionInformation>
         <election>
           <electionIdentification>majorz_test</electionIdentification>
@@ -3445,7 +3495,7 @@
           <variantBallot>
             <standardQuestion>
               <questionIdentification>16f99be5-0ce6-4a81-ae8b-1817ceecaebc</questionIdentification>
-              <questionPosition>2</questionPosition>
+              <questionPosition>1</questionPosition>
               <questionNumber>2a</questionNumber>
               <answerType>2</answerType>
               <ballotQuestion>
@@ -3537,7 +3587,7 @@
             </standardQuestion>
             <standardQuestion>
               <questionIdentification>b173aebb-7b2c-476a-97fa-c81d640e498a</questionIdentification>
-              <questionPosition>3</questionPosition>
+              <questionPosition>2</questionPosition>
               <questionNumber>2b</questionNumber>
               <answerType>2</answerType>
               <ballotQuestion>
@@ -3629,7 +3679,7 @@
             </standardQuestion>
             <tieBreakQuestion>
               <questionIdentification>1129f74b-1e49-4636-9731-84dba618bec6</questionIdentification>
-              <questionPosition>4</questionPosition>
+              <questionPosition>3</questionPosition>
               <questionNumber>2c</questionNumber>
               <answerType>4</answerType>
               <ballotQuestion>
@@ -3720,6 +3770,7 @@
             </tieBreakQuestion>
           </variantBallot>
         </ballot>
+        <abstentionAllowed>false</abstentionAllowed>
       </vote>
     </voteInformation>
   </contest>
@@ -40814,5 +40865,5 @@
       </person>
     </voter>
   </register>
-  <signature>NOdmnbem4nhLMFOhoQ5spF+HtynQNXunTm6FGTOMC/3fqVxtzdY0eW4qVVxlaIlPGTqMo0JvNQFIWqZ0e9wGPD6Ei7eVCGmGiOocXulXkDReDesFkTZfLTAj46p2Sot713DYQq4wCdNRuE/F1ewo/mu4BtSDu1vJJr66AxXLYjzPvPxTsS5+f+qfU7yd2IhABeOuvfw6yXnvsn00OR3wxK/UK6K/sG8z+92tM8krsobbLJoS6xPffKMqFo7Reo7xf7eP9wFtbaC0nKdcq+xECBu16y4IeN4MtrtCl5/5PohQKdvGUmXpJGVhqU3AmWL24lSEl+6RRfxE/qYbeVD8Izq0QiqfrB0SEuIC/cDIvqxPUiJ1GcViRTr2Z/SMb89Vakqppv02GidUwHO6vuAH5Nodm9e5t9ws83/brAIvBZxRxLtqK+9F3f8X897BLWYoaU6VvvsSNxkmx4yoe3wtf5TrB0Kwu9QPlR74eslfZuiogKgTaFMix90ZKh/Ees4L</signature>
+  <signature>Kdx+bKSESPjcpxTdYUVGo8nkuPjKiEGQrwLx7C0jHOa6YMuxjBmMFDy/yQZ8uBLUl0suUUstqRJpMVzWrAtZePFHQgxx8WCydvwHfyBu+E5fTLA7kYwSoozY7Qz64bHw5CPp8aarsrUlJ0sbArEgr0rz7gIPM9ut8KzArBizO6Hstg5Z7i1DFGUcz/d+/hl5pJLsus1m88JEfsZv+1GhJ0E2UfepfQ8qX6i/qFl23I6+qA6ISpM9nBycO82Q/mq/Za2hEfHfTb/mAFJMdcq1gGglb06cgRu59QxPp5Gdrarf58sRdlQy1BzhNqLauJJD0NJ1SEDjTb40tLJsDd5H8YlygymPrlXRFyAc6fJRBNQ5URwNIgyB6tEWq0+ymY8Bp6Ij4NOTecPPlqo3RLWKI9/DU3EPqrRNCBn0OBX4AzrXiNBEGm6KFmPfuAJz7y2H8Nm5ZgRHv4mr3qZ0KwGdEfRVbn8xSkftO2JGWxYD665ZTvSRmq8TZsAu3nr/4NSN</signature>
 </configuration>
