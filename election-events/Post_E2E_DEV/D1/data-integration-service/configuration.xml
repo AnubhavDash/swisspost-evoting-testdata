@@ -1,7 +1,4 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<!--
-  ~ (c) Copyright 2024 Swiss Post Ltd.
-  -->
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
     <fileDate>2024-11-08T15:03:16.474+01:00</fileDate>
