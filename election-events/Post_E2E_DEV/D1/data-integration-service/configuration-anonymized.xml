@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2025-02-19T10:23:36</fileDate>
+    <fileDate>2025-02-19T14:28:35</fileDate>
     <voterTotal>43</voterTotal>
   </header>
   <contest>
@@ -4389,5 +4389,5 @@
       <voterType>SWISSABROAD</voterType>
     </voter>
   </register>
-  <signature>EmEVxq+LDnDfA7YruDB690+tPEIAtzFprmml7ZNzZx0UZv61b9XXnkbJ/Vm2c5Kv3vmzKQMmYcJfghJrbeym775VSZIGNklgWN3oL05NYBeRLQ7ZkBpTIz7wAHi3153rS7NUcEmluTl5t5BgvgZ7+cMKBfjAmC76vB8iWLwuHkSOxWKqPcL/4B3bgZsUReO1yPNmwIJ0PRpMeGSLXgHvA66XFpahm1eEyQQvedH0QO2wKvjsY0FD2tdTZ+RyuY0Au6U4qJT6nY6v6U6xY2h/1mqrwP7SIqjnkc6qSfl/g4IXq/SkJ5PP6z04XGS6/gtYlhjafgE7JaFSKLMcCgbPtiXn9r/vqEwTvdJ4lS7VVUMMsfgE/IQCNZvrp6eTIf0B7tIb7YGq3gy/zt+bMywPvRiR6DtXz5eXzWfX3XCBg+XhRMyyXn0DUiXWGMK6Ty9et9o20ZvMgTWlLiefgcFMXWN166CpdAShL9utuwMionRWwCJ6RFEPuAGnJlTrIT2D</signature>
+  <signature>MTEo4cyZDfgracq+zHunIQut9wx5zWIEgiNEBiKh39ASF8r4oWinric3s7yzEUfolLoqfgUoBTRFvTc/2r2/3qGJsCDZVIUNLEtClZ8IStzXZAr0ElHZsaz0HfeVY2fMsgvbsZyvGT2zFYkM8U3NkXcOCpLn37lBHGsZKAy9D+T37KsdU1o1TyL41zYr8oIpp8Xi9ZdA0rMuzYiFrX99WBTB4OPmUnraeeoammIgSr9qlUr7HKTuIQPqE95nJEai5bfWtu3x9jAINXJQZcH9kDrH4GTghvjn3XaHJRfDcOC5MRbghi2gZkgY03209838GlybpWghuKGLyuHfWxEMft7tCqLR2SOBiCIJe3+zso7c4O9d3PRFE49e6MpPdg0tR7VM6I/W1sNHvRBEkSUzziYL49UQQfKjwcgv7Fv7nktdxODVdPMvoT8qWdoInLs8049Nzn2fTh9lCY7wr43o33bm7N/Zjv4Wjmcip2M/roSeFs9xzZsz0XbjhtgV6qtO</signature>
 </configuration>
