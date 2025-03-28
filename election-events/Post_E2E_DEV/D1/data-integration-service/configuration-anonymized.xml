@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <configuration xmlns="http://www.evoting.ch/xmlns/config/7">
   <header>
-    <fileDate>2025-01-29T09:06:33</fileDate>
+    <fileDate>2025-02-19T14:28:35</fileDate>
     <voterTotal>43</voterTotal>
   </header>
   <contest>
@@ -3405,6 +3405,7 @@
               <answerIdentification>3aa38c9e-6e93-3159-91e1-c3da90681572</answerIdentification>
               <answerPosition>1</answerPosition>
               <standardAnswerType>YES</standardAnswerType>
+              <hiddenAnswer>false</hiddenAnswer>
               <answerInfo>
                 <language>de</language>
                 <answer>Ja</answer>
@@ -3426,6 +3427,7 @@
               <answerIdentification>16ac94e3-0c72-3570-9df9-050ebb18a9cc</answerIdentification>
               <answerPosition>2</answerPosition>
               <standardAnswerType>NO</standardAnswerType>
+              <hiddenAnswer>false</hiddenAnswer>
               <answerInfo>
                 <language>de</language>
                 <answer>Nein</answer>
@@ -3524,6 +3526,7 @@
                 <answerIdentification>d7a1b387-a90c-31ca-bfc2-ad038a1d9816</answerIdentification>
                 <answerPosition>1</answerPosition>
                 <standardAnswerType>YES</standardAnswerType>
+                <hiddenAnswer>false</hiddenAnswer>
                 <answerInfo>
                   <language>de</language>
                   <answer>Ja</answer>
@@ -3545,6 +3548,7 @@
                 <answerIdentification>e9da718b-469e-35d4-8d7d-d6329621e755</answerIdentification>
                 <answerPosition>2</answerPosition>
                 <standardAnswerType>NO</standardAnswerType>
+                <hiddenAnswer>false</hiddenAnswer>
                 <answerInfo>
                   <language>de</language>
                   <answer>Nein</answer>
@@ -3616,6 +3620,7 @@
                 <answerIdentification>d0f886b7-03a8-3d8a-9e7d-4c9bfa02ddc6</answerIdentification>
                 <answerPosition>1</answerPosition>
                 <standardAnswerType>YES</standardAnswerType>
+                <hiddenAnswer>false</hiddenAnswer>
                 <answerInfo>
                   <language>de</language>
                   <answer>Ja</answer>
@@ -3637,6 +3642,7 @@
                 <answerIdentification>562a2034-f9a8-3783-abf5-624ec5ac08be</answerIdentification>
                 <answerPosition>2</answerPosition>
                 <standardAnswerType>NO</standardAnswerType>
+                <hiddenAnswer>false</hiddenAnswer>
                 <answerInfo>
                   <language>de</language>
                   <answer>Nein</answer>
@@ -3708,6 +3714,7 @@
                 <answerIdentification>65113930-4472-3aac-9cfd-162f501c78f5</answerIdentification>
                 <answerPosition>1</answerPosition>
                 <standardQuestionReference>16f99be5-0ce6-4a81-ae8b-1817ceecaebc</standardQuestionReference>
+                <hiddenAnswer>false</hiddenAnswer>
                 <answerInfo>
                   <language>de</language>
                   <answer>Initiative</answer>
@@ -3729,6 +3736,7 @@
                 <answerIdentification>b4277282-00aa-3ccb-bdf2-4703ba2724e4</answerIdentification>
                 <answerPosition>2</answerPosition>
                 <standardQuestionReference>b173aebb-7b2c-476a-97fa-c81d640e498a</standardQuestionReference>
+                <hiddenAnswer>false</hiddenAnswer>
                 <answerInfo>
                   <language>de</language>
                   <answer>Gegenentwurf</answer>
@@ -4381,5 +4389,5 @@
       <voterType>SWISSABROAD</voterType>
     </voter>
   </register>
-  <signature>MLO17ue4cwHm4QXbVfNMDEX9IPFcGcbX6vkeBAGeTvyluXMbkWKgnIg1ytrscTJle1Sv6peNfax8TZ0oIoS08JFcrmYklM4WpEXbcIT79ZLlSB+jvShfya4SH6cQZ01MyCl7ah464fe5XIIb8YGYG29OdjBvPAsFyaI70+5fZTyEQ07A8cnV/j1u720tSXiUQTpw61DHOAQTzCcRTsgIn0l3eaECDTJdtJznDqEIKoup9v+w02GRDigDH8lwSk6TCvjaL2NjRaye7l1cSimehO1HsaQLLSxC4UqB+gvZ0Lfu48NLdYkaI8mW0+q0B4C7j0ul1aiTVKR82EI91EAluhsf5aZQNYuU2Hwom7o9tKVVxVeE1RUy75ed3cpnT6uLB08wgWgL4QQasIC+hH1J2Wx0gXF+MYJrYltHbjqH97ow7zQ/wzY4e3As1/raTL8AK0o3ydcMDj8ermNHE8BJSagKSqLLhRtnX3yzaEJG1wyv5Rb9SD5c5hVDpf0dd0HD</signature>
+  <signature>MTEo4cyZDfgracq+zHunIQut9wx5zWIEgiNEBiKh39ASF8r4oWinric3s7yzEUfolLoqfgUoBTRFvTc/2r2/3qGJsCDZVIUNLEtClZ8IStzXZAr0ElHZsaz0HfeVY2fMsgvbsZyvGT2zFYkM8U3NkXcOCpLn37lBHGsZKAy9D+T37KsdU1o1TyL41zYr8oIpp8Xi9ZdA0rMuzYiFrX99WBTB4OPmUnraeeoammIgSr9qlUr7HKTuIQPqE95nJEai5bfWtu3x9jAINXJQZcH9kDrH4GTghvjn3XaHJRfDcOC5MRbghi2gZkgY03209838GlybpWghuKGLyuHfWxEMft7tCqLR2SOBiCIJe3+zso7c4O9d3PRFE49e6MpPdg0tR7VM6I/W1sNHvRBEkSUzziYL49UQQfKjwcgv7Fv7nktdxODVdPMvoT8qWdoInLs8049Nzn2fTh9lCY7wr43o33bm7N/Zjv4Wjmcip2M/roSeFs9xzZsz0XbjhtgV6qtO</signature>
 </configuration>
