@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/7" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2025-12-05T11:23:30</config:fileDate>
+    <config:fileDate>2025-05-09T11:59:55</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -2284,19 +2284,17 @@
           <config:municipalityName>Testingen</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 1 Leer</config:firstName>
-            <config:lastName>Nachname 1</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>1</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AM</config:countryIdISO2>
-            <config:countryNameShort>Armenia</config:countryNameShort>
-            <config:frankingArea>OVERSEA</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 1 Leer</config:firstName>
+          <config:lastName>Nachname 1</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>1</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AM</config:country>
+          <config:countryNameShort>Armenia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>OVERSEA</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2323,19 +2321,17 @@
           <config:municipalityName>Testingen</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 2 Voll</config:firstName>
-            <config:lastName>Nachname 1</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>2</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AM</config:countryIdISO2>
-            <config:countryNameShort>Armenia</config:countryNameShort>
-            <config:frankingArea>SWITZERLAND</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 2 Voll</config:firstName>
+          <config:lastName>Nachname 1</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>2</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AM</config:country>
+          <config:countryNameShort>Armenia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>SWITZERLAND</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2362,19 +2358,17 @@
           <config:municipalityName>Testingen</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 2 Voll</config:firstName>
-            <config:lastName>Nachname 2</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>2</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AM</config:countryIdISO2>
-            <config:countryNameShort>Armenia</config:countryNameShort>
-            <config:frankingArea>SWITZERLAND</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 2 Voll</config:firstName>
+          <config:lastName>Nachname 2</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>2</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AM</config:country>
+          <config:countryNameShort>Armenia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>SWITZERLAND</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2401,19 +2395,17 @@
           <config:municipalityName>Testingen</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 2 Voll</config:firstName>
-            <config:lastName>Nachname 3</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>3</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AM</config:countryIdISO2>
-            <config:countryNameShort>Armenia</config:countryNameShort>
-            <config:frankingArea>SWITZERLAND</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 2 Voll</config:firstName>
+          <config:lastName>Nachname 3</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>3</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AM</config:country>
+          <config:countryNameShort>Armenia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>SWITZERLAND</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2440,19 +2432,17 @@
           <config:municipalityName>Testingen</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 2 Voll</config:firstName>
-            <config:lastName>Nachname 4</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>4</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AM</config:countryIdISO2>
-            <config:countryNameShort>Armenia</config:countryNameShort>
-            <config:frankingArea>SWITZERLAND</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 2 Voll</config:firstName>
+          <config:lastName>Nachname 4</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>4</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AM</config:country>
+          <config:countryNameShort>Armenia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>SWITZERLAND</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2479,19 +2469,17 @@
           <config:municipalityName>Testingen</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 2 Voll</config:firstName>
-            <config:lastName>Nachname 5</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>5</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AM</config:countryIdISO2>
-            <config:countryNameShort>Armenia</config:countryNameShort>
-            <config:frankingArea>SWITZERLAND</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 2 Voll</config:firstName>
+          <config:lastName>Nachname 5</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>5</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AM</config:country>
+          <config:countryNameShort>Armenia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>SWITZERLAND</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2518,19 +2506,17 @@
           <config:municipalityName>Testhagen</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 3 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 1</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>1</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>SWITZERLAND</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 3 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 1</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>1</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>SWITZERLAND</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2557,19 +2543,17 @@
           <config:municipalityName>Testhagen</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 3 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 2</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>2</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>SWITZERLAND</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 3 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 2</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>2</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>SWITZERLAND</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2596,19 +2580,17 @@
           <config:municipalityName>Testhagen</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 3 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 3</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>3</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>SWITZERLAND</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 3 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 3</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>3</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>SWITZERLAND</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2635,19 +2617,17 @@
           <config:municipalityName>Testhagen</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 3 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 4</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>4</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>SWITZERLAND</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 3 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 4</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>4</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>SWITZERLAND</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2674,19 +2654,17 @@
           <config:municipalityName>Testhagen</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 3 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 5</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>5</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>SWITZERLAND</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 3 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 5</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>5</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>SWITZERLAND</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2713,19 +2691,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 1</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>11</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 1</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>11</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2752,19 +2728,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 2</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>12</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 2</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>12</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2791,19 +2765,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 3</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>13</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 3</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>13</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2830,19 +2802,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 4</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>14</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 4</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>14</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2869,19 +2839,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 5</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>15</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 5</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>15</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2908,19 +2876,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 6</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>16</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 6</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>16</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2947,19 +2913,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 7</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>17</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 7</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>17</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -2986,19 +2950,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 8</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>18</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 8</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>18</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3025,19 +2987,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 9</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>19</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 9</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>19</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3064,19 +3024,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 10</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>20</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 10</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>20</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>AD</config:country>
+          <config:countryNameShort>Andorra</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3103,19 +3061,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 11</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>1</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 11</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>1</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3142,19 +3098,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 12</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>2</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 12</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>2</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3181,19 +3135,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 13</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>3</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 13</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>3</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3220,19 +3172,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 14</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>4</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 14</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>4</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3259,19 +3209,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 15</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>5</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 15</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>5</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3298,19 +3246,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 16</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>6</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 16</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>6</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3337,19 +3283,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 17</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>7</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 17</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>7</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3376,19 +3320,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 18</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>8</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 18</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>8</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3415,19 +3357,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 19</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>9</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 19</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>9</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3454,19 +3394,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 20</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>10</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 20</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>10</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3493,19 +3431,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 21</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>11</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 21</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>11</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3532,19 +3468,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 22</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>12</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 22</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>12</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3571,19 +3505,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 23</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>13</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 23</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>13</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3610,19 +3542,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 24</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>14</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 24</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>14</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3649,19 +3579,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 25</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>15</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 25</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>15</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3688,19 +3616,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 26</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>16</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 26</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>16</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3727,19 +3653,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 27</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>17</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 27</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>17</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3766,19 +3690,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 28</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>18</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 28</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>18</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3805,19 +3727,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 29</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>19</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 29</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>19</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3844,19 +3764,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 30</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>20</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
-            <config:frankingArea>EUROPE</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 30</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>20</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>BY</config:country>
+          <config:countryNameShort>Belorussia</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>EUROPE</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3883,19 +3801,17 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>2</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 31</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>1</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>DZ</config:countryIdISO2>
-            <config:countryNameShort>Algeria</config:countryNameShort>
-            <config:frankingArea>OVERSEA</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>2</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 31</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>1</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>DZ</config:country>
+          <config:countryNameShort>Algeria</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>OVERSEA</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
@@ -3922,27 +3838,25 @@
           <config:municipalityName>Teststadt</config:municipalityName>
         </config:municipality>
         <config:physicalAddress>
-          <config:structuredPhysicalAddress>
-            <config:mrMrs>1</config:mrMrs>
-            <config:firstName>Testurne 4 Unspezifisch</config:firstName>
-            <config:lastName>Nachname 32</config:lastName>
-            <config:addressLine1>Adresszeile 1</config:addressLine1>
-            <config:street>Strasse</config:street>
-            <config:houseNumber>2</config:houseNumber>
-            <config:zipCode>1111</config:zipCode>
-            <config:town>Testingen</config:town>
-            <config:countryIdISO2>DZ</config:countryIdISO2>
-            <config:countryNameShort>Algeria</config:countryNameShort>
-            <config:frankingArea>OVERSEA</config:frankingArea>
-          </config:structuredPhysicalAddress>
+          <config:mrMrs>1</config:mrMrs>
+          <config:firstName>Testurne 4 Unspezifisch</config:firstName>
+          <config:lastName>Nachname 32</config:lastName>
+          <config:street>Strasse</config:street>
+          <config:houseNumber>2</config:houseNumber>
+          <config:zipCode>1111</config:zipCode>
+          <config:town>Testingen</config:town>
+          <config:country>DZ</config:country>
+          <config:countryNameShort>Algeria</config:countryNameShort>
+          <config:belowNameLine>Adresszeile 1</config:belowNameLine>
+          <config:frankingArea>OVERSEA</config:frankingArea>
         </config:physicalAddress>
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>8eD5CYmgsP08EMS87JzHsDssU61u/YfQAUJcTs9MJm4=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>S7XIEpXN68wa7CniaS5jJW1yTwH3KHnGM8NzUSsCTLYHrWWXSuIrbhHDf60ETuTYyb3zLnpdKWEs&#13;
-Zrw9hATcG4Dm/wKgtTW5HK8A3AXVBllDZ4nDOkQxp2PUCqoiJQTPkvqe8CXRjLTXiDk+w+XuCLDq&#13;
-IRiJ4cNnK1Tkz9CIY3Y27gnxY2ZvE3RGplxO8RjZ2Zo92sdNF088FI3BB03eTDZhw+ygR+AdM7V2&#13;
-rtb7UIk0zyfUabRm84YmV/SUAWw3DQ9piO9+RhhZo9N+SNZ3DtiX5MM9tPql7E/xIXKmhqRbQZ0v&#13;
-pXUvQuyA2GDCSe/GEbc4vBQaD067Vw2pylxRlqZBldLbbsvnjDgL92TuvAEfCqFOFdx2ZglSF1ZP&#13;
-9IP0xY1akTI0VWYhxH5zTC9KnnDj3KR25k/cMLeGQHVP2DZZYs7mzDpiB4j6Cwr7h2vrfiOIp8ks&#13;
-otQwfl+rHlEAEjIlm6Oe8qPkilFkaxrBr2J7rRvN2MqDSiEbZoLhIL9E</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>vU3YhcmoaqI0Ecoee/X46wMTmMKOXfFPkJf/P2t5vAc=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>WjtuaDoQdwYmFa+iF/Ta5dPeh+DzQEFxkMZbebxJ+knTFcH3XoOUY7Jm3IG7UesG+otUSbKf69Cq&#13;
+mfvDqZgG4HigGIXcfGeQ47d15eg96TW1PBj49uDvJOsN6K2RQwoclhwc5wXwHskw2TDe8Ws0DyD4&#13;
++o5Ad9w2EwNYnyKLFTuFFQUr7iOkoMaBswBkJz31LGVBwKB1l65h26Md2ymC3q5ccS/cVcUgQ2wy&#13;
+Xv6wEDVCz856ojnQV25WxIKXBkacf++XrnHvxi5qDDJV7tmXBVhYmbhI50eLKxPfBeUOjGOQdbbX&#13;
+DK7JSx+QAEW/yMYE3hmfkokJn50RFtPfk3kS+DKtvVd85xc0CltVP+MpZnIJ3CWYuFp+pYilgnzg&#13;
+nEYPsHLE7FD4j9lrV1/ioxvbMvyRhma7GMrCSbzH2A5UAS7ppfk6jOiKPJn+9uRz8FZYz7oBtMfP&#13;
+WWCdcdOrlVGTKt1z2fhmv3Rl2qAo4blw1g+t54+fx8J+3V4amd6IWaLQ</ds:SignatureValue></ds:Signature></config:configuration>
