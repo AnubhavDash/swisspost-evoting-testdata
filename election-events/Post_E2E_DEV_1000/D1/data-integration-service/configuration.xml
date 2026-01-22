@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2025-12-05T11:20:54</config:fileDate>
+    <config:fileDate>2026-01-21T15:49:37</config:fileDate>
     <config:voterTotal>1000</config:voterTotal>
   </config:header>
   <config:contest>
@@ -3435,7 +3435,7 @@
               </config:answerInfo>
               <config:answerInfo>
                 <config:language>it</config:language>
-                <config:answer>Si</config:answer>
+                <config:answer>Sì</config:answer>
               </config:answerInfo>
               <config:answerInfo>
                 <config:language>rm</config:language>
@@ -3556,7 +3556,7 @@
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>it</config:language>
-                  <config:answer>Si</config:answer>
+                  <config:answer>Sì</config:answer>
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>rm</config:language>
@@ -3650,7 +3650,7 @@
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>it</config:language>
-                  <config:answer>Si</config:answer>
+                  <config:answer>Sì</config:answer>
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>rm</config:language>
@@ -42892,10 +42892,10 @@
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>z8vqLiebWARk8CS3cRyqEYJtw2m8szDk97lWgLYYyh8=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>ftG+GmOy7Ncw14qcoUtcRJxnxb83cwkO6MUTt/QNQOU9ze1BJD5WBztCobX8RpBJM2esycXNUMPF&#13;
-pvXgnFxdUEI6WzatoqckKYz3sfRbf58HEPxwpsF9kgETAN4Iw5pwYRS/YkIq9/WN5c5KNHifxMHs&#13;
-AqjxokflJX//yB1gmyoBwEt3E/DazCstvMS2iQxP+dmc6y4Sq7OzCMX6XKo8k6mgv/iaX2n2V7Cy&#13;
-bMBBJ9MJ64q25GO2wq94SJ2VGz/PlUYlgAgPILpDpNBHTQyX+iTdwOC/Mihq5mFRt91lluKGjQ6P&#13;
-gYX/ANxV3Vkixq9TeDgWwOHeDV705GmO/R1REPF5I0FhJ2TENOVXQHW7jSUPZPPIsSHOUzq++b3G&#13;
-cT4UHGjb0pgJjpP47xmF3fF/5iN3w3cvHBxsD71Ysqc9S5E/XPww9t3xoSXtcX1XSCiG84K0Ioee&#13;
-OY2Q6gUV5NpRZVRxjO39zT0fw+n7MBYjD29KPp+C6hePvgovt9q7V3Nq</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>7EdZuvWH+ydqXP0pu4BJ/NupAOOFL0HRr/I0aOtaWoI=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>bPwCu+Sds5ayjuu1i2nwBWo6C15MYtq5i5JCbTr8F5kgy8mzM2ydTGbCGlJIhp4GX759ikhrcNw5&#13;
+nUyISq1hPbM3BnMtbKEQydFaNU8yOmIJ47vzVh9USv1Y2UghWJi1i5sr/LQcvUmFT9c94altmWCq&#13;
+wSGzQk5mprA3WP7E9oHRD3PTEVk9HKg3KByKjvqRc3n4oUPDVe0mJbAGjdQMPSZBNVNhHDKvFGAJ&#13;
+3Yc/aPeQTI07pHeEpjeo4cghSq+kRUVDtnpvIMcEmy2L/xjWOK2HchT42j2DkzjGCOVkikyucOUW&#13;
+hfoLJdz7nH7Gfxc4ekqBCj1o3Xzuap5sw/Qro2GHajuHJjLOFeZ0WfAH+Fg6yE3dug22mPqI509m&#13;
+Ev6X/WbM8ykamZ2ZKUDusO91JmX610+ETg1OupUb5xtI62ZtlQM2J1CiqbZq/VJ3t0lzDhFZ5K65&#13;
+37lzGH24SWelRANh60EJ02DzoKdCS3H629gJEoEMaqFNxnMgWsJOmWfJ</ds:SignatureValue></ds:Signature></config:configuration>

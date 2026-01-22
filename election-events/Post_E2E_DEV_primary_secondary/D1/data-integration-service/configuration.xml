@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2025-12-05T11:23:30</config:fileDate>
+    <config:fileDate>2026-01-21T15:51:31</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -3939,10 +3939,10 @@
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>8eD5CYmgsP08EMS87JzHsDssU61u/YfQAUJcTs9MJm4=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>S7XIEpXN68wa7CniaS5jJW1yTwH3KHnGM8NzUSsCTLYHrWWXSuIrbhHDf60ETuTYyb3zLnpdKWEs&#13;
-Zrw9hATcG4Dm/wKgtTW5HK8A3AXVBllDZ4nDOkQxp2PUCqoiJQTPkvqe8CXRjLTXiDk+w+XuCLDq&#13;
-IRiJ4cNnK1Tkz9CIY3Y27gnxY2ZvE3RGplxO8RjZ2Zo92sdNF088FI3BB03eTDZhw+ygR+AdM7V2&#13;
-rtb7UIk0zyfUabRm84YmV/SUAWw3DQ9piO9+RhhZo9N+SNZ3DtiX5MM9tPql7E/xIXKmhqRbQZ0v&#13;
-pXUvQuyA2GDCSe/GEbc4vBQaD067Vw2pylxRlqZBldLbbsvnjDgL92TuvAEfCqFOFdx2ZglSF1ZP&#13;
-9IP0xY1akTI0VWYhxH5zTC9KnnDj3KR25k/cMLeGQHVP2DZZYs7mzDpiB4j6Cwr7h2vrfiOIp8ks&#13;
-otQwfl+rHlEAEjIlm6Oe8qPkilFkaxrBr2J7rRvN2MqDSiEbZoLhIL9E</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>jyOBQahK/cpsimZmD/UDHvY12ApBGfEsvvASE0Qn26I=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>VHaagJGEtabTFvSA/t2CdQq6C1s7C61AnsPr+sa0aaDjZBvdEOilYyu0jx2W6iXlXFlLw3iO97ie&#13;
+go+nqlXvYANysOEZ9qxJ+58o+qOEzx2MQdoWy5PEOYlxYzOQUv/n0ouOEAS62tSVxGTDO8YknhHC&#13;
+KF/ibZ4hRRQNTISqgq6WL76o+P8taQ684RwBdjtLfXA6pIEgflvUM7Se8qMjtBB31eygMBl+nSG7&#13;
+7u/OR496LgTGckrjJRhavhWt4XQiLE4CunCe8sJ9AzXK8W+mY876iLBuPjHSWkxpmJwBsFp0N4rR&#13;
+ojWBI43v7kyDKqw86HUQg30crbhUMAGu8tQZEH5/Zh9vjKGCyefBYCE3Pf9cWhlz9IyIwrjdlhyu&#13;
+0eU13DdjA/f/Mvjf+VdLLh9tKekVvBZnjVfa9PV0HgANemrhubJosvf8QJCZNN1oUl34ZELKu04Q&#13;
+4kLK+janbmEn73/QqyXp+dAn4z6NH+iKD8v49wJUnd6NCHxx8fra5jQR</ds:SignatureValue></ds:Signature></config:configuration>
