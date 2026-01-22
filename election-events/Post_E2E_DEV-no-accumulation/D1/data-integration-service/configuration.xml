@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-01-21T15:52:21</config:fileDate>
+    <config:fileDate>2026-01-22T14:16:10</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -141,7 +141,7 @@
               </config:incumbentTextInfo>
               <config:incumbentTextInfo>
                 <config:language>rm</config:language>
-                <config:incumbentText>uscant</config:incumbentText>
+                <config:incumbentText>fin ussa</config:incumbentText>
               </config:incumbentTextInfo>
             </config:incumbentText>
           </config:incumbent>
@@ -206,7 +206,7 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>uscant</config:displayLineText>
+              <config:displayLineText>fin ussa</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine3>
         </config:candidate>
@@ -253,7 +253,7 @@
               </config:incumbentTextInfo>
               <config:incumbentTextInfo>
                 <config:language>rm</config:language>
-                <config:incumbentText>uscant</config:incumbentText>
+                <config:incumbentText>fin ussa</config:incumbentText>
               </config:incumbentTextInfo>
             </config:incumbentText>
           </config:incumbent>
@@ -318,7 +318,7 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>uscant</config:displayLineText>
+              <config:displayLineText>fin ussa</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine3>
         </config:candidate>
@@ -365,7 +365,7 @@
               </config:incumbentTextInfo>
               <config:incumbentTextInfo>
                 <config:language>rm</config:language>
-                <config:incumbentText>uscant</config:incumbentText>
+                <config:incumbentText>fin ussa</config:incumbentText>
               </config:incumbentTextInfo>
             </config:incumbentText>
           </config:incumbent>
@@ -430,7 +430,7 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>uscant</config:displayLineText>
+              <config:displayLineText>fin ussa</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine3>
         </config:candidate>
@@ -477,7 +477,7 @@
               </config:incumbentTextInfo>
               <config:incumbentTextInfo>
                 <config:language>rm</config:language>
-                <config:incumbentText>uscant</config:incumbentText>
+                <config:incumbentText>fin ussa</config:incumbentText>
               </config:incumbentTextInfo>
             </config:incumbentText>
           </config:incumbent>
@@ -542,7 +542,7 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>uscant</config:displayLineText>
+              <config:displayLineText>fin ussa</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine3>
         </config:candidate>
@@ -589,7 +589,7 @@
               </config:incumbentTextInfo>
               <config:incumbentTextInfo>
                 <config:language>rm</config:language>
-                <config:incumbentText>uscant</config:incumbentText>
+                <config:incumbentText>fin ussa</config:incumbentText>
               </config:incumbentTextInfo>
             </config:incumbentText>
           </config:incumbent>
@@ -654,7 +654,7 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>uscant</config:displayLineText>
+              <config:displayLineText>fin ussa</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine3>
         </config:candidate>
@@ -777,7 +777,7 @@
               </config:incumbentTextInfo>
               <config:incumbentTextInfo>
                 <config:language>rm</config:language>
-                <config:incumbentText>uscant</config:incumbentText>
+                <config:incumbentText>fin ussa</config:incumbentText>
               </config:incumbentTextInfo>
             </config:incumbentText>
           </config:incumbent>
@@ -842,7 +842,7 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>uscant</config:displayLineText>
+              <config:displayLineText>fin ussa</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine3>
         </config:candidate>
@@ -889,7 +889,7 @@
               </config:incumbentTextInfo>
               <config:incumbentTextInfo>
                 <config:language>rm</config:language>
-                <config:incumbentText>uscant</config:incumbentText>
+                <config:incumbentText>fin ussa</config:incumbentText>
               </config:incumbentTextInfo>
             </config:incumbentText>
           </config:incumbent>
@@ -954,7 +954,7 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>uscant</config:displayLineText>
+              <config:displayLineText>fin ussa</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine3>
         </config:candidate>
@@ -1381,7 +1381,7 @@
               </config:incumbentTextInfo>
               <config:incumbentTextInfo>
                 <config:language>rm</config:language>
-                <config:incumbentText>uscant</config:incumbentText>
+                <config:incumbentText>fin ussa</config:incumbentText>
               </config:incumbentTextInfo>
             </config:incumbentText>
           </config:incumbent>
@@ -1446,7 +1446,7 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>uscant</config:displayLineText>
+              <config:displayLineText>fin ussa</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine3>
         </config:candidate>
@@ -1493,7 +1493,7 @@
               </config:incumbentTextInfo>
               <config:incumbentTextInfo>
                 <config:language>rm</config:language>
-                <config:incumbentText>uscant</config:incumbentText>
+                <config:incumbentText>fin ussa</config:incumbentText>
               </config:incumbentTextInfo>
             </config:incumbentText>
           </config:incumbent>
@@ -1558,7 +1558,7 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>uscant</config:displayLineText>
+              <config:displayLineText>fin ussa</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine3>
         </config:candidate>
@@ -5557,10 +5557,10 @@
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>CKV3SbcQXZydlvkPqMc10H2Fh8rcSxTdc5T8xsphW3E=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>CcFE6hy3h+SO1ccAhoGG9v5tp/0F4iU1But8d7T3BhMeMPugbHc3TVRNThlNdNk/bTVPMOkBtTZ5&#13;
-l67rXlaz/jrC+88AmDjJhB5bTHSqOQ7/Imfg+wXLtciWALH5LU97asaDhtNRTAT+3Bmk++1uevJs&#13;
-MprUhq8BDtjQFwIm1No9rYWnRCQ6G2dLrm73lHc8yxSuverh4F9YiADAsD45DgJiOGa5GbgyHc0N&#13;
-b/qAjQlQtVU6z5r04f5Ls3C2AR7OZuaF/Vzfq19hbCz1nTuPaudbLUg9LJSg0/LQ/M4cIu2YKcrf&#13;
-fmx4QIdxYIEr5PsmRoy4H5Mgkk6SPVZ3D356pVHD6DrlKCd8lpROS3iFcsLy0HZUI2YPI4G5McVG&#13;
-L1djy4mTRxik84F/FHIK4VSEhKoWTCFoWiSwSK6CAp4ZOQJWMYiXZaA2/zyGFJxbnc0Sjl0e5piL&#13;
-RH1kILEYc7TDJzLT7k3Om1A4ie35k+7mx8pwyaZvwwV0onFIbiUyTit6</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>8wwlkYQfwHfpEucgQ7slqgB9FyuoIKUmroobd5gd2cA=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>cmiAAbOLxCWjwDeJ5YtjJEHnllll9a3azlOvCo6FtOB/MUuV9i7uT7grb/lvfV6pACrQx0MUD/y7&#13;
+hZeqZFPr4Gn5j63tZuuiQQZCH+J+hD3UePF7CUFYwwgp470vkL1MVg2zJG8iTX8nUw8c3Y2CYlfn&#13;
+tM1JGvEYpteo+ygJFz8+AeaQDQqo2Dl9UjdP14DYyX3A43SCUJ7Raz3HAEdKZVsD6d8fDYNd0cRm&#13;
+ah/qoVU9x+WS/AiXx6NOEAW+BcPDE9N2saerUnoV9E6N+P7FCPq8gVmeljGPCFmYpdiyMto/umVH&#13;
+lXbgnVr7S77nkqC4EFGQovIgvnYByUud673P54XIAR4X3XR0UczybtF914kEKgcL1tC0nz8ZDxHO&#13;
+s+e20wj75TP2m/8bF1nqru+AXVB4tJexq0EfAScEkU+Nx+JrQbG1muRHRalIH15g2F3S3p/HvYKp&#13;
+APYFiXBYB/hM+K+UAtx68O2nt+G3MorhLxIcCYUpnWN+9VWj/h4VVZaU</ds:SignatureValue></ds:Signature></config:configuration>
