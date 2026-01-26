@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-01-22T14:16:10</config:fileDate>
+    <config:fileDate>2026-01-23T15:09:08</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -3911,8 +3911,11 @@
             <config:houseNumber>1</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AM</config:countryIdISO2>
-            <config:countryNameShort>Armenia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8560</config:countryId>
+              <config:countryIdISO2>AM</config:countryIdISO2>
+              <config:countryNameShort>Armenia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>OVERSEA</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -3950,8 +3953,11 @@
             <config:houseNumber>2</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AM</config:countryIdISO2>
-            <config:countryNameShort>Armenia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8560</config:countryId>
+              <config:countryIdISO2>AM</config:countryIdISO2>
+              <config:countryNameShort>Armenia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>SWITZERLAND</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -3989,8 +3995,11 @@
             <config:houseNumber>2</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AM</config:countryIdISO2>
-            <config:countryNameShort>Armenia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8560</config:countryId>
+              <config:countryIdISO2>AM</config:countryIdISO2>
+              <config:countryNameShort>Armenia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>SWITZERLAND</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4028,8 +4037,11 @@
             <config:houseNumber>3</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AM</config:countryIdISO2>
-            <config:countryNameShort>Armenia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8560</config:countryId>
+              <config:countryIdISO2>AM</config:countryIdISO2>
+              <config:countryNameShort>Armenia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>SWITZERLAND</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4067,8 +4079,11 @@
             <config:houseNumber>4</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AM</config:countryIdISO2>
-            <config:countryNameShort>Armenia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8560</config:countryId>
+              <config:countryIdISO2>AM</config:countryIdISO2>
+              <config:countryNameShort>Armenia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>SWITZERLAND</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4106,8 +4121,11 @@
             <config:houseNumber>5</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AM</config:countryIdISO2>
-            <config:countryNameShort>Armenia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8560</config:countryId>
+              <config:countryIdISO2>AM</config:countryIdISO2>
+              <config:countryNameShort>Armenia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>SWITZERLAND</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4145,8 +4163,11 @@
             <config:houseNumber>1</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>SWITZERLAND</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4184,8 +4205,11 @@
             <config:houseNumber>2</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>SWITZERLAND</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4223,8 +4247,11 @@
             <config:houseNumber>3</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>SWITZERLAND</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4262,8 +4289,11 @@
             <config:houseNumber>4</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>SWITZERLAND</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4301,8 +4331,11 @@
             <config:houseNumber>5</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>SWITZERLAND</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4340,8 +4373,11 @@
             <config:houseNumber>11</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4379,8 +4415,11 @@
             <config:houseNumber>12</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4418,8 +4457,11 @@
             <config:houseNumber>13</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4457,8 +4499,11 @@
             <config:houseNumber>14</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4496,8 +4541,11 @@
             <config:houseNumber>15</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4535,8 +4583,11 @@
             <config:houseNumber>16</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4574,8 +4625,11 @@
             <config:houseNumber>17</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4613,8 +4667,11 @@
             <config:houseNumber>18</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4652,8 +4709,11 @@
             <config:houseNumber>19</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4691,8 +4751,11 @@
             <config:houseNumber>20</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>AD</config:countryIdISO2>
-            <config:countryNameShort>Andorra</config:countryNameShort>
+            <config:country>
+              <config:countryId>8202</config:countryId>
+              <config:countryIdISO2>AD</config:countryIdISO2>
+              <config:countryNameShort>Andorra</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4730,8 +4793,11 @@
             <config:houseNumber>1</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4769,8 +4835,11 @@
             <config:houseNumber>2</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4808,8 +4877,11 @@
             <config:houseNumber>3</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4847,8 +4919,11 @@
             <config:houseNumber>4</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4886,8 +4961,11 @@
             <config:houseNumber>5</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4925,8 +5003,11 @@
             <config:houseNumber>6</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -4964,8 +5045,11 @@
             <config:houseNumber>7</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5003,8 +5087,11 @@
             <config:houseNumber>8</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5042,8 +5129,11 @@
             <config:houseNumber>9</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5081,8 +5171,11 @@
             <config:houseNumber>10</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5120,8 +5213,11 @@
             <config:houseNumber>11</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5159,8 +5255,11 @@
             <config:houseNumber>12</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5198,8 +5297,11 @@
             <config:houseNumber>13</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5237,8 +5339,11 @@
             <config:houseNumber>14</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5276,8 +5381,11 @@
             <config:houseNumber>15</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5315,8 +5423,11 @@
             <config:houseNumber>16</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5354,8 +5465,11 @@
             <config:houseNumber>17</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5393,8 +5507,11 @@
             <config:houseNumber>18</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5432,8 +5549,11 @@
             <config:houseNumber>19</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5471,8 +5591,11 @@
             <config:houseNumber>20</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>BY</config:countryIdISO2>
-            <config:countryNameShort>Belorussia</config:countryNameShort>
+            <config:country>
+              <config:countryId>8266</config:countryId>
+              <config:countryIdISO2>BY</config:countryIdISO2>
+              <config:countryNameShort>Belorussia</config:countryNameShort>
+            </config:country>
             <config:frankingArea>EUROPE</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5510,8 +5633,11 @@
             <config:houseNumber>1</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>DZ</config:countryIdISO2>
-            <config:countryNameShort>Algeria</config:countryNameShort>
+            <config:country>
+              <config:countryId>8304</config:countryId>
+              <config:countryIdISO2>DZ</config:countryIdISO2>
+              <config:countryNameShort>Algeria</config:countryNameShort>
+            </config:country>
             <config:frankingArea>OVERSEA</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
@@ -5549,18 +5675,21 @@
             <config:houseNumber>2</config:houseNumber>
             <config:zipCode>1111</config:zipCode>
             <config:town>Testingen</config:town>
-            <config:countryIdISO2>DZ</config:countryIdISO2>
-            <config:countryNameShort>Algeria</config:countryNameShort>
+            <config:country>
+              <config:countryId>8304</config:countryId>
+              <config:countryIdISO2>DZ</config:countryIdISO2>
+              <config:countryNameShort>Algeria</config:countryNameShort>
+            </config:country>
             <config:frankingArea>OVERSEA</config:frankingArea>
           </config:structuredPhysicalAddress>
         </config:physicalAddress>
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>8wwlkYQfwHfpEucgQ7slqgB9FyuoIKUmroobd5gd2cA=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>cmiAAbOLxCWjwDeJ5YtjJEHnllll9a3azlOvCo6FtOB/MUuV9i7uT7grb/lvfV6pACrQx0MUD/y7&#13;
-hZeqZFPr4Gn5j63tZuuiQQZCH+J+hD3UePF7CUFYwwgp470vkL1MVg2zJG8iTX8nUw8c3Y2CYlfn&#13;
-tM1JGvEYpteo+ygJFz8+AeaQDQqo2Dl9UjdP14DYyX3A43SCUJ7Raz3HAEdKZVsD6d8fDYNd0cRm&#13;
-ah/qoVU9x+WS/AiXx6NOEAW+BcPDE9N2saerUnoV9E6N+P7FCPq8gVmeljGPCFmYpdiyMto/umVH&#13;
-lXbgnVr7S77nkqC4EFGQovIgvnYByUud673P54XIAR4X3XR0UczybtF914kEKgcL1tC0nz8ZDxHO&#13;
-s+e20wj75TP2m/8bF1nqru+AXVB4tJexq0EfAScEkU+Nx+JrQbG1muRHRalIH15g2F3S3p/HvYKp&#13;
-APYFiXBYB/hM+K+UAtx68O2nt+G3MorhLxIcCYUpnWN+9VWj/h4VVZaU</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>TbjjQ4X5TePCOtq+FOKHofDZ/HFpOosGkbH8W0CskRA=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>EOGYJACsSNO/z6bMbtgRlleHIRtXh7NXN1XWnVsFWYYiylhtaDIFORsScXCowriw88rYVeD4UQ1q&#13;
+2qlzS1nr1mzglsgdGngr0nKX30blAbkWJLecW5TW7jEotrezMYTgFBXe/HdTSnCP/WdPxj4s9Znx&#13;
+JLKQgbyTcNs5eB0Plf9T+Cw6JDNdoouTY9jXvannHjkW9bGdqFIugmpLYzDo0aOeVsCa/4+hsDV0&#13;
+++0ofeVupi+xl6L9JzCiX0ipvqBlBKI1lbTktOgx8j5s2DGvRC7WO2iWxyIe12lAjVtGwAkB/Fks&#13;
+2QVADljX0UOvkGQOZqrwhSaKmJemO/+P5OTORLKAvKXpZa6SRXRFm5fZl6ZU6n/NuXUfGw4H1wlV&#13;
+DhFwZBbiYbea3hsLG8q/T3bIvKhsx1wfV6rwijGLL3W70lOG8D2QnrTNiafYLUuVZXupG1w5g5mc&#13;
+f0pr3kXoE85ZEQjYWFMGppiWIRr++tRfaw6VcfIrUB2leL6pY3hIedLU</ds:SignatureValue></ds:Signature></config:configuration>
