@@ -8,9 +8,19 @@
 
     <groupId>ch.post.it.evoting</groupId>
     <artifactId>testdata</artifactId>
-    <version>1.6.0.0-b14</version>
+    <version>1.5.3.0-b2</version>
     <name>testdata</name>
     <packaging>pom</packaging>
+
+    <properties>
+        <java.version>25</java.version>
+        <maven.compiler.source>${java.version}</maven.compiler.source>
+        <maven.compiler.target>${java.version}</maven.compiler.target>
+        <maven.compiler.release>${java.version}</maven.compiler.release>
+
+        <maven-enforcer-plugin.requiredJavaVersion>[25.0.2]</maven-enforcer-plugin.requiredJavaVersion>
+        <maven-enforcer-plugin.requiredMavenVersion>[3.9.11]</maven-enforcer-plugin.requiredMavenVersion>
+    </properties>
 
     <build>
         <plugins>
@@ -31,6 +41,29 @@
                         <goals>
                             <goal>single</goal>
                         </goals>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-enforcer-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>enforce</id>
+                        <goals>
+                            <goal>enforce</goal>
+                        </goals>
+                        <configuration>
+                            <rules>
+                                <banDuplicatePomDependencyVersions/>
+                                <requireJavaVersion>
+                                    <version>${maven-enforcer-plugin.requiredJavaVersion}</version>
+                                </requireJavaVersion>
+                                <requireMavenVersion>
+                                    <version>${maven-enforcer-plugin.requiredMavenVersion}</version>
+                                </requireMavenVersion>
+                            </rules>
+                        </configuration>
                     </execution>
                 </executions>
             </plugin>

@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/7" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-02-26T09:28:08</config:fileDate>
+    <config:fileDate>2025-05-09T11:58:54</config:fileDate>
     <config:voterTotal>10000</config:voterTotal>
   </config:header>
   <config:contest>
@@ -65,6 +65,7 @@
         </config:electionGroupDescriptionInfo>
       </config:electionGroupDescription>
       <config:electionGroupPosition>2</config:electionGroupPosition>
+      <config:abstentionAllowed>false</config:abstentionAllowed>
       <config:electionInformation>
         <config:election>
           <config:electionIdentification>nrw_test</config:electionIdentification>
@@ -3062,7 +3063,7 @@
               </config:answerInfo>
               <config:answerInfo>
                 <config:language>it</config:language>
-                <config:answer>Sì</config:answer>
+                <config:answer>Si</config:answer>
               </config:answerInfo>
               <config:answerInfo>
                 <config:language>rm</config:language>
@@ -3183,7 +3184,7 @@
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>it</config:language>
-                  <config:answer>Sì</config:answer>
+                  <config:answer>Si</config:answer>
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>rm</config:language>
@@ -3277,7 +3278,7 @@
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>it</config:language>
-                  <config:answer>Sì</config:answer>
+                  <config:answer>Si</config:answer>
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>rm</config:language>
@@ -3424,6 +3425,7 @@
             </config:tieBreakQuestion>
           </config:variantBallot>
         </config:ballot>
+        <config:abstentionAllowed>false</config:abstentionAllowed>
       </config:vote>
     </config:voteInformation>
   </config:contest>
@@ -123450,10 +123452,10 @@
       <config:voterType>SWISSRESIDENT</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Y3/lAYoelIDgKNEbq5M7EhvxXh0F7YxF6BciM4VziOE=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>M3hf5DbzEIvNjdgyZnDHlKVMKBUiHB0Iek3p0qPbuWttJRemas1fHLVzyUri7BquUK/Yywe8ftA1&#13;
-FJAPUg6JQUH/aY1cBuxmiveBiGSUZQ1HO4wIej5Qm4Jt2GVL31N6RRQloFnM/fnFaxxDuEnfedH+&#13;
-on/LHAzIiWGJcAUWAvevEa4cNlVbtG7MX1mL4KM/YB1hdHFfw6ul4ZEDD90YYq5qDl3TYwtd6eyI&#13;
-hSsATtIXCkpLGRRcAzMxd6tnrYr2jK+dICLk1E4fifzmNJNVnPJLlHlgAzaNlTdtqWb+z7YBLIan&#13;
-Vz6oCytAjz7thnw8sG6isNpdlGoWRWpfZl4eR4rkqB8zFsnqkv9YML/4Sg9WoTWLqTIbK55lO8C4&#13;
-4wKcvSm82Py1ZlpGS5nKgJPsCqtoWRlsX+UbatDPVcMdx55HHsHAOdSAPikFixdztwpb5ntW7Knt&#13;
-v4Zo2RGAqDHRCpAP1HmZfjynluaP7yuRBnUU9E7h0I9f2+4WfvHWjV6e</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>V5KKXSx3XXJc8B3uOjKUBYVNDo6CB2NLwoFHdoDYAIg=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>aRxmfDlNolesRxF1+7atnbrQ+DFSM3XGFm4+hPhrEBfBksmziXBF7Km3UZlM5859xu6heTbYaKTJ&#13;
+6ruoAobC4vqU3a0K7vZRUMDFmSfpNW+z8svyKVsd//GXCLzp3kbp8/FjiSdp0Il12VEPf2XrktYE&#13;
+mAU8/bqHFZolhfeU6B0bl+AnxcSVCBZk4xzKTxBV3mKZKsw8zJpTPp+uhIx8r0ub5E5eNDTgZO8c&#13;
+YHfBP8YTew5MtdWLz6DM3tlxYT+ctw+YOWgQtTeiyqQzzqRCk1jL2df9cvYN4xAcvJJEn8mwDNOr&#13;
+UGtG9qLICNbPLgYwI6yMVTYS6g2HNBurNarBVeNxY0HiJKXbYzi7S1QLztgEa90q+YhFdpnmaVdz&#13;
+clvt3dOcBVZOQoJqNpv/sxzehLhtXU5PW0kaoqBGWTUlbJ14K/arvW12Fjk9YCKDjc+8UNNeOCsA&#13;
+VKzTvuSsRWeD5vMdO4K3yeu/aHVAQmTicfl0KYo9SuMY1sh0pvv1vJUC</ds:SignatureValue></ds:Signature></config:configuration>
