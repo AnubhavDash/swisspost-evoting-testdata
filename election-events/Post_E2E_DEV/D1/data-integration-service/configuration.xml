@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-02-12T10:44:44</config:fileDate>
+    <config:fileDate>2026-03-02T15:24:34</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -65,7 +65,6 @@
         </config:electionGroupDescriptionInfo>
       </config:electionGroupDescription>
       <config:electionGroupPosition>2</config:electionGroupPosition>
-      <config:abstentionAllowed>false</config:abstentionAllowed>
       <config:electionInformation>
         <config:election>
           <config:electionIdentification>nrw_test</config:electionIdentification>
@@ -3030,7 +3029,6 @@
         </config:electionGroupDescriptionInfo>
       </config:electionGroupDescription>
       <config:electionGroupPosition>3</config:electionGroupPosition>
-      <config:abstentionAllowed>false</config:abstentionAllowed>
       <config:electionInformation>
         <config:election>
           <config:electionIdentification>majorz_test</config:electionIdentification>
@@ -3827,9 +3825,34 @@
             </config:tieBreakQuestion>
           </config:variantBallot>
         </config:ballot>
-        <config:abstentionAllowed>false</config:abstentionAllowed>
       </config:vote>
     </config:voteInformation>
+    <config:abstentionGroups>
+      <config:abstentionGroup>
+        <config:abstentionGroupIdentification>AB_GROUP_1</config:abstentionGroupIdentification>
+        <config:abstentionGroupDescriptions>
+          <config:abstentionGroupDescription>
+            <config:language>de</config:language>
+            <config:description>DE_Groupe de non-participation d'exemple</config:description>
+          </config:abstentionGroupDescription>
+          <config:abstentionGroupDescription>
+            <config:language>fr</config:language>
+            <config:description>Groupe de non-participation d'exemple</config:description>
+          </config:abstentionGroupDescription>
+          <config:abstentionGroupDescription>
+            <config:language>it</config:language>
+            <config:description>IT_Groupe de non-participation d'exemple</config:description>
+          </config:abstentionGroupDescription>
+          <config:abstentionGroupDescription>
+            <config:language>rm</config:language>
+            <config:description>RM_Groupe de non-participation d'exemple</config:description>
+          </config:abstentionGroupDescription>
+        </config:abstentionGroupDescriptions>
+        <config:elections>
+          <config:electionIdentification>majorz_test</config:electionIdentification>
+        </config:elections>
+      </config:abstentionGroup>
+    </config:abstentionGroups>
   </config:contest>
   <config:authorizations>
     <config:authorization>
@@ -5727,10 +5750,10 @@
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>+43o27u/ETtEGLKoP9ZdfIySiEBpar7OfQpt44dV5bY=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>ko6BkpncgTVoegeBbuK7KWdue5cBhi5XBWuuJYsetobR+oQjiSDuV2HfSyN5mXvu6YbTTR+wiEwk&#13;
-CJ+zClLpi6P414rmZWWl6KxoGpOf0gLlTHZALaIg0rts7VIsj2Vt9AAw9f89I2x5bGKuH3IA4HmH&#13;
-crZFwkPfuL2ihROoY/dE9Xy8/4mDfegHgnme94ix8S6O1RzMVgrKtfklymDjNIDQ5nRHAz6H/pws&#13;
-hMGuBE3oDg5ZB1+CU2JhzU7JnQGwpVSYTqpoYXVzxtOLYOOUpkYK7Jg7sR27oFLkIvvyce+JXVSj&#13;
-RzwVL4/gNXxjrcj2UGnQcJ4F1FGEgp1Ud9nS+bbQz08AGlbQGPGXMClvxatGnw0lXZy+zx3cpoqL&#13;
-qz8keMW0h71M8q7mI3/xDjQjg5Thl6sxtRblLntD49dIkhvUzIDgrnEGBPEinQBuJ7wK0rDzUAIp&#13;
-/QoBwPq0XMZkof/TFRXDv+eACxTG+u3FrgIOmlYQU/eomM4PwZfOYDax</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>dniasOS/+pNhIRx1sCoHYf8xy73ZNlS2DicF8T+SUkE=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>PEuA097UZWwKAJYOfluM+7ac7bzV1UB9+hzgexpAU1VhR9/R6FkmOtHoKwSc3E8+E1l7LC2T5sqG&#13;
+P9RQhgqr8HKkMIJXJn8ZwzlOvZz4UH2q4RnnMngYZLYXoHxPwDlRfUcAQXERkND0zrvw6+sYvgHx&#13;
+nNbZvkDLBzGAUyt7h15KY7UbPkq/GrK8gBQ268b13/t/U4L1BB9cOW9xZEuzVoUzS4Hk/apgnoOf&#13;
+RluG/6GfcAUNLMC0pOL7PLl4+WoQzBoqLpTrTc5Ug5AZK46nyiu1ajOae1zvML2F5/r18vBYOD0j&#13;
+ogJB8xvZcYCy5v7IQ37TovD1wDQ6rjwQE+q9fde711E9incx7JPq4xZ+6DmLFbgQCB+sRBxArm3Z&#13;
+TdUZ9TNPp9Fwe4DhdG7PugKMLztnkBwqbvBuuIGOVdzX0M3R09/0msgq6+FkryZllctChptaVZCU&#13;
+nToovah66Xyn6xr5vG4OlyNU4sKevjVoBe6+Cno0vKd1XWerdhuRUzI5</ds:SignatureValue></ds:Signature></config:configuration>
