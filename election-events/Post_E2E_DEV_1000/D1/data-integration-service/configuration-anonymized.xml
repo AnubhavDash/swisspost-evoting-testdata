@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/7" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2025-05-09T11:57:00</config:fileDate>
+    <config:fileDate>2026-01-23T15:06:37</config:fileDate>
     <config:voterTotal>1000</config:voterTotal>
   </config:header>
   <config:contest>
@@ -3435,7 +3435,7 @@
               </config:answerInfo>
               <config:answerInfo>
                 <config:language>it</config:language>
-                <config:answer>Si</config:answer>
+                <config:answer>Sì</config:answer>
               </config:answerInfo>
               <config:answerInfo>
                 <config:language>rm</config:language>
@@ -3556,7 +3556,7 @@
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>it</config:language>
-                  <config:answer>Si</config:answer>
+                  <config:answer>Sì</config:answer>
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>rm</config:language>
@@ -3650,7 +3650,7 @@
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>it</config:language>
-                  <config:answer>Si</config:answer>
+                  <config:answer>Sì</config:answer>
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>rm</config:language>
@@ -15892,10 +15892,10 @@
       <config:voterType>SWISSABROAD</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>JWvbUd0Rfli5Mg2Rbo878Y7lPFmA44U/zynTiAWpZaY=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>IBUivYAZ4RTQuvQVNWFaQUFaHNrLYKVWj1m+wvJvSCMYSvTBWpOpMmy2+OsarPTvlwyRK9yzCV55&#13;
-G/6c42x9iXg06dhjyyyVQlGPviSsEh3aKphZi/p4/z6zbxrQ8KPHRqKobimkU7+hXOxDpaPNUrKz&#13;
-vIEeoA2CBijoUtC0/IOVfJY9wF8/w7j2PKiTzwaLCpYBt/I15Y0Db118gS172dUj3PYDT+ibp3O4&#13;
-78Tarpr4xvzmpNBbrA6xr4p/rgBaUJSkz04k6aJhCTgGSP78J4EfXuYt803LTh6iGr9tJu6j5EbA&#13;
-+ZLGdEnBeH41mgQyBAcsPLNLt/0c1np4YEF5de7oCF9J5nOjyu5C8kTTgJx7Fg+CSVTQx/sVRlgr&#13;
-ALPyaS/OIIc4DLTkW7cp/nkzn975/78Rt6Wo7HNubq6QMxCLk3SG8aA/hHUEl271SCV+kZVm6NCu&#13;
-CtBBKt+vJKHIV2CsJJasJ10yB+LC7ufpZsffz86RbCkWUZgAnqFDqsj7</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Ztq+ibaUmRjZkrB1SwRUs2J8H38IJcwbPHUuGnpYwoA=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>eeFD8Zw2h/tlO8UWcNqWc8FPZJeimeu9tBjo4w28sK1lxVP5C0cyX/NuHHl+hJV17KM2EK/WwPcp&#13;
+5g595DfN5LiKaMtNnXdu1K9mruugcnz2gM7FWt6X7afEc+HtStZzQXOofYHbqlmfKZ5HwVwNrE9z&#13;
+lIJT/pyTjKc8HqgXI7UFK08f84yHHzv4n33R9YukMiVwGg4mTcYJii6WL/wxr/Iwl5ECfubXkvWT&#13;
+weGk+PakwXYSqQOjtc03HlQWjGtN1n8MocUZeflgSh7UY4+Bsuu3rl4U19TkxoPx8TAPu6avP9Mf&#13;
+93Hh0j6ypYOOaDzGtcwveL8xqFsBu+WgKE5QK2a3SotRa+etsA/Lh3DkN0V8ztUAYa9ZEZ/pHflk&#13;
+OmybEmb32MfB2aVrVIMoYDeS4dEWZYn6v2kH9nBb5HNi4Fq7xU9EQaItl8kBFkFEJenX8fZP3hGw&#13;
+w+JErqOF3LnoYgrOmnLRJxdOJBDe4Lx9cshx8qI2T33AOqO7a7te6Vpk</ds:SignatureValue></ds:Signature></config:configuration>

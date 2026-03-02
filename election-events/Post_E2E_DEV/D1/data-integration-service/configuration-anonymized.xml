@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/7" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2025-06-20T14:32:37</config:fileDate>
+    <config:fileDate>2026-02-12T10:44:44</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -373,9 +373,24 @@
             <config:swissZipCode>9000</config:swissZipCode>
             <config:town>St.Gallen</config:town>
           </config:dwellingAddress>
-          <config:swiss>
-            <config:origin>?</config:origin>
-          </config:swiss>
+          <config:foreigner>
+            <config:residencePermit>01</config:residencePermit>
+            <config:dwellingAddress>
+              <config:town>Town</config:town>
+              <config:swissZipCode>2345</config:swissZipCode>
+              <config:country>
+                <config:countryId>8100</config:countryId>
+                <config:countryIdISO2>CH</config:countryIdISO2>
+                <config:countryNameShort>Switzerland</config:countryNameShort>
+              </config:country>
+            </config:dwellingAddress>
+            <config:inCantonSince>2001-01-01</config:inCantonSince>
+            <config:nationality>
+              <config:countryId>8212</config:countryId>
+              <config:countryIdISO2>FR</config:countryIdISO2>
+              <config:countryNameShort>France</config:countryNameShort>
+            </config:nationality>
+          </config:foreigner>
           <config:position>3</config:position>
           <config:referenceOnPosition>01a.03</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
@@ -597,9 +612,24 @@
             <config:swissZipCode>9000</config:swissZipCode>
             <config:town>St.Gallen</config:town>
           </config:dwellingAddress>
-          <config:swiss>
-            <config:origin>?</config:origin>
-          </config:swiss>
+          <config:foreigner>
+            <config:residencePermit>0102</config:residencePermit>
+            <config:dwellingAddress>
+              <config:town>St.Gallen</config:town>
+              <config:swissZipCode>9000</config:swissZipCode>
+              <config:country>
+                <config:countryId>8100</config:countryId>
+                <config:countryIdISO2>CH</config:countryIdISO2>
+                <config:countryNameShort>Switzerland</config:countryNameShort>
+              </config:country>
+            </config:dwellingAddress>
+            <config:inCantonSince>2012-09-12</config:inCantonSince>
+            <config:nationality>
+              <config:countryId>8207</config:countryId>
+              <config:countryIdISO2>DE</config:countryIdISO2>
+              <config:countryNameShort>Germany</config:countryNameShort>
+            </config:nationality>
+          </config:foreigner>
           <config:position>5</config:position>
           <config:referenceOnPosition>01a.05</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
@@ -3435,7 +3465,7 @@
               </config:answerInfo>
               <config:answerInfo>
                 <config:language>it</config:language>
-                <config:answer>Si</config:answer>
+                <config:answer>Sì</config:answer>
               </config:answerInfo>
               <config:answerInfo>
                 <config:language>rm</config:language>
@@ -3556,7 +3586,7 @@
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>it</config:language>
-                  <config:answer>Si</config:answer>
+                  <config:answer>Sì</config:answer>
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>rm</config:language>
@@ -3650,7 +3680,7 @@
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>it</config:language>
-                  <config:answer>Si</config:answer>
+                  <config:answer>Sì</config:answer>
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>rm</config:language>
@@ -4408,10 +4438,10 @@
       <config:voterType>SWISSABROAD</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>2pCg47zEFOv0v7KMMArU9jHd08NsCM0iavTgc6yLPP0=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>OUINhLcbLWr5fUnyFBCV9RFzKwbL4VE3dYxpbaoZP1ZckA+D9aZ948w3xI0RlSyuNqM8Cr4V9CEG&#13;
-lURuis12XHDOaXpf3JQLQkEHqUUwSGTIjQe7q4iFivmiGR87FFpGlOpbTA+pjfcaChobuMP/t2C8&#13;
-f0zVswitFks7398E7Ut2hnFWHOXXNjSTemXKWtOctcim2Ep4KEwcGspqrJU8A4T1DdiKWMWt/z2J&#13;
-4nXauLdsK4ti3yUyqEjnBSbRAgq1S0NA5SaKCzpUC21HYw0Ls30jhJa11XuqPIcRow/TI+7GumVC&#13;
-iovaa1mSgdxlZElCKtlAYP5n1bZcFMaekjjtIakeC7+YUwW9OJkzx4VvTrEhTB5Hn0LalZ/jHhLI&#13;
-Wc0igKBo2A81dzMWYncNWyeY56VpW3vET4KzkpjwS+SWQYVL7rH3r82+d1elUeJ+F/yf8EAaFAmF&#13;
-QcXacdSRdc2+ttKA64Sq0fhCilh2jCMAa7nu4k+YV8er0Jobfb4E9hxu</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>RWNZP4mTpDCezTyzokp/4VNggPt0ChbkrFy867KYIrc=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>FW5VheALDMO7ZeoKPqw+w8tjvoxuTLve/3c+jYqwpZsH3D2wn8inRYCM0fA+gka6qu2tbfpVGUIv&#13;
+VaAo7zNfkxez0a2Z8Cb4MUCjwCJEDVtmBPetd3W1aspGJ21pYv7gIo9iiTKQ7osCp3Nasf/4nzKT&#13;
+J/qoGckfY2LrfA7CnOIsG1UKrx+T8D1/blwRr+74FLtrb4BekNJ3yKNhL0zYhdZjMv+kWhwPBH0N&#13;
+heGfFVQo+vQqzPYtfq3Zgh2EKHB6puvM58xchtKnA1NW5H8KV8wriqwXPrO3LPgI4Wvi/0iL5L5U&#13;
+2AusJix9kUhyOuMkuJK9EnoYaf6SI+OffIoA6/GSWqqyEL3a2UqNkNA4C25R/Za0LOGHyJkQV0Wx&#13;
+1LQ0r2aKnkBBga7hi3JlinV4Muxx+i43mhRTlxXxX4pMI1KLVDY6fkdTdiFsJP5qakg4XLy7mqsP&#13;
+6jGhyNpNkd+P0E7/m7KaONI3Sh2l18VFo5aDQOqG6jjLrIogdSwhb34R</ds:SignatureValue></ds:Signature></config:configuration>

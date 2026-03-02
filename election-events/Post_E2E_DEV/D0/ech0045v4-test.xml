@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- edited with XMLSpy v2019 rel. 3 sp1 (x64) (http://www.altova.com) by Post CH AG (Post CH AG) -->
-<eCH-0045:voterDelivery xmlns:eCH-0045="http://www.ech.ch/xmlns/eCH-0045/4" xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0058/5" xmlns:eCH-0007="http://www.ech.ch/xmlns/eCH-0007/6" xmlns:eCH-0010="http://www.ech.ch/xmlns/eCH-0010/7">
+<eCH-0045:voterDelivery xmlns:eCH-0045="http://www.ech.ch/xmlns/eCH-0045/4" xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0058/5" xmlns:eCH-0007="http://www.ech.ch/xmlns/eCH-0007/6" xmlns:eCH-0010="http://www.ech.ch/xmlns/eCH-0010/7" xmlns:eCH-0045-voterExt="http://www.evoting.ch/xmlns/ech0045VoterExtension/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<eCH-0045:deliveryHeader xmlns:eCH-0058="http://www.ech.ch/xmlns/eCH-0058/5">
 		<eCH-0058:senderId>CC EVO</eCH-0058:senderId>
 		<eCH-0058:messageId>XXXXXX-XXXX-XXXX-XXXX-XXXXXXXX</eCH-0058:messageId>
@@ -43,6 +43,21 @@
 							</eCH-0044:dateOfBirth>
 						</eCH-0045:personIdentification>
 						<eCH-0045:languageOfCorrespondance>de</eCH-0045:languageOfCorrespondance>
+						<eCH-0045:extension xsi:type="eCH-0045-voterExt:voterExtensionType">
+							<eCH-0045-voterExt:unstructuredPhysicalAddress>
+								<eCH-0045-voterExt:addressLine1>unstructured line1</eCH-0045-voterExt:addressLine1>
+								<eCH-0045-voterExt:addressLine2>unstructured line2</eCH-0045-voterExt:addressLine2>
+								<eCH-0045-voterExt:addressLine3>unstructured line3</eCH-0045-voterExt:addressLine3>
+								<eCH-0045-voterExt:addressLine4>unstructured line4</eCH-0045-voterExt:addressLine4>
+								<eCH-0045-voterExt:addressLine5>unstructured line5</eCH-0045-voterExt:addressLine5>
+								<eCH-0045-voterExt:addressLine6>unstructured line6</eCH-0045-voterExt:addressLine6>
+								<eCH-0045-voterExt:addressLine7>unstructured line7</eCH-0045-voterExt:addressLine7>
+								<eCH-0045-voterExt:country>
+									<eCH-0045-voterExt:countryIdISO2>CH</eCH-0045-voterExt:countryIdISO2>
+									<eCH-0045-voterExt:countryNameShort>Switzerland</eCH-0045-voterExt:countryNameShort>
+								</eCH-0045-voterExt:country>
+							</eCH-0045-voterExt:unstructuredPhysicalAddress>
+						</eCH-0045:extension>
 						<eCH-0045:placeOfOrigin xmlns:eCH-0011="http://www.ech.ch/xmlns/eCH-0011/8">
 							<eCH-0011:originName>Testingen</eCH-0011:originName>
 							<eCH-0011:canton>BE</eCH-0011:canton>
@@ -74,6 +89,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8560</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AM</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Armenia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -92,6 +108,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8560</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AM</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Armenia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -153,6 +170,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8560</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AM</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Armenia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -171,6 +189,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8560</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AM</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Armenia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -243,6 +262,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8560</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AM</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Armenia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -261,6 +281,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8560</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AM</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Armenia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -333,6 +354,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8560</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AM</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Armenia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -351,6 +373,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8560</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AM</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Armenia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -423,6 +446,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8560</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AM</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Armenia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -441,6 +465,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8560</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AM</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Armenia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -513,6 +538,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8560</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AM</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Armenia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -531,6 +557,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8560</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AM</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Armenia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -603,6 +630,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -621,6 +649,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -682,6 +711,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -700,6 +730,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -761,6 +792,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -779,6 +811,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -840,6 +873,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -919,6 +953,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -937,6 +972,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -979,6 +1015,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8202</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>AD</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Andorra</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -1003,6 +1040,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1021,6 +1059,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1063,6 +1102,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8202</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>AD</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Andorra</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -1087,6 +1127,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1105,6 +1146,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1147,6 +1189,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8202</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>AD</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Andorra</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -1171,6 +1214,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1189,6 +1233,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1231,6 +1276,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8202</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>AD</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Andorra</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -1255,6 +1301,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1273,6 +1320,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1315,6 +1363,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8202</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>AD</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Andorra</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -1339,6 +1388,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1357,6 +1407,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1399,6 +1450,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8202</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>AD</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Andorra</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -1423,6 +1475,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1441,6 +1494,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1483,6 +1537,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8202</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>AD</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Andorra</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -1507,6 +1562,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1525,6 +1581,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1567,6 +1624,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8202</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>AD</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Andorra</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -1591,6 +1649,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1609,6 +1668,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1651,6 +1711,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8202</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>AD</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Andorra</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -1675,6 +1736,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1693,6 +1755,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1735,6 +1798,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8202</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>AD</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Andorra</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -1759,6 +1823,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1777,6 +1842,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8202</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>AD</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Andorra</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1843,6 +1909,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1861,6 +1928,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1903,6 +1971,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -1927,6 +1996,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1945,6 +2015,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -1987,6 +2058,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -2011,6 +2083,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2029,6 +2102,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2071,6 +2145,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -2095,6 +2170,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2113,6 +2189,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2155,6 +2232,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -2179,6 +2257,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2197,6 +2276,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2239,6 +2319,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -2263,6 +2344,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2281,6 +2363,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2323,6 +2406,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -2347,6 +2431,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2365,6 +2450,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2407,6 +2493,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -2431,6 +2518,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2449,6 +2537,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2491,6 +2580,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -2515,6 +2605,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2533,6 +2624,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2575,6 +2667,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -2599,6 +2692,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2617,6 +2711,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2659,6 +2754,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -2683,6 +2779,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2701,6 +2798,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2743,6 +2841,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -2767,6 +2866,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2785,6 +2885,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2827,6 +2928,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -2851,6 +2953,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2869,6 +2972,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2911,6 +3015,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -2935,6 +3040,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2953,6 +3059,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -2995,6 +3102,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -3019,6 +3127,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3037,6 +3146,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3079,6 +3189,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -3103,6 +3214,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3121,6 +3233,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3163,6 +3276,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -3187,6 +3301,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3205,6 +3320,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3247,6 +3363,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -3271,6 +3388,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3289,6 +3407,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3331,6 +3450,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -3355,6 +3475,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3373,6 +3494,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3415,6 +3537,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8266</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>BY</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Belorussia</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -3439,6 +3562,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3457,6 +3581,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8266</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>BY</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Belorussia</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3499,6 +3624,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8304</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>DZ</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Algeria</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -3523,6 +3649,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8304</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>DZ</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Algeria</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3541,6 +3668,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8304</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>DZ</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Algeria</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3583,6 +3711,7 @@
 					</eCH-0045:swissAbroadPerson>
 					<eCH-0045:dateOfRegistration>2018-11-13</eCH-0045:dateOfRegistration>
 					<eCH-0045:residenceCountry xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+						<eCH-0008:countryId>8304</eCH-0008:countryId>
 						<eCH-0008:countryIdISO2>DZ</eCH-0008:countryIdISO2>
 						<eCH-0008:countryNameShort>Algeria</eCH-0008:countryNameShort>
 					</eCH-0045:residenceCountry>
@@ -3607,6 +3736,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8304</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>DZ</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Algeria</eCH-0010:countryNameShort>
 					</eCH-0010:country>
@@ -3625,6 +3755,7 @@
 					<eCH-0010:town>Testingen</eCH-0010:town>
 					<eCH-0010:foreignZipCode>1111</eCH-0010:foreignZipCode>
 					<eCH-0010:country>
+						<eCH-0010:countryId>8304</eCH-0010:countryId>
 						<eCH-0010:countryIdISO2>DZ</eCH-0010:countryIdISO2>
 						<eCH-0010:countryNameShort>Algeria</eCH-0010:countryNameShort>
 					</eCH-0010:country>
