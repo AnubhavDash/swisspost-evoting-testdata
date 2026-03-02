@@ -45,6 +45,32 @@
 				<positionNumber>1</positionNumber>
 			</vote>
 		</sorting>
+		<abstentionGroups>
+			<abstentionGroup>
+				<abstentionGroupIdentification>AB_GROUP_1</abstentionGroupIdentification>
+				<abstentionGroupDescriptions>
+					<abstentionGroupDescription>
+						<language>de</language>
+						<description>DE_Groupe de non-participation d'exemple</description>
+					</abstentionGroupDescription>
+					<abstentionGroupDescription>
+						<language>fr</language>
+						<description>Groupe de non-participation d'exemple</description>
+					</abstentionGroupDescription>
+					<abstentionGroupDescription>
+						<language>it</language>
+						<description>IT_Groupe de non-participation d'exemple</description>
+					</abstentionGroupDescription>
+					<abstentionGroupDescription>
+						<language>rm</language>
+						<description>RM_Groupe de non-participation d'exemple</description>
+					</abstentionGroupDescription>
+				</abstentionGroupDescriptions>
+				<elections>
+					<electionIdentification>majorz_test</electionIdentification>
+				</elections>
+			</abstentionGroup>
+		</abstentionGroups>
 	</contest>
 	<plugins>
 		<afterReadVoter>
