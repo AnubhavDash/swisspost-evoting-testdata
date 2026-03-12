@@ -1,6 +1,6 @@
 ﻿voterId;name;address;municipality;countryCode;unstructuredAddressLine1;unstructuredAddressLine2;unstructuredAddressLine3;unstructuredAddressLine4;unstructuredAddressLine5;unstructuredAddressLine6;unstructuredAddressLine7;blank1;municipalityId;birthdate;votingCardId;status;modification
-"200001";"Nachname 1 Testurne 2 Voll";"Strasse 2";"1111 Testingen";"AM";"";"";"";"";"";"";"";"";"1111";"1944-06-01";"C51FD3DF74A65B7500CFF9A13ECA37FA";"";""
-"200002";"Nachname 2 Testurne 2 Voll";"Strasse 2";"1111 Testingen";"AM";"";"";"";"";"";"";"";"";"1111";"1944-06-01";"549161683F741F5C39C60FA13ECA37FA";"";""
-"200003";"Nachname 3 Testurne 2 Voll";"Strasse 3";"1111 Testingen";"AM";"";"";"";"";"";"";"";"";"1111";"1944-06-01";"BF941A09EA4598374F061DA13ECA37FA";"";""
-"200004";"Nachname 4 Testurne 2 Voll";"Strasse 4";"1111 Testingen";"AM";"";"";"";"";"";"";"";"";"1111";"1944-06-01";"4BB4D02BD5CD3CE1AED5FFA13ECA37FA";"";""
-"200005";"Nachname 5 Testurne 2 Voll";"Strasse 5";"1111 Testingen";"AM";"";"";"";"";"";"";"";"";"1111";"1944-06-01";"4F366016B35DC29414AFD1A13ECA37FA";"";""
+"200001";"Nachname 1 Testurne 2 Voll";"Strasse 2";"1111 Testingen";"AM";"";"";"";"";"";"";"";"";"1111";"1944-06-01";"29839538EDBFF50B087523A13ECA37FA";"";""
+"200002";"Nachname 2 Testurne 2 Voll";"Strasse 2";"1111 Testingen";"AM";"";"";"";"";"";"";"";"";"1111";"1944-06-01";"60FB6551FF4B17D1EFFD45A13ECA37FA";"";""
+"200003";"Nachname 3 Testurne 2 Voll";"Strasse 3";"1111 Testingen";"AM";"";"";"";"";"";"";"";"";"1111";"1944-06-01";"E06C4D6C9D85D588400AD3A13ECA37FA";"";""
+"200004";"Nachname 4 Testurne 2 Voll";"Strasse 4";"1111 Testingen";"AM";"";"";"";"";"";"";"";"";"1111";"1944-06-01";"0F3394146E298AADA7E4BDA13ECA37FA";"";""
+"200005";"Nachname 5 Testurne 2 Voll";"Strasse 5";"1111 Testingen";"AM";"";"";"";"";"";"";"";"";"1111";"1944-06-01";"23007BB2FD46708EC7898EA13ECA37FA";"";""
