@@ -51,7 +51,7 @@
 				<abstentionGroupDescriptions>
 					<abstentionGroupDescription>
 						<language>de</language>
-						<description>DE_Groupe de non-participation d'exemple</description>
+						<description>Beispiel-Nichtteilnahmegruppe</description>
 					</abstentionGroupDescription>
 					<abstentionGroupDescription>
 						<language>fr</language>
@@ -59,11 +59,11 @@
 					</abstentionGroupDescription>
 					<abstentionGroupDescription>
 						<language>it</language>
-						<description>IT_Groupe de non-participation d'exemple</description>
+						<description>Gruppo di non partecipazione di esempio</description>
 					</abstentionGroupDescription>
 					<abstentionGroupDescription>
 						<language>rm</language>
-						<description>RM_Groupe de non-participation d'exemple</description>
+						<description>Gruppa da nunparticipanza d'exempel</description>
 					</abstentionGroupDescription>
 				</abstentionGroupDescriptions>
 				<elections>
