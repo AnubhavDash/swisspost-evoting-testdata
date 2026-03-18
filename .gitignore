@@ -90,3 +90,6 @@ fabric.properties
 
 # Robotframework
 .idea/RobotProjectPreferences.xml
+
+# Mise plugin
+.idea/mise.xml
