@@ -1,9 +1,6 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><!--
-  ~ (c) Copyright 2026 Swiss Post Ltd.
-  -->
-<config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/7" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-03-12T12:15:18</config:fileDate>
+    <config:fileDate>2025-05-09T11:55:52</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -68,6 +65,7 @@
         </config:electionGroupDescriptionInfo>
       </config:electionGroupDescription>
       <config:electionGroupPosition>2</config:electionGroupPosition>
+      <config:abstentionAllowed>false</config:abstentionAllowed>
       <config:electionInformation>
         <config:election>
           <config:electionIdentification>nrw_test</config:electionIdentification>
@@ -2954,6 +2952,7 @@
         </config:electionGroupDescriptionInfo>
       </config:electionGroupDescription>
       <config:electionGroupPosition>3</config:electionGroupPosition>
+      <config:abstentionAllowed>false</config:abstentionAllowed>
       <config:electionInformation>
         <config:election>
           <config:electionIdentification>majorz_test</config:electionIdentification>
@@ -3424,7 +3423,7 @@
               </config:answerInfo>
               <config:answerInfo>
                 <config:language>it</config:language>
-                <config:answer>Sì</config:answer>
+                <config:answer>Si</config:answer>
               </config:answerInfo>
               <config:answerInfo>
                 <config:language>rm</config:language>
@@ -3545,7 +3544,7 @@
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>it</config:language>
-                  <config:answer>Sì</config:answer>
+                  <config:answer>Si</config:answer>
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>rm</config:language>
@@ -3639,7 +3638,7 @@
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>it</config:language>
-                  <config:answer>Sì</config:answer>
+                  <config:answer>Si</config:answer>
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>rm</config:language>
@@ -3786,6 +3785,7 @@
             </config:tieBreakQuestion>
           </config:variantBallot>
         </config:ballot>
+        <config:abstentionAllowed>false</config:abstentionAllowed>
       </config:vote>
     </config:voteInformation>
   </config:contest>
@@ -4396,10 +4396,10 @@
       <config:voterType>SWISSABROAD</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Cxkc/0AlO4TlevCHFYUlGtA7X+dVVbkRYw7zFIYjzLU=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>N2I7OGxulHDFWUdejVXUZR9uVFVfav40v7Hf8ck5iopUNo/76QLaBKEzg1recFY+lWVzg6JOHU/w&#13;
-WhBR6aAgy8EyQvv+c6CddDdUOaknWkz3dx+Jsz4O3EcI+avRpEaSqVLGr1GrB49QdlaLpn1SL5sA&#13;
-szpxqROqjozVP/qfWnRgN7fYesqgYnAbu26XMvKSR/iXs3dmtdbPdMT1H49rGd92MZE1TN+ahf3L&#13;
-S3E/iRJ6pTzPdl0BZrotRjNRZsxSBRzN1tUj0b+0hAeRuzB4qSUGl91eCm6TDxu+7qypx+2v8Xax&#13;
-ExuRqyW+lg8lIOKc3yzkL/NpCKG3VIdtDpvzGlMgk03U3kD173rPTnn6N+3EAIkwRI9rN/zf1f2X&#13;
-wSHKaH6aCbTJvgoTMvtmKzlwRllifWamQqbwygMwaFQTSzfIIX3g6eoUsMycFMMDFzAdaY6k2Ig4&#13;
-Z2J1hjcVR9diNyS16sQgWHwimuHMj4CEh46wuqOM1VdDGloiYBpY4u1t</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>GJ4BPoYnH7Zv1taZRVUFLrvZzW1OR83SWEJAyP8ZRIg=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>bTV+gheSsgrB6N/01lNNNJaIznX3Csi2Z2FBOrJziuWi9HtNi204CHPhw57Wk1MkYo16k6XJHQM0&#13;
+xaLCNHYybzXj8sZG8JKjXY7pEzR8vB0fHgWxwNe7VMdA6T3mMT/f3gPkjj9RdsQeDqhmoAjtxHus&#13;
+e3jSjMx0P6bhRLr7K1kUUKtGnIOwHu7toOJDw8vl1JipL7Z2Rf+heeMARIaShTJvlVy2apR8Ur7T&#13;
++fjd9QcbnvRcSxszhUW9F7VNJ9fa+h1OpNkCLmJ0DtXNlxuTA8Lp3wFrvkHxe9ZR2My3pJWUo/Ut&#13;
+9eF64JtbbNd061h7lE162kbZ7lrwsbX0XDzS7UvwPOL/+rRVpIQMF1U3WW3qUwXRgQu4FFaun5Iq&#13;
+kxhEDGAWhM+Cht0tEbfaLUC76BoAHeddQtLjayG+dYhXt2yCEHBL4jYmUdfAS0aIeHY1uLg0x/Ca&#13;
+tc/3D2dOCM1tFeG1tLzDW9KBdltu3FTr8DjK6McXYZi9R9JBfPaakPD1</ds:SignatureValue></ds:Signature></config:configuration>
