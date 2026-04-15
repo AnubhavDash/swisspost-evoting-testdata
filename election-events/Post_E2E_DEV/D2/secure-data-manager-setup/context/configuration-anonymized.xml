@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/7" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2025-06-20T14:32:37</config:fileDate>
+    <config:fileDate>2026-03-09T17:35:51</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -65,7 +65,6 @@
         </config:electionGroupDescriptionInfo>
       </config:electionGroupDescription>
       <config:electionGroupPosition>2</config:electionGroupPosition>
-      <config:abstentionAllowed>false</config:abstentionAllowed>
       <config:electionInformation>
         <config:election>
           <config:electionIdentification>nrw_test</config:electionIdentification>
@@ -373,9 +372,24 @@
             <config:swissZipCode>9000</config:swissZipCode>
             <config:town>St.Gallen</config:town>
           </config:dwellingAddress>
-          <config:swiss>
-            <config:origin>?</config:origin>
-          </config:swiss>
+          <config:foreigner>
+            <config:residencePermit>01</config:residencePermit>
+            <config:dwellingAddress>
+              <config:town>Town</config:town>
+              <config:swissZipCode>2345</config:swissZipCode>
+              <config:country>
+                <config:countryId>8100</config:countryId>
+                <config:countryIdISO2>CH</config:countryIdISO2>
+                <config:countryNameShort>Switzerland</config:countryNameShort>
+              </config:country>
+            </config:dwellingAddress>
+            <config:inCantonSince>2001-01-01</config:inCantonSince>
+            <config:nationality>
+              <config:countryId>8212</config:countryId>
+              <config:countryIdISO2>FR</config:countryIdISO2>
+              <config:countryNameShort>France</config:countryNameShort>
+            </config:nationality>
+          </config:foreigner>
           <config:position>3</config:position>
           <config:referenceOnPosition>01a.03</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
@@ -597,9 +611,24 @@
             <config:swissZipCode>9000</config:swissZipCode>
             <config:town>St.Gallen</config:town>
           </config:dwellingAddress>
-          <config:swiss>
-            <config:origin>?</config:origin>
-          </config:swiss>
+          <config:foreigner>
+            <config:residencePermit>0102</config:residencePermit>
+            <config:dwellingAddress>
+              <config:town>St.Gallen</config:town>
+              <config:swissZipCode>9000</config:swissZipCode>
+              <config:country>
+                <config:countryId>8100</config:countryId>
+                <config:countryIdISO2>CH</config:countryIdISO2>
+                <config:countryNameShort>Switzerland</config:countryNameShort>
+              </config:country>
+            </config:dwellingAddress>
+            <config:inCantonSince>2012-09-12</config:inCantonSince>
+            <config:nationality>
+              <config:countryId>8207</config:countryId>
+              <config:countryIdISO2>DE</config:countryIdISO2>
+              <config:countryNameShort>Germany</config:countryNameShort>
+            </config:nationality>
+          </config:foreigner>
           <config:position>5</config:position>
           <config:referenceOnPosition>01a.05</config:referenceOnPosition>
           <config:eligibility>explicit</config:eligibility>
@@ -3000,7 +3029,6 @@
         </config:electionGroupDescriptionInfo>
       </config:electionGroupDescription>
       <config:electionGroupPosition>3</config:electionGroupPosition>
-      <config:abstentionAllowed>false</config:abstentionAllowed>
       <config:electionInformation>
         <config:election>
           <config:electionIdentification>majorz_test</config:electionIdentification>
@@ -3435,7 +3463,7 @@
               </config:answerInfo>
               <config:answerInfo>
                 <config:language>it</config:language>
-                <config:answer>Si</config:answer>
+                <config:answer>Sì</config:answer>
               </config:answerInfo>
               <config:answerInfo>
                 <config:language>rm</config:language>
@@ -3556,7 +3584,7 @@
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>it</config:language>
-                  <config:answer>Si</config:answer>
+                  <config:answer>Sì</config:answer>
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>rm</config:language>
@@ -3650,7 +3678,7 @@
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>it</config:language>
-                  <config:answer>Si</config:answer>
+                  <config:answer>Sì</config:answer>
                 </config:answerInfo>
                 <config:answerInfo>
                   <config:language>rm</config:language>
@@ -3797,9 +3825,34 @@
             </config:tieBreakQuestion>
           </config:variantBallot>
         </config:ballot>
-        <config:abstentionAllowed>false</config:abstentionAllowed>
       </config:vote>
     </config:voteInformation>
+    <config:abstentionGroups>
+      <config:abstentionGroup>
+        <config:abstentionGroupIdentification>AB_GROUP_1</config:abstentionGroupIdentification>
+        <config:abstentionGroupDescriptions>
+          <config:abstentionGroupDescription>
+            <config:language>de</config:language>
+            <config:description>Beispiel-Nichtteilnahmegruppe</config:description>
+          </config:abstentionGroupDescription>
+          <config:abstentionGroupDescription>
+            <config:language>fr</config:language>
+            <config:description>Groupe de non-participation d'exemple</config:description>
+          </config:abstentionGroupDescription>
+          <config:abstentionGroupDescription>
+            <config:language>it</config:language>
+            <config:description>Gruppo di non partecipazione di esempio</config:description>
+          </config:abstentionGroupDescription>
+          <config:abstentionGroupDescription>
+            <config:language>rm</config:language>
+            <config:description>Gruppa da nunparticipanza d'exempel</config:description>
+          </config:abstentionGroupDescription>
+        </config:abstentionGroupDescriptions>
+        <config:elections>
+          <config:electionIdentification>majorz_test</config:electionIdentification>
+        </config:elections>
+      </config:abstentionGroup>
+    </config:abstentionGroups>
   </config:contest>
   <config:authorizations>
     <config:authorization>
@@ -4408,10 +4461,10 @@
       <config:voterType>SWISSABROAD</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>2pCg47zEFOv0v7KMMArU9jHd08NsCM0iavTgc6yLPP0=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>Q0FBXVk9eNR5yQ23uf7a9kTvNTMCBYirtz8DmqmASZ7IkbC8Odakl+QrpLa+Ea29EDG990H3NfWf&#13;
-K+WbMAkMLEefpmH+QqlzgdAWVA2KBg8FZNiwXRyRPSH7Xfv3dMUI2NWX+z2SUOwuxn08Hw6hFk3X&#13;
-XCNI6+VmY7z/SG4wnsDIH1C2N2O8mAb5Uu9wgNuxfctrpd9MIpP4qwels1DeaOJr0Fc+VIxToNGy&#13;
-6jl0K8lgcc35BbP0wMq2FJkq99Q/iLBTGVRsP9LQa7mrMB54WP9VGv7ibAApqCy06AZ6b95cgxrF&#13;
-Punsb3TYmlBWHKffeZs/2CZg9wRZzGIXGpDb5l7qdsIQGdFQWeGE9rV07Q5gMWnafUJhu+bxrXsO&#13;
-bK2R21oz8HUUxoLDV2ysEwgJlLLl+1skPzg7icwGzHDzBhhjbh81kw6rge/BOcDxYpck3LgEDjwr&#13;
-YO/MkKABh/05kIvzrIC3eAqngdCvQXYrhcmxOg2sQtbg1+eQ2m9eEZZf</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>RX3cTMCiBAj6An/sMxTGwUF+9NhfFU8b0YGfrmM2154=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>M+hmb/X6M60+kszEA8Oyr1KMeecVZusk89RWMi6/mP5zQXp5ez/SmQ6GQOwflu12Tt/iBQTGzQkh&#13;
+/k+QyzoWwBBC03TA1vtvLK8DzoIlbuZJ6DWSzhw38edKA1olnT8MKUfeemboDyAjnyfJcHocb6J/&#13;
+ojG69HBN8WTWQgYkeFdX7qitOrhh0s1ZHkS+80YT3QBX+HsvNpPdQw94GiahOgbQVHoIqaHRDCaH&#13;
+StPUOB+qEr+5GDE2OnkqAp3JSlhmw66scLiuPsD3Gg7GLwaj5UurFYoz0ISZAybIf8kdcmdK++3r&#13;
+ULZVclLcy1tW41XXJpsP2pvAUXAcX+S0MMxkn94lyx0RcJesTctZzVFre/0yyYRnrvJU37Z9NQj1&#13;
+rTZSZpjMB+/olQex4w23GmBvIrhP+Uq1f3MCofHPFQdw/4HyISuLkiUBoft2GmHAWChoy1U+tqLV&#13;
+GRCq3DWGKEUMpuzx1fFGvcJeTLNCGwmrwM8AmxLKO1Uev9BFJcT0XltU</ds:SignatureValue></ds:Signature></config:configuration>
