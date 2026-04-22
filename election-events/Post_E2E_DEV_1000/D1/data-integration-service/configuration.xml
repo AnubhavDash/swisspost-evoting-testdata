@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-03-12T12:18:37</config:fileDate>
+    <config:fileDate>2026-04-21T17:27:01</config:fileDate>
     <config:voterTotal>1000</config:voterTotal>
   </config:header>
   <config:contest>
@@ -39,7 +39,7 @@
     <config:extendedAuthenticationKeys>
       <config:keyName>birthDate</config:keyName>
     </config:extendedAuthenticationKeys>
-    <config:electionGroupBallot>
+    <config:electionGroup>
       <config:electionGroupIdentification>nrw_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
       <config:domainOfInfluence>doid-ch1-mu</config:domainOfInfluence>
       <config:electionGroupDescription>
@@ -2972,8 +2972,8 @@
           <config:referencedList>9ef97382-006e-4e3d-b079-1b7e53da339b</config:referencedList>
         </config:listUnion>
       </config:electionInformation>
-    </config:electionGroupBallot>
-    <config:electionGroupBallot>
+    </config:electionGroup>
+    <config:electionGroup>
       <config:electionGroupIdentification>majorz_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
       <config:domainOfInfluence>doid-ct1-mu</config:domainOfInfluence>
       <config:electionGroupDescription>
@@ -3343,7 +3343,7 @@
           </config:returnCodeWriteInDescriptionInfo>
         </config:writeInPosition>
       </config:electionInformation>
-    </config:electionGroupBallot>
+    </config:electionGroup>
     <config:voteInformation>
       <config:vote>
         <config:voteIdentification>ch_test</config:voteIdentification>
@@ -45889,10 +45889,10 @@
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Nt38nSBH+H/6eG3sXmzKGH9pXiZ2xW3nU9JKfHtgs5M=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>h4wU+BBgBGVPCs/L5qVPb+onVDKAPXNcAFPZ3/mxCa+dlZpBdUuTcSIQ5O4ikshwxJcfySfbpbvw&#13;
-6rvuiHcBDKPbcAMtfQBjKvWDqWdp0vRZRtR95yZc4mbmnoZSZVDhjfA2P/3xHVfWE5f998n48Dp2&#13;
-2dCubmmTSI0+MCs3qhdSggvt2Rt8h43StzO9t2dCybzwO0D31Te0kSYreorZsmyrSsbpDUxxPCLp&#13;
-2Pm9H4A5ZQOcacqZkRQx9I0NFRzOnBjD/JNxtFu4UzFkb4c8BKcZuHmoRg+TJq4a/Xv/0wFe2bTd&#13;
-ZK8lFK+dwyzavBd0F0+BM2OqOSgclKV5arQLnpgJz3xuZfkGiH1KMmgBKeuAD3tBC/Ef20r5pahF&#13;
-XF+KzyjqieX0wo5u/znheZxhA2kgg8XEmoZYwh9gbr2pq5rXarjVGdHLbwCvxljQGeqKwN1q0qPf&#13;
-XHPEF/to8zoaEcsYOLk1GUCFTKUq3Ep9r2DVt1pWSNXpXJHoYXlGtjgJ</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>IkfI7hZSu0Te/rzpKDo/t77sFU2P+pUDxI1djT34zaY=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>dfYLxo0teBlb0TArU6HpiqojeP7LUSsD2QY/HQ8I4EUsJzuDni+qEGVFdddb+6hHXUEfFvq0kSPU&#13;
+c1aEN0sOlueeDR7gaHkUBxlFPkRLyZNR9oMU6Db6jVYnbpFUyOI1xg4yUJVSmEyQc7Huwxq2qFbu&#13;
+8l6I87zCx0JDn8YZkOSvcGQodUdcy9+KbkFWxbuJKKjPkAsp8pddgnGcHdMB3Wk5MtFQSxJ7XZx8&#13;
+wvjx7a5FCOQb1qvJmNY1SauhgUQE7Zkwx4j5T+vv8aUa/zsxrHoAR253E28L2M50Vw6A5HRRqkvN&#13;
+Y0s5f3tHOEngaeh5WdNixxVBh9YFIVmHJjqtCJJvTabBBP6rEmQiBCWC8r9mc1NyEHD0oYEL1aFl&#13;
+KPrzVA+2a9pb6tTzh9JUbUzvpZ/FIYtalaoaBUfSs0MMU005qi+ttQKkmZwAGpqL1yO6c/wQ+HtG&#13;
+CwWmPpgeiMJiW14YDBo2LDHTiNR14q8zmubmqVROn8hpPbrj+hOEBY0w</ds:SignatureValue></ds:Signature></config:configuration>

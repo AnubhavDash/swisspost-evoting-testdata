@@ -1,9 +1,6 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><!--
-  ~ (c) Copyright 2026 Swiss Post Ltd.
-  -->
-<config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-03-12T12:15:18</config:fileDate>
+    <config:fileDate>2026-04-21T17:34:48</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -42,7 +39,7 @@
     <config:extendedAuthenticationKeys>
       <config:keyName>birthDate</config:keyName>
     </config:extendedAuthenticationKeys>
-    <config:electionGroupBallot>
+    <config:electionGroup>
       <config:electionGroupIdentification>nrw_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
       <config:domainOfInfluence>doid-ch1-mu</config:domainOfInfluence>
       <config:electionGroupDescription>
@@ -2927,8 +2924,8 @@
           <config:referencedList>9ef97382-006e-4e3d-b079-1b7e53da339b</config:referencedList>
         </config:listUnion>
       </config:electionInformation>
-    </config:electionGroupBallot>
-    <config:electionGroupBallot>
+    </config:electionGroup>
+    <config:electionGroup>
       <config:electionGroupIdentification>majorz_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
       <config:domainOfInfluence>doid-ct1-mu</config:domainOfInfluence>
       <config:electionGroupDescription>
@@ -3334,7 +3331,7 @@
           </config:returnCodeWriteInDescriptionInfo>
         </config:writeInPosition>
       </config:electionInformation>
-    </config:electionGroupBallot>
+    </config:electionGroup>
     <config:voteInformation>
       <config:vote>
         <config:voteIdentification>ch_test</config:voteIdentification>
@@ -4396,10 +4393,10 @@
       <config:voterType>SWISSABROAD</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Cxkc/0AlO4TlevCHFYUlGtA7X+dVVbkRYw7zFIYjzLU=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>N2I7OGxulHDFWUdejVXUZR9uVFVfav40v7Hf8ck5iopUNo/76QLaBKEzg1recFY+lWVzg6JOHU/w&#13;
-WhBR6aAgy8EyQvv+c6CddDdUOaknWkz3dx+Jsz4O3EcI+avRpEaSqVLGr1GrB49QdlaLpn1SL5sA&#13;
-szpxqROqjozVP/qfWnRgN7fYesqgYnAbu26XMvKSR/iXs3dmtdbPdMT1H49rGd92MZE1TN+ahf3L&#13;
-S3E/iRJ6pTzPdl0BZrotRjNRZsxSBRzN1tUj0b+0hAeRuzB4qSUGl91eCm6TDxu+7qypx+2v8Xax&#13;
-ExuRqyW+lg8lIOKc3yzkL/NpCKG3VIdtDpvzGlMgk03U3kD173rPTnn6N+3EAIkwRI9rN/zf1f2X&#13;
-wSHKaH6aCbTJvgoTMvtmKzlwRllifWamQqbwygMwaFQTSzfIIX3g6eoUsMycFMMDFzAdaY6k2Ig4&#13;
-Z2J1hjcVR9diNyS16sQgWHwimuHMj4CEh46wuqOM1VdDGloiYBpY4u1t</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>km0a8lQ6cxsrb5rsFDwT/uGSzRs9GuKXV/KQBhWYqxk=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>YGHSQ7L7kJjR8fXe/hah7cWhWyTGUh6U0tSWjEXonFtCfu2FCuqO5buSHL2HuDoKHzSfkcNymUEr&#13;
+4L7R3Mwyin9qY8IT3naH+gFSnKPiILAfs1AWUGftxFwXcmwXEHqy0BYpllKG8hIVMQy+hoF8rO1P&#13;
+bnFZALc68PxQtHvKUUTx7Ei5wNkfbVQNPoxbFbL9edIWnz+BVD43cS5TmSYw5ZW+vfyhuTGEE4+0&#13;
+30iPb2b4qkczsZA5WZejSmD6zmAAU1XJfXK1jzfWOJF+1Xos7c5ctVD9uT26+jxg9MmnpzWm816x&#13;
+qNFhdI+gDB3iMGaZfa9qg7OqRZYx57k90Uf486RyYDa50k7dgqvA8UN58AUu2InnV5tceWQnQiNb&#13;
+6BiL9DMErU7Dhiz71vH8iT//3ujnd0NOYdjyDYGyvFfgwl04YH3kedTRqqlh3rPSuhyGE1y4nldW&#13;
+I1lImkyitFXaSd3641/oGFUs+ljXwS+cxszt46PplY359QxzUWcJeIED</ds:SignatureValue></ds:Signature></config:configuration>
