@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-03-12T12:18:37</config:fileDate>
+    <config:fileDate>2026-04-21T17:27:01</config:fileDate>
     <config:voterTotal>1000</config:voterTotal>
   </config:header>
   <config:contest>
@@ -39,7 +39,7 @@
     <config:extendedAuthenticationKeys>
       <config:keyName>birthDate</config:keyName>
     </config:extendedAuthenticationKeys>
-    <config:electionGroupBallot>
+    <config:electionGroup>
       <config:electionGroupIdentification>nrw_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
       <config:domainOfInfluence>doid-ch1-mu</config:domainOfInfluence>
       <config:electionGroupDescription>
@@ -2972,8 +2972,8 @@
           <config:referencedList>9ef97382-006e-4e3d-b079-1b7e53da339b</config:referencedList>
         </config:listUnion>
       </config:electionInformation>
-    </config:electionGroupBallot>
-    <config:electionGroupBallot>
+    </config:electionGroup>
+    <config:electionGroup>
       <config:electionGroupIdentification>majorz_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
       <config:domainOfInfluence>doid-ct1-mu</config:domainOfInfluence>
       <config:electionGroupDescription>
@@ -3343,7 +3343,7 @@
           </config:returnCodeWriteInDescriptionInfo>
         </config:writeInPosition>
       </config:electionInformation>
-    </config:electionGroupBallot>
+    </config:electionGroup>
     <config:voteInformation>
       <config:vote>
         <config:voteIdentification>ch_test</config:voteIdentification>
@@ -15889,10 +15889,10 @@
       <config:voterType>SWISSABROAD</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>qCI3udGDhbhkv2vV8QoWzjqozX5ttPunOySDWXu2jVA=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>Zmjm7T0St8+KhC/EEh4b2bpyGM/tNaTVCeiPbO38D+RsEfgT5kJF1u1nIs+ZcGUElhX6TFemfVIf&#13;
-nPmbeVx7MQwzfikexshk2rAdDbWPCxTAagiX5pZ1cAgnvwo+Ec9FVTgqIHK66NrpJAVznDSW6Mmo&#13;
-IBE/TLNlgZXlb4N53GCdkKW/6hpQ3wFJjqCOkM8QLMNJJEx2sRNZ6ZK8eiQf4+G7zGQjHFKOOxob&#13;
-v/LY7idMHWjUTG/5zPiK72Fs4OfF54khBEn1VcqOrM8EhH/a7jWB2joxbDMKg6x7sRTejCEboCRY&#13;
-SvIAx/PNI0xYirCkloWGKOLjsySWuMVjMvp75DsHz8gDg9mMu1yRl6pzze65hFX+CKBeZ8xTk+fc&#13;
-XAy/hBVsf2l3fUfblDTXNXF4xfaa1wHQz9VmwNzm3OUzNEfAHn43Ugtg47DFeMsKB4y5KRkToFXM&#13;
-4HVLAyTT0QYjCgJnUxEBCU/2b1sj4HvrlivfOE4mjQJh1liwCsp2zCGk</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Z6v1494Dtf1if2uNncVmPqmFBuphvtGxymp3L0t7sB8=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>hBUZ597IWkiSm1HrXgM9Ov8aVEvMCA5+O44R2h3dEfvjVLnbpaCeZtrhFLmiIdTFTYLYyJi9Fe4e&#13;
+oDPJwwpeUdyjCoNOfL/B2EISGVszSs6oh5nBM/jWc0j8B7aj5l+BQ5HJiqIFbQskwkBls40e6lz8&#13;
+NWdUKqwlqKu7XA0u/GJeK8EuA/FRQKkCh1QpPOhe5b+PtxptkzdfC/8wGQB2QLIk6oonKezzihko&#13;
+5/AbTLfVoSZmfKKpv5hYfssWQSdzCz1ux30tb25WclLpdVkqZaWu2/jTYba69fevl8M7zgTkvj1u&#13;
+qLg2eiimtKHeIyIYsGxq3vfHiall1jF5CGfTGfHDWM8LItBBOy0WSCOkSvsufb8N6PjfpKEJFrvu&#13;
+RGlHb6iW/NoTRCZga59K49zTxDx2Ow4+Dy1jSW26cZm4S64cwmvEljuORHjDo17lltpkMvJh38rk&#13;
+Yy5otWQMrdsZBu4rT64wId31ssjEOOK34DmZ4xGvWMK1gHfVOU6+BixE</ds:SignatureValue></ds:Signature></config:configuration>
