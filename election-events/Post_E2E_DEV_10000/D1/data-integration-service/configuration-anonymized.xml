@@ -1,6 +1,9 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><!--
+  ~ (c) Copyright 2026 Swiss Post Ltd.
+  -->
+<config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-04-21T17:28:00</config:fileDate>
+		<config:fileDate>2026-04-30T09:20:07</config:fileDate>
     <config:voterTotal>10000</config:voterTotal>
   </config:header>
   <config:contest>
@@ -3029,22 +3032,22 @@
               <config:ballotQuestionInfo>
                 <config:language>de</config:language>
                 <config:ballotQuestionTitle>Erster Vorschlag</config:ballotQuestionTitle>
-                <config:ballotQuestion>Wollen Sie den ersten «**Vorschlag**» annehmen?</config:ballotQuestion>
+								<config:ballotQuestion>Wollen Sie den ersten «[b]Vorschlag[/b]» annehmen?</config:ballotQuestion>
               </config:ballotQuestionInfo>
               <config:ballotQuestionInfo>
                 <config:language>fr</config:language>
                 <config:ballotQuestionTitle>Première Proposition</config:ballotQuestionTitle>
-                <config:ballotQuestion>Acceptez-vous la première «**proposition**» ?</config:ballotQuestion>
+								<config:ballotQuestion>Acceptez-vous la première «[b]proposition[/b]» ?</config:ballotQuestion>
               </config:ballotQuestionInfo>
               <config:ballotQuestionInfo>
                 <config:language>it</config:language>
                 <config:ballotQuestionTitle>Prima Proposta</config:ballotQuestionTitle>
-                <config:ballotQuestion>accettate la prima «**proposta**» ?</config:ballotQuestion>
+								<config:ballotQuestion>accettate la prima «[b]proposta[/b]» ?</config:ballotQuestion>
               </config:ballotQuestionInfo>
               <config:ballotQuestionInfo>
                 <config:language>rm</config:language>
                 <config:ballotQuestionTitle>Emprima Proposta</config:ballotQuestionTitle>
-                <config:ballotQuestion>acceptar l’emprima «**proposta**» ?</config:ballotQuestion>
+								<config:ballotQuestion>acceptar l’emprima «[b]proposta[/b]» ?</config:ballotQuestion>
               </config:ballotQuestionInfo>
             </config:ballotQuestion>
             <config:answer>
@@ -3244,22 +3247,22 @@
                 <config:ballotQuestionInfo>
                   <config:language>de</config:language>
                   <config:ballotQuestionTitle>Gegenvorschlag</config:ballotQuestionTitle>
-                  <config:ballotQuestion>Wollen Sie den **«Gegenvorschlag»** annehmen?</config:ballotQuestion>
+									<config:ballotQuestion>Wollen Sie den [b]«Gegenvorschlag»[/b] annehmen?</config:ballotQuestion>
                 </config:ballotQuestionInfo>
                 <config:ballotQuestionInfo>
                   <config:language>fr</config:language>
                   <config:ballotQuestionTitle>Contre Proposition</config:ballotQuestionTitle>
-                  <config:ballotQuestion>Acceptez-vous la **«contre proposition»** ?</config:ballotQuestion>
+									<config:ballotQuestion>Acceptez-vous la [b]«contre proposition»[/b] ?</config:ballotQuestion>
                 </config:ballotQuestionInfo>
                 <config:ballotQuestionInfo>
                   <config:language>it</config:language>
                   <config:ballotQuestionTitle>Contra Proposta</config:ballotQuestionTitle>
-                  <config:ballotQuestion>Accettare la **«contra proposta»** ?</config:ballotQuestion>
+									<config:ballotQuestion>Accettare la [b]«contra proposta»[/b] ?</config:ballotQuestion>
                 </config:ballotQuestionInfo>
                 <config:ballotQuestionInfo>
                   <config:language>rm</config:language>
                   <config:ballotQuestionTitle>Cuntra Proposta</config:ballotQuestionTitle>
-                  <config:ballotQuestion>Acceptar la **«cuntra proposta»** ?</config:ballotQuestion>
+									<config:ballotQuestion>Acceptar la [b]«cuntra proposta»[/b] ?</config:ballotQuestion>
                 </config:ballotQuestionInfo>
               </config:ballotQuestion>
               <config:answer>
@@ -3338,22 +3341,26 @@
                 <config:ballotQuestionInfo>
                   <config:language>de</config:language>
                   <config:ballotQuestionTitle>Bei Gleichstand</config:ballotQuestionTitle>
-                  <config:ballotQuestion>Bei *Gleichstand*: Wollen Sie den «**Vorschlag**» oder den **«Gegenvorschlag»** annehmen?</config:ballotQuestion>
+									<config:ballotQuestion>Bei [i]Gleichstand[/i]: Wollen Sie den «[b]Vorschlag[/b]» oder den [b]«Gegenvorschlag»[/b] annehmen?
+	                </config:ballotQuestion>
                 </config:ballotQuestionInfo>
                 <config:ballotQuestionInfo>
                   <config:language>fr</config:language>
                   <config:ballotQuestionTitle>En cas d'égalité</config:ballotQuestionTitle>
-                  <config:ballotQuestion>En cas d'*égalité* : voulez-vous accepter «**la proposition**» ou la **«contre-proposition»** ?</config:ballotQuestion>
+									<config:ballotQuestion>En cas d'[i]égalité[/i] : voulez-vous accepter «[b]la proposition[/b]» ou la [b]«contre-proposition»[/b]?
+	                </config:ballotQuestion>
                 </config:ballotQuestionInfo>
                 <config:ballotQuestionInfo>
                   <config:language>it</config:language>
                   <config:ballotQuestionTitle>In caso di parità di voti</config:ballotQuestionTitle>
-                  <config:ballotQuestion>In caso di *parità di voti*: volete accettare la «**proposta**» o la **«controproposta»**?</config:ballotQuestion>
+									<config:ballotQuestion>In caso di [i]parità di voti[/i]: volete accettare la «[b]proposta[/b]» o la [b]«controproposta»[/b]?
+	                </config:ballotQuestion>
                 </config:ballotQuestionInfo>
                 <config:ballotQuestionInfo>
                   <config:language>rm</config:language>
                   <config:ballotQuestionTitle>En connex cun l’egualitad</config:ballotQuestionTitle>
-                  <config:ballotQuestion>En connex cun l’*egualitad*: vulais Vus acceptar la «**proposta**» u la **«cuntraproposta»**?</config:ballotQuestion>
+									<config:ballotQuestion>En connex cun l’[i]egualitad[/i]: vulais Vus acceptar la «[b]proposta[/b]» u la [b]«cuntraproposta»[/b]?
+	                </config:ballotQuestion>
                 </config:ballotQuestionInfo>
               </config:ballotQuestion>
               <config:answer>
@@ -123450,10 +123457,25 @@
       <config:voterType>SWISSRESIDENT</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>UL9qGy2TRsUItoNIY3SnemX1FZhdD+1o6o6c+7KcgJI=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>XND772LASnWGXHrmX19Qhz7cMGBu05zUF4hQ4P1CzG4wRfhvnucgm2jlqZ2PT5w6yAzt2OaIHr3Q&#13;
-vHdSDZnAiGl6louq86vsz/5goie/x/ri8pbAzeiM90um5BE6Px0PQWpWSyM+Tfghnsd3fW877Gjr&#13;
-CGcaFq8XecPFeX681J4xgvDxjg+G2tu1C6ZxJJdgXLEutEkXpz1WtK4bvUc5R5oqFVhpbu2Pcgu+&#13;
-I4zXS1GUsWJ56opx054LfT8546zVCcxWM9zN93ECsxkm0poZ09v3HcPUVKl6+rljNmJ95eUz+zah&#13;
-/Jb32xA/HK4vrO6WYQHzZ86c3Jru2ZItf7fayh000/uQ1zwejTXF4pTEUQi4TMAz9t7XQu4l8M5r&#13;
-ZGCX2VUZEoU5oqesSSPL9qrHV37tUBFi/lPQ2yu3/k/MYRvT6dGgISumXshPaQxDpRiLx+iX6B6U&#13;
-Cee98rf0NddMVU6OtU7n1+XlCzZb2V1wy31J0a6DWseF51vRSjVdIFek</ds:SignatureValue></ds:Signature></config:configuration>
+	<ds:Signature>
+		<ds:SignedInfo>
+			<ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/>
+			<ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/>
+			<ds:Reference URI="">
+				<ds:Transforms>
+					<ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+				</ds:Transforms>
+				<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+				<ds:DigestValue>EWE9ViMDnpv5wFD2NWZQymPQlJcDdBNIZD6xzxj3PBI=</ds:DigestValue>
+			</ds:Reference>
+		</ds:SignedInfo>
+		<ds:SignatureValue>DLQWNi33kFgRC5529KPHnvNo+aXXpKvKgdYBjxEh2owDMi+/AnkHhYS8vjGZ4T21lX1sebpNkULU&#13;
+			YTInFmOIIm0bIJ5Vb1R3/mCqtNhEWe2zaKPJLsYPW13JvKaZalTz4JftvxvF0Fm3OwmTKwiBMzaF&#13;
+			cbCfY6wiZFQvJgIC4D2QNFOTkfo3R8kt9UC6S+XBduxFbEfNsABwMwrB6tzx9tTprnNz5QjzWUKU&#13;
+			FAQatEEaq5Po7iDLxww6+paeSQGuhP1Dy6pEwOgT1L4eQBKG4Nz/zplb8tuSbNId0V25A34i7Phh&#13;
+			VRVsjIP9pzowv4lrZ8CRA1kuMCENN6wXJgvMT0DEjZB1wTn33jpT6rDafh3kckkW0z640TKG0faV&#13;
+			GxCdL37kkDX35kjyz8WuiVqt2MlGNRpgKs1n5Ouid15p+JOQNHo/n3Lkx7Zs/ZINxX+lXLTs4oRt&#13;
+			YriP3zXbgTly42P41rXlQ7fme+2PbCq9we2ipOm2H8KFNOtle9TsEkBh
+		</ds:SignatureValue>
+	</ds:Signature>
+</config:configuration>
