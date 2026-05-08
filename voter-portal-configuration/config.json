@@ -1,5 +1,5 @@
 {
-    "extendedAuthenticationFactorType": "birthDate",
+    "identification": "dob",
     "contestsCapabilities": {
         "writeIns": true
     },

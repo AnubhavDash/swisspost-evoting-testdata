@@ -1,5 +1,12 @@
 # Changelog
 
+## Release 1.5.3
+
+Release 1.5.3 contains maintenance updates with the following changes:
+
+* Updated tools.
+* Minor alignments of test data.
+
 ## Release 1.5.2
 
 Release 1.5.2 is a minor maintenance patch containing the following changes:
