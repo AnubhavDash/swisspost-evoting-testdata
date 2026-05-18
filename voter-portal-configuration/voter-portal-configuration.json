@@ -3,6 +3,7 @@
     "contestsCapabilities": {
         "writeIns": true
     },
+    "landingPageRedirectUrl": "",
     "requestTimeout": {
         "authenticateVoter": 30000,
         "sendVote": 120000,
