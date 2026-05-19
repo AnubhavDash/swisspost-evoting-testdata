@@ -184,9 +184,24 @@
               <eCH-0010:countryNameShort>Schweiz</eCH-0010:countryNameShort>
             </eCH-0010:country>
           </eCH-0155:dwellingAddress>
-          <eCH-0155:swiss>
-            <eCH-0155:origin>?</eCH-0155:origin>
-          </eCH-0155:swiss>
+          <eCH-0155:foreigner>
+            <eCH-0155:residencePermit>01</eCH-0155:residencePermit>
+            <eCH-0155:dwellingAddress xmlns:eCH-0010="http://www.ech.ch/xmlns/eCH-0010/6">
+              <eCH-0010:town>Town</eCH-0010:town>
+              <eCH-0010:swissZipCode>2345</eCH-0010:swissZipCode>
+              <eCH-0010:country>
+                <eCH-0010:countryId>8100</eCH-0010:countryId>
+                <eCH-0010:countryIdISO2>CH</eCH-0010:countryIdISO2>
+                <eCH-0010:countryNameShort>Switzerland</eCH-0010:countryNameShort>
+              </eCH-0010:country>
+            </eCH-0155:dwellingAddress>
+            <eCH-0155:inCantonSince>2001-01-01</eCH-0155:inCantonSince>
+            <eCH-0155:nationality xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+              <eCH-0008:countryId>8212</eCH-0008:countryId>
+              <eCH-0008:countryIdISO2>FR</eCH-0008:countryIdISO2>
+              <eCH-0008:countryNameShort>France</eCH-0008:countryNameShort>
+            </eCH-0155:nationality>
+          </eCH-0155:foreigner>
           <eCH-0155:mrMrs>2</eCH-0155:mrMrs>
           <eCH-0155:incumbentYesNo>true</eCH-0155:incumbentYesNo>
           <eCH-0155:candidateReference>01a.03</eCH-0155:candidateReference>
@@ -266,9 +281,23 @@
               <eCH-0010:countryNameShort>Schweiz</eCH-0010:countryNameShort>
             </eCH-0010:country>
           </eCH-0155:dwellingAddress>
-          <eCH-0155:swiss>
-            <eCH-0155:origin>?</eCH-0155:origin>
-          </eCH-0155:swiss>
+          <eCH-0155:foreigner>
+            <eCH-0155:residencePermit>0102</eCH-0155:residencePermit>
+            <eCH-0155:dwellingAddress xmlns:eCH-0010="http://www.ech.ch/xmlns/eCH-0010/6">
+              <eCH-0010:town>St.Gallen</eCH-0010:town>
+              <eCH-0010:swissZipCode>9000</eCH-0010:swissZipCode>
+              <eCH-0010:country>
+                <eCH-0010:countryId>8100</eCH-0010:countryId>
+                <eCH-0010:countryIdISO2>CH</eCH-0010:countryIdISO2>
+                <eCH-0010:countryNameShort>Switzerland</eCH-0010:countryNameShort>
+              </eCH-0010:country>
+            </eCH-0155:dwellingAddress>
+            <eCH-0155:inCantonSince>2012-09-12</eCH-0155:inCantonSince>
+            <eCH-0155:nationality xmlns:eCH-0008="http://www.ech.ch/xmlns/eCH-0008/3">
+              <eCH-0008:countryIdISO2>DE</eCH-0008:countryIdISO2>
+              <eCH-0008:countryNameShort>Germany</eCH-0008:countryNameShort>
+            </eCH-0155:nationality>
+          </eCH-0155:foreigner>
           <eCH-0155:mrMrs>2</eCH-0155:mrMrs>
           <eCH-0155:incumbentYesNo>true</eCH-0155:incumbentYesNo>
           <eCH-0155:candidateReference>01a.05</eCH-0155:candidateReference>
