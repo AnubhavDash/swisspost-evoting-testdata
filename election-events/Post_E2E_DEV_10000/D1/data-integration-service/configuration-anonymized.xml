@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-05-06T15:21:56</config:fileDate>
+    <config:fileDate>2026-05-18T16:01:26</config:fileDate>
     <config:voterTotal>10000</config:voterTotal>
   </config:header>
   <config:contest>
@@ -3426,6 +3426,86 @@
         </config:ballot>
       </config:vote>
     </config:voteInformation>
+    <config:presentationGroups>
+      <config:presentationGroup>
+        <config:presentationGroupIdentification>PRESENTATION_GROUP_1</config:presentationGroupIdentification>
+        <config:presentationGroupDescriptions>
+          <config:presentationGroupDescription>
+            <config:language>de</config:language>
+            <config:description>Beispielabstimmung</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>fr</config:language>
+            <config:description>Votation d'exemple</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>it</config:language>
+            <config:description>Votazione d'esempio</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>rm</config:language>
+            <config:description>votaziun d'exempel</config:description>
+          </config:presentationGroupDescription>
+        </config:presentationGroupDescriptions>
+        <config:abstention>false</config:abstention>
+        <config:position>1</config:position>
+        <config:votes>
+          <config:voteIdentification>ch_test</config:voteIdentification>
+        </config:votes>
+      </config:presentationGroup>
+      <config:presentationGroup>
+        <config:presentationGroupIdentification>PRESENTATION_GROUP_2</config:presentationGroupIdentification>
+        <config:presentationGroupDescriptions>
+          <config:presentationGroupDescription>
+            <config:language>de</config:language>
+            <config:description>Beispielwahl mit Listen</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>fr</config:language>
+            <config:description>Election d'exemple avec listes</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>it</config:language>
+            <config:description>Elezioni d'esempio con lista</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>rm</config:language>
+            <config:description>Elecziuns d'exempel cun glistas</config:description>
+          </config:presentationGroupDescription>
+        </config:presentationGroupDescriptions>
+        <config:abstention>false</config:abstention>
+        <config:position>2</config:position>
+        <config:electionGroups>
+          <config:electionGroupIdentification>nrw_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
+        </config:electionGroups>
+      </config:presentationGroup>
+      <config:presentationGroup>
+        <config:presentationGroupIdentification>PRESENTATION_GROUP_3</config:presentationGroupIdentification>
+        <config:presentationGroupDescriptions>
+          <config:presentationGroupDescription>
+            <config:language>de</config:language>
+            <config:description>Beispielwahl mit Write-Ins</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>fr</config:language>
+            <config:description>Election d'exemple avec Write-Ins</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>it</config:language>
+            <config:description>Elezioni d'esempio con Write-Ins</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>rm</config:language>
+            <config:description>Elecziuns d'exempel cun Write-Ins</config:description>
+          </config:presentationGroupDescription>
+        </config:presentationGroupDescriptions>
+        <config:abstention>false</config:abstention>
+        <config:position>3</config:position>
+        <config:electionGroups>
+          <config:electionGroupIdentification>majorz_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
+        </config:electionGroups>
+      </config:presentationGroup>
+    </config:presentationGroups>
   </config:contest>
   <config:authorizations>
     <config:authorization>
@@ -123450,10 +123530,10 @@
       <config:voterType>SWISSRESIDENT</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>+CkUpUBpyd5SO0Pz9qrLWhM9OfHxdjPAip8Cl1PDQE8=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>RH7Z70FXKDBSLSvOArxUi89yWotJ6thZK7MCP/t86MqsSLpJ2G3bL1VgtPUk6tdCGQyj90U6n64F&#13;
-VrbulTx6HuzLnjaZJLadex0+YIM6R/5kINlL4XeW749SQxQTDxiwvqqNd5ZHPMQ21Civvtw9Zaqi&#13;
-rGOt8pk5mO8XcT61VFOqEw4kQvsaLCPdMuRHVqNAVuisbPXxIF0Y7exp0wOesFZt0Jj+/coYjje9&#13;
-cOrZ+XjuN0qIuzEnsESSD+Vm2jnUvP2yUiBMkqw1yv2xatzHUIAers3IonhOeTB0rpS1xewB0elz&#13;
-bkJk+wuplXVQ9STsTVWYPRLIMrbSWXJ+Sgh6CXs+dFy0z1hizp5taX/jzBm4H9rAE0D6BVHEYy6w&#13;
-oF2dDgMDhMKC+a+T5eVOh0QPrHAfEATwJaz1T+sIA1pnsWFQ9E/8Vjfd2dsbn9i8ts8H+clPGHR/&#13;
-7Ot9npItPYhBwM0YHSMDRG8FBpKXk+Iuukc5gh8q/La4IiU86uZo+C0W</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>CdrPTy9tNlmZrv0ODjXisHTIJ4AOhk8LtZkMTKkBSIE=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>PzeErMGQbyzRKdR6+8U2CpLZ3bjX+dszrEg/C8oh9JkdpZDDXy2TzvM+TM4BgJsOsVWuDLxvzh+L&#13;
+hfmYBt191jIC8ef05k5HXNso1hAKPIzOFHeyUeO8zZvvQ6xVyrCglGf3Svl9BeOEQp+ArKjMpO7w&#13;
+tsM1y0WdkN8HbjyiILfYWY8B5bXAEcyi+5owdFHI4a7UvmBzjING/5ee1EIZ5MTdIxKKKTIKxkns&#13;
+R/kWiNWHa/p7jle4n9hk8Du+68g4OXfeRLizv5MFyo4v5m/HKqT0Wqr+bjOF3tUTI6tcm1obp7Jg&#13;
+o3Qp0uzmrtBpickLOIi+7BcX/W0u4+a5OdZuDQ/I2qKHeuYppT9fxdxndxslypB9oSaoPj8ul40g&#13;
+g/eDE7rkpSz3roaksvjtyOUT8Z0iqNyfZNLD7bnLTlby/N+bQfNNekqqF+nbWBE0sSP8jFp9vbfF&#13;
+OQrSkKfT80u4zoWqLqdqhEFVMy/3Iz56DDeW6NEhqzcnapFtjQ8j4AVt</ds:SignatureValue></ds:Signature></config:configuration>

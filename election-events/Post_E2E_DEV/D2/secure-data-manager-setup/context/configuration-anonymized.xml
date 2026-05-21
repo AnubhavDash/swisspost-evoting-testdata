@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-04-21T15:49:12</config:fileDate>
+    <config:fileDate>2026-05-18T16:00:23</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -3430,22 +3430,22 @@
               <config:ballotQuestionInfo>
                 <config:language>de</config:language>
                 <config:ballotQuestionTitle>Erster Vorschlag</config:ballotQuestionTitle>
-                <config:ballotQuestion>Wollen Sie den ersten «**Vorschlag**» annehmen?</config:ballotQuestion>
+                <config:ballotQuestion>Wollen Sie den ersten «[b]Vorschlag[/b]» annehmen?</config:ballotQuestion>
               </config:ballotQuestionInfo>
               <config:ballotQuestionInfo>
                 <config:language>fr</config:language>
                 <config:ballotQuestionTitle>Première Proposition</config:ballotQuestionTitle>
-                <config:ballotQuestion>Acceptez-vous la première «**proposition**» ?</config:ballotQuestion>
+                <config:ballotQuestion>Acceptez-vous la première «[b]proposition[/b]» ?</config:ballotQuestion>
               </config:ballotQuestionInfo>
               <config:ballotQuestionInfo>
                 <config:language>it</config:language>
                 <config:ballotQuestionTitle>Prima Proposta</config:ballotQuestionTitle>
-                <config:ballotQuestion>accettate la prima «**proposta**» ?</config:ballotQuestion>
+                <config:ballotQuestion>accettate la prima «[b]proposta[/b]» ?</config:ballotQuestion>
               </config:ballotQuestionInfo>
               <config:ballotQuestionInfo>
                 <config:language>rm</config:language>
                 <config:ballotQuestionTitle>Emprima Proposta</config:ballotQuestionTitle>
-                <config:ballotQuestion>acceptar l’emprima «**proposta**» ?</config:ballotQuestion>
+                <config:ballotQuestion>acceptar l’emprima «[b]proposta[/b]» ?</config:ballotQuestion>
               </config:ballotQuestionInfo>
             </config:ballotQuestion>
             <config:answer>
@@ -3645,22 +3645,22 @@
                 <config:ballotQuestionInfo>
                   <config:language>de</config:language>
                   <config:ballotQuestionTitle>Gegenvorschlag</config:ballotQuestionTitle>
-                  <config:ballotQuestion>Wollen Sie den **«Gegenvorschlag»** annehmen?</config:ballotQuestion>
+                  <config:ballotQuestion>Wollen Sie den [b]«Gegenvorschlag»[/b] annehmen?</config:ballotQuestion>
                 </config:ballotQuestionInfo>
                 <config:ballotQuestionInfo>
                   <config:language>fr</config:language>
                   <config:ballotQuestionTitle>Contre Proposition</config:ballotQuestionTitle>
-                  <config:ballotQuestion>Acceptez-vous la **«contre proposition»** ?</config:ballotQuestion>
+                  <config:ballotQuestion>Acceptez-vous la [b]«contre proposition»[/b] ?</config:ballotQuestion>
                 </config:ballotQuestionInfo>
                 <config:ballotQuestionInfo>
                   <config:language>it</config:language>
                   <config:ballotQuestionTitle>Contra Proposta</config:ballotQuestionTitle>
-                  <config:ballotQuestion>Accettare la **«contra proposta»** ?</config:ballotQuestion>
+                  <config:ballotQuestion>Accettare la [b]«contra proposta»[/b] ?</config:ballotQuestion>
                 </config:ballotQuestionInfo>
                 <config:ballotQuestionInfo>
                   <config:language>rm</config:language>
                   <config:ballotQuestionTitle>Cuntra Proposta</config:ballotQuestionTitle>
-                  <config:ballotQuestion>Acceptar la **«cuntra proposta»** ?</config:ballotQuestion>
+                  <config:ballotQuestion>Acceptar la [b]«cuntra proposta»[/b] ?</config:ballotQuestion>
                 </config:ballotQuestionInfo>
               </config:ballotQuestion>
               <config:answer>
@@ -3739,22 +3739,22 @@
                 <config:ballotQuestionInfo>
                   <config:language>de</config:language>
                   <config:ballotQuestionTitle>Bei Gleichstand</config:ballotQuestionTitle>
-                  <config:ballotQuestion>Bei *Gleichstand*: Wollen Sie den «**Vorschlag**» oder den **«Gegenvorschlag»** annehmen?</config:ballotQuestion>
+                  <config:ballotQuestion>Bei [i]Gleichstand[/i]: Wollen Sie den «[b]Vorschlag[/b]» oder den [b]«Gegenvorschlag»[/b] annehmen?</config:ballotQuestion>
                 </config:ballotQuestionInfo>
                 <config:ballotQuestionInfo>
                   <config:language>fr</config:language>
                   <config:ballotQuestionTitle>En cas d'égalité</config:ballotQuestionTitle>
-                  <config:ballotQuestion>En cas d'*égalité* : voulez-vous accepter «**la proposition**» ou la **«contre-proposition»** ?</config:ballotQuestion>
+                  <config:ballotQuestion>En cas d'[i]égalité[/i] : voulez-vous accepter «[b]la proposition[/b]» ou la [b]«contre-proposition»[/b]?</config:ballotQuestion>
                 </config:ballotQuestionInfo>
                 <config:ballotQuestionInfo>
                   <config:language>it</config:language>
                   <config:ballotQuestionTitle>In caso di parità di voti</config:ballotQuestionTitle>
-                  <config:ballotQuestion>In caso di *parità di voti*: volete accettare la «**proposta**» o la **«controproposta»**?</config:ballotQuestion>
+                  <config:ballotQuestion>In caso di [i]parità di voti[/i]: volete accettare la «[b]proposta[/b]» o la [b]«controproposta»[/b]?</config:ballotQuestion>
                 </config:ballotQuestionInfo>
                 <config:ballotQuestionInfo>
                   <config:language>rm</config:language>
                   <config:ballotQuestionTitle>En connex cun l’egualitad</config:ballotQuestionTitle>
-                  <config:ballotQuestion>En connex cun l’*egualitad*: vulais Vus acceptar la «**proposta**» u la **«cuntraproposta»**?</config:ballotQuestion>
+                  <config:ballotQuestion>En connex cun l’[i]egualitad[/i]: vulais Vus acceptar la «[b]proposta[/b]» u la [b]«cuntraproposta»[/b]?</config:ballotQuestion>
                 </config:ballotQuestionInfo>
               </config:ballotQuestion>
               <config:answer>
@@ -3827,32 +3827,86 @@
         </config:ballot>
       </config:vote>
     </config:voteInformation>
-    <config:abstentionGroups>
-      <config:abstentionGroup>
-        <config:abstentionGroupIdentification>AB_GROUP_1</config:abstentionGroupIdentification>
-        <config:abstentionGroupDescriptions>
-          <config:abstentionGroupDescription>
+    <config:presentationGroups>
+      <config:presentationGroup>
+        <config:presentationGroupIdentification>PRESENTATION_GROUP_1</config:presentationGroupIdentification>
+        <config:presentationGroupDescriptions>
+          <config:presentationGroupDescription>
             <config:language>de</config:language>
-            <config:description>Beispiel-Nichtteilnahmegruppe</config:description>
-          </config:abstentionGroupDescription>
-          <config:abstentionGroupDescription>
+            <config:description>Beispielabstimmung</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
             <config:language>fr</config:language>
-            <config:description>Groupe de non-participation d'exemple</config:description>
-          </config:abstentionGroupDescription>
-          <config:abstentionGroupDescription>
+            <config:description>Votation d'exemple</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
             <config:language>it</config:language>
-            <config:description>Gruppo di non partecipazione di esempio</config:description>
-          </config:abstentionGroupDescription>
-          <config:abstentionGroupDescription>
+            <config:description>Votazione d'esempio</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
             <config:language>rm</config:language>
-            <config:description>Gruppa da nunparticipanza d'exempel</config:description>
-          </config:abstentionGroupDescription>
-        </config:abstentionGroupDescriptions>
-        <config:elections>
-          <config:electionIdentification>majorz_test</config:electionIdentification>
-        </config:elections>
-      </config:abstentionGroup>
-    </config:abstentionGroups>
+            <config:description>votaziun d'exempel</config:description>
+          </config:presentationGroupDescription>
+        </config:presentationGroupDescriptions>
+        <config:abstention>false</config:abstention>
+        <config:position>1</config:position>
+        <config:votes>
+          <config:voteIdentification>ch_test</config:voteIdentification>
+        </config:votes>
+      </config:presentationGroup>
+      <config:presentationGroup>
+        <config:presentationGroupIdentification>PRESENTATION_GROUP_2</config:presentationGroupIdentification>
+        <config:presentationGroupDescriptions>
+          <config:presentationGroupDescription>
+            <config:language>de</config:language>
+            <config:description>Beispielwahl mit Listen</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>fr</config:language>
+            <config:description>Election d'exemple avec listes</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>it</config:language>
+            <config:description>Elezioni d'esempio con lista</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>rm</config:language>
+            <config:description>Elecziuns d'exempel cun glistas</config:description>
+          </config:presentationGroupDescription>
+        </config:presentationGroupDescriptions>
+        <config:abstention>false</config:abstention>
+        <config:position>2</config:position>
+        <config:electionGroups>
+          <config:electionGroupIdentification>nrw_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
+        </config:electionGroups>
+      </config:presentationGroup>
+      <config:presentationGroup>
+        <config:presentationGroupIdentification>PRESENTATION_GROUP_3</config:presentationGroupIdentification>
+        <config:presentationGroupDescriptions>
+          <config:presentationGroupDescription>
+            <config:language>de</config:language>
+            <config:description>Beispielwahl mit Write-Ins</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>fr</config:language>
+            <config:description>Election d'exemple avec Write-Ins</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>it</config:language>
+            <config:description>Elezioni d'esempio con Write-Ins</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>rm</config:language>
+            <config:description>Elecziuns d'exempel cun Write-Ins</config:description>
+          </config:presentationGroupDescription>
+        </config:presentationGroupDescriptions>
+        <config:abstention>false</config:abstention>
+        <config:position>3</config:position>
+        <config:electionGroups>
+          <config:electionGroupIdentification>majorz_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
+        </config:electionGroups>
+      </config:presentationGroup>
+    </config:presentationGroups>
   </config:contest>
   <config:authorizations>
     <config:authorization>
@@ -4461,10 +4515,10 @@
       <config:voterType>SWISSABROAD</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>a/Zbqv68zdjOP6PJWnRZ8tH3J058WLzQztwQRwJWd50=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>IZn8FAGuhSRo8JbcxOGtf9cr9FsBS2t+QN47q9KWQf0C1Nj81ZXz8FSO/nG7s62z/EwshZ8ioenW&#13;
-7wp/Kk6wXm7FWdXJ20qG5qqBKBcaenwA1QXA61MSPFbzZ/M9pmBSYtHB4+N604aD9RX1peQ/JqeP&#13;
-rzkJMKENK2zFbpSejPpj9utpe4Yfnd+qBEvt+QRPfxKlt4YJJQYy+j3EeIzSFMO8CdQgez8X7LlN&#13;
-xKCXIp4hUyxDJIF23h+CokN6VWfLhCZGGhwWE3p8i01ySUTfmVbM9j6h3v/zd4vb1qrQE5iscdcO&#13;
-E+LgUbSDDsBsttbKWdkY27lfkEuWBt/GlwOQh4T0f4se/xAy/jkgbK0/o9Jr0t7yut+vmk80cX1v&#13;
-qsVNDrzdV3D/WRNwLjgueo4TyNEg9EFBz2MPwsu3QCLfQMvWKLWqJrjilfXQ/2TZ+rhzrHtrQwjS&#13;
-3WNithd9Ro0PrEVkq3V0eaNP9xrI3iuVsjAEDzAyTebNwtU6s2+nGNQI</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>6VX1m1c2PK2LgNmMc2mDAp5iesa7LndDFl9iSD8Jh2s=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>BUGN1o5LAVABMOXWZisOCH84ydOtRBvzHc7Q1jDK6r1x5tYVOTvou7hzxnFq2tkcurlbvtCCjW9K&#13;
+skO8omrjgVwzoJDwlajj42TsV7sRLcogtsyOzwpRGmZ0EvjYtLmG+yQvkVrI4gezMH6N7CVS2m3h&#13;
+wWzz9eGXXSv1vIvsiC+0qKWeV4am03IRw/7fQak7UrJpRADsZb2ke/JeUHSp9t/fqUgFOP1jTnaS&#13;
+NimLIB4G1smW5Rh4SGbq1/WpOeY46YKhj5k0SnQI+by6BO+CXTE/8MqiA2guAWb868cT4SNS6MfQ&#13;
+1U7NvApYvdhzDLRLvLyawcCxGZfxy1Lu2XY88aaVngdd+ZVoN9SP52ivk6l9T6PxjBWmJxZHHr4o&#13;
+/plquEkakeYh3z10OPw8w3YQt7zWcJTSrHepntUFOSV9kQZ2UOyag7tSEA1TxwjI5jLfd0fuK9bi&#13;
+QHIXeO6pMVf1AU2fGWXiPtngY+QYT5oKtoITppOme5VTsQcOByf62zvA</ds:SignatureValue></ds:Signature></config:configuration>

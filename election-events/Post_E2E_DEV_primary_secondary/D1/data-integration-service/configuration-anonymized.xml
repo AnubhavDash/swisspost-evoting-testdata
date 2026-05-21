@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-05-06T15:23:52</config:fileDate>
+    <config:fileDate>2026-05-18T18:45:46</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -2180,6 +2180,34 @@
         <config:implicitWriteInCandidate>Valentin X</config:implicitWriteInCandidate>
       </config:electionInformation>
     </config:electionGroup>
+    <config:presentationGroups>
+      <config:presentationGroup>
+        <config:presentationGroupIdentification>PRESENTATION_GROUP_1</config:presentationGroupIdentification>
+        <config:presentationGroupDescriptions>
+          <config:presentationGroupDescription>
+            <config:language>de</config:language>
+            <config:description>Haupt- und Nebenwahl</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>fr</config:language>
+            <config:description>Election principale et élection secondaire</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>it</config:language>
+            <config:description>Elezione principale e secondaria</config:description>
+          </config:presentationGroupDescription>
+          <config:presentationGroupDescription>
+            <config:language>rm</config:language>
+            <config:description>Elecziun principala ed accessorica</config:description>
+          </config:presentationGroupDescription>
+        </config:presentationGroupDescriptions>
+        <config:abstention>false</config:abstention>
+        <config:position>1</config:position>
+        <config:electionGroups>
+          <config:electionGroupIdentification>1d75a359-70ec-4487-ba93-e52d31ce1b25</config:electionGroupIdentification>
+        </config:electionGroups>
+      </config:presentationGroup>
+    </config:presentationGroups>
   </config:contest>
   <config:authorizations>
     <config:authorization>
@@ -2777,10 +2805,10 @@
       <config:voterType>SWISSABROAD</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Jn4AIgWhHbiOPZ8IHQRUQ8zJBc1AEZ0586qrcTFs0yM=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>lBw1gettr1tj6+aBZW51IWGblFAQ5wAPYlE1xWelb4r1QschKRX6C5671uiKkIw+dsYTFHdAJpcn&#13;
-lEDBp+Y48h50e4xqpqh38/GGg4QF5W0W7AAHHSoyiIynlNvdMQayfxpBjONj/UCuWBTwhjZ1oWFJ&#13;
-d5/KFxnOySJv8ZJtLsW+eMTJtzVhYIH7ovizH5aXlT4gkzaTFAXcSSkTpXkJlcs8mwOlNqPukUrE&#13;
-gY6CUdY2D+ZoE/D0slYZ9WF1/jF0LNeo57dl838NAK9cuGlMoUAuHApasXucxTtYnMWZlUZVKfD6&#13;
-QPzGVHzM7WpOh61sajKUynBu9kFiBzHQpls/x2Ghdfzd5bEQf6z8LWe6qam6HnNUzZWxpB50yLhh&#13;
-snITgQfIF+jllhUsgATpvNgzYDUe3aNLBKHUgMwWtv3MX95q4uc05HctTL0D1p7kxgAoHqlPU7d9&#13;
-VxM+3V+IG43mnJxjv/+nGCxJqmDK7Fho1gkqYAui0KDa0RT6qz1Cb8dj</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>9nG9lEbxgizA+qCO73+iEb1O1m4AALg+igF49gpMDvc=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>Cv19nowjieHY1AKzp7FBfMxmorZ8cfW28oHI9JN45FopiLqdmmXpeO7nyI5oAVz9ZlgTR3BuQOyi&#13;
+ROjJr8htOtWXoWgn59os8rcgGOUv8kqPUCXVHrJkgLxNBhTjH+wS8LizXece0UChaCMYmwlbS76A&#13;
+XcOuR7Ic/X9c9CGpZx6P+CROpyC8Dw5aLXDyVvYTjMNbXe2REAIWuUvCrNg4WPXURBJ00RwuR7Rm&#13;
+eQ1NrwbzbFwziF14EOxgOHozjIyOxYqBvwxgqA9vYrpEmsUenGbXKMQFCHmsjCLlVxh4xZaGGVSm&#13;
+5GbMqOsW241vz3SasMeT7F2caDRZFX9JfZWP0XFQlW6VwYob7qxB+sIYMHjBgrBDTK8puIdZnKwx&#13;
+v3aBq1qHRYAcPWynW5mm1nPeAS+c6jAnTZapxd3AXVvfxS7JwGnoNUSQeobn95g1mZSMSmQk+7R0&#13;
+7wqlUwsO2SjVi/PCMtLvrXdVQZr0HYfS0wXvniS7lf2ISSSze4A1FLJ7</ds:SignatureValue></ds:Signature></config:configuration>
