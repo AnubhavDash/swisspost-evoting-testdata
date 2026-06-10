@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-05-18T16:01:26</config:fileDate>
+    <config:fileDate>2026-06-04T12:07:50</config:fileDate>
     <config:voterTotal>10000</config:voterTotal>
   </config:header>
   <config:contest>
@@ -3428,7 +3428,7 @@
     </config:voteInformation>
     <config:presentationGroups>
       <config:presentationGroup>
-        <config:presentationGroupIdentification>PRESENTATION_GROUP_1</config:presentationGroupIdentification>
+        <config:presentationGroupIdentification>e807942d-fb33-3b7c-bf15-6aac20821a8a</config:presentationGroupIdentification>
         <config:presentationGroupDescriptions>
           <config:presentationGroupDescription>
             <config:language>de</config:language>
@@ -3447,14 +3447,16 @@
             <config:description>votaziun d'exempel</config:description>
           </config:presentationGroupDescription>
         </config:presentationGroupDescriptions>
-        <config:abstention>false</config:abstention>
         <config:position>1</config:position>
+        <config:abstentionAllowed>false</config:abstentionAllowed>
         <config:votes>
-          <config:voteIdentification>ch_test</config:voteIdentification>
+          <config:vote>
+            <config:voteIdentification>ch_test</config:voteIdentification>
+          </config:vote>
         </config:votes>
       </config:presentationGroup>
       <config:presentationGroup>
-        <config:presentationGroupIdentification>PRESENTATION_GROUP_2</config:presentationGroupIdentification>
+        <config:presentationGroupIdentification>714e123f-0c42-3b3d-9437-95568c257b62</config:presentationGroupIdentification>
         <config:presentationGroupDescriptions>
           <config:presentationGroupDescription>
             <config:language>de</config:language>
@@ -3473,14 +3475,21 @@
             <config:description>Elecziuns d'exempel cun glistas</config:description>
           </config:presentationGroupDescription>
         </config:presentationGroupDescriptions>
-        <config:abstention>false</config:abstention>
         <config:position>2</config:position>
+        <config:abstentionAllowed>false</config:abstentionAllowed>
         <config:electionGroups>
-          <config:electionGroupIdentification>nrw_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
+          <config:electionGroup>
+            <config:electionGroupIdentification>nrw_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
+            <config:elections>
+              <config:election>
+                <config:electionIdentification>nrw_test</config:electionIdentification>
+              </config:election>
+            </config:elections>
+          </config:electionGroup>
         </config:electionGroups>
       </config:presentationGroup>
       <config:presentationGroup>
-        <config:presentationGroupIdentification>PRESENTATION_GROUP_3</config:presentationGroupIdentification>
+        <config:presentationGroupIdentification>25295b7d-a01d-3374-9316-03ecdf09bb21</config:presentationGroupIdentification>
         <config:presentationGroupDescriptions>
           <config:presentationGroupDescription>
             <config:language>de</config:language>
@@ -3499,10 +3508,17 @@
             <config:description>Elecziuns d'exempel cun Write-Ins</config:description>
           </config:presentationGroupDescription>
         </config:presentationGroupDescriptions>
-        <config:abstention>false</config:abstention>
         <config:position>3</config:position>
+        <config:abstentionAllowed>false</config:abstentionAllowed>
         <config:electionGroups>
-          <config:electionGroupIdentification>majorz_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
+          <config:electionGroup>
+            <config:electionGroupIdentification>majorz_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
+            <config:elections>
+              <config:election>
+                <config:electionIdentification>majorz_test</config:electionIdentification>
+              </config:election>
+            </config:elections>
+          </config:electionGroup>
         </config:electionGroups>
       </config:presentationGroup>
     </config:presentationGroups>
@@ -413530,10 +413546,10 @@
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>hP1keafBhMuchuXqeIb8as+nE4Xdj+mpWxBfkyAUuCE=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>OoI5OVvI4mSHhW+2qlxgiC9hx35GBi74YY494/TwOH/NUmVI2JDWHTQNMI8crDbdco3VJdXceoNE&#13;
-1a35YZQl0OfSsx/Qqntm+aUwDybB4TFwTv6bYop7X4X4GGCrni/6TqBu8Pg2QIpEQvo9fsOnqbNM&#13;
-v0cVExu4LBZgfk/1hWPrY8K91SkTdQ3M+SJg57rO0j3sZTXX8nmyXTuCFKgfHCzMeTVTxTB91crZ&#13;
-U2sFwCfqBnuvZu1Z2JwwHcXZgWSNleZ+XoLiaPxXgm8iA5XVMp0PPx1CQu5DDMfAzqWa7abvfLIo&#13;
-7RFCY60kbAqFcP2uxVDeJQ/tuwIDSYvtJUImkRvoRyAvjarrr/dfh2/5MEKYVt0GbU7Y0w7xQI70&#13;
-EJ7ab949tw7askh5tTlV8q2W04l+UknLtGyq/i8y6Y8xNXoNWAx3LAWv3R/jzfS2gMc0eqEOLEF2&#13;
-1LsVCZ2vFhVrmarPik0LialIqeUKHL8YYZi2SjYcoo2eRYH2P6h2OaHh</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>XFRYFUgJoFjCUFrcdgLqjC72hz4k++yWsyRwzWxEE0k=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>Gt4vByDSALLF4Tk72puiIoUarFw9Qts+B2wyEjXIZudL679ktcYdgmKsijc4e9asmJHGMt0k/+R5&#13;
+YY0qlk4A5VFR5YtRAXzOxgdgl8rJF/lBlCrrNnycYIvvo+DEU6zgxuWA6/mQqEpir95+HmTnCbhx&#13;
+us0Zb03bkOmly8hFJK39sfjFVv+s7EaPjJJhhj6CvIFbX8qUKnxacNckMQ5fiWGRXhTsVogDlfal&#13;
+rPbVrM4QoTCDx3bvD1g7tKxF/Dn8Qvi6EKvFFTxr683sGi00QJciGV0fiYs5CgGN1amYDOXNXVCQ&#13;
+QkOqUdASJWxj1EddFgqAnuSwaz93tmNXia2F0a89/Z0EJmu8C/J2+RZV2tbTsAbFXNz56SSs7QQM&#13;
+EgC0kS0pq8DrosgDZ2riYOaJOnw2yhDfoYu+TcLZhkWSQU6N4zUAiyAOrwUN1VzjsTF/nP2Z4u9l&#13;
+cY/rhx3e4ZS4g6TrhHzL9TJZRgJGclO0eG0/01uXxYqCZMq9amkRUZ29</ds:SignatureValue></ds:Signature></config:configuration>
