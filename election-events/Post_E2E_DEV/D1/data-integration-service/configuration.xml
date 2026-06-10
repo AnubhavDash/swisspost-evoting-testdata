@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/8" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-05-18T16:00:23</config:fileDate>
+    <config:fileDate>2026-06-09T10:13:20</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -3829,7 +3829,7 @@
     </config:voteInformation>
     <config:presentationGroups>
       <config:presentationGroup>
-        <config:presentationGroupIdentification>PRESENTATION_GROUP_1</config:presentationGroupIdentification>
+        <config:presentationGroupIdentification>e807942d-fb33-3b7c-bf15-6aac20821a8a</config:presentationGroupIdentification>
         <config:presentationGroupDescriptions>
           <config:presentationGroupDescription>
             <config:language>de</config:language>
@@ -3848,14 +3848,34 @@
             <config:description>votaziun d'exempel</config:description>
           </config:presentationGroupDescription>
         </config:presentationGroupDescriptions>
-        <config:abstention>false</config:abstention>
         <config:position>1</config:position>
+        <config:abstentionAllowed>true</config:abstentionAllowed>
         <config:votes>
-          <config:voteIdentification>ch_test</config:voteIdentification>
+          <config:vote>
+            <config:voteIdentification>ch_test</config:voteIdentification>
+            <config:abstentionPositions>
+              <config:abstentionPosition>
+                <config:abstentionPositionIdentification>b1ad1b43-2da3-35cb-93a8-d53d8680c6da</config:abstentionPositionIdentification>
+                <config:position>1</config:position>
+              </config:abstentionPosition>
+              <config:abstentionPosition>
+                <config:abstentionPositionIdentification>167bfa6a-1a28-314a-8dc0-d41ac3ccea9b</config:abstentionPositionIdentification>
+                <config:position>2</config:position>
+              </config:abstentionPosition>
+              <config:abstentionPosition>
+                <config:abstentionPositionIdentification>edd6bb9f-815a-3ccb-8f91-3bff72183f57</config:abstentionPositionIdentification>
+                <config:position>3</config:position>
+              </config:abstentionPosition>
+              <config:abstentionPosition>
+                <config:abstentionPositionIdentification>5937bfa9-e0db-3a2a-8b55-a57bf93d99c6</config:abstentionPositionIdentification>
+                <config:position>4</config:position>
+              </config:abstentionPosition>
+            </config:abstentionPositions>
+          </config:vote>
         </config:votes>
       </config:presentationGroup>
       <config:presentationGroup>
-        <config:presentationGroupIdentification>PRESENTATION_GROUP_2</config:presentationGroupIdentification>
+        <config:presentationGroupIdentification>714e123f-0c42-3b3d-9437-95568c257b62</config:presentationGroupIdentification>
         <config:presentationGroupDescriptions>
           <config:presentationGroupDescription>
             <config:language>de</config:language>
@@ -3874,14 +3894,51 @@
             <config:description>Elecziuns d'exempel cun glistas</config:description>
           </config:presentationGroupDescription>
         </config:presentationGroupDescriptions>
-        <config:abstention>false</config:abstention>
         <config:position>2</config:position>
+        <config:abstentionAllowed>true</config:abstentionAllowed>
         <config:electionGroups>
-          <config:electionGroupIdentification>nrw_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
+          <config:electionGroup>
+            <config:electionGroupIdentification>nrw_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
+            <config:elections>
+              <config:election>
+                <config:electionIdentification>nrw_test</config:electionIdentification>
+                <config:abstentionPositions>
+                  <config:abstentionPosition>
+                    <config:abstentionPositionIdentification>ca42b106-6243-3c19-8e30-9591940f2a1a</config:abstentionPositionIdentification>
+                    <config:position>1</config:position>
+                  </config:abstentionPosition>
+                  <config:abstentionPosition>
+                    <config:abstentionPositionIdentification>2405725a-8118-3f94-a5af-5bfe08d6effe</config:abstentionPositionIdentification>
+                    <config:position>2</config:position>
+                  </config:abstentionPosition>
+                  <config:abstentionPosition>
+                    <config:abstentionPositionIdentification>0e8fd6c5-b965-3649-b044-a432637c2cd6</config:abstentionPositionIdentification>
+                    <config:position>3</config:position>
+                  </config:abstentionPosition>
+                  <config:abstentionPosition>
+                    <config:abstentionPositionIdentification>42f03d99-1172-32fc-bdc3-eda48b4364de</config:abstentionPositionIdentification>
+                    <config:position>4</config:position>
+                  </config:abstentionPosition>
+                  <config:abstentionPosition>
+                    <config:abstentionPositionIdentification>5e0d38d9-5276-38b4-b935-ece266921eb0</config:abstentionPositionIdentification>
+                    <config:position>5</config:position>
+                  </config:abstentionPosition>
+                  <config:abstentionPosition>
+                    <config:abstentionPositionIdentification>7244a99d-74ad-3045-b368-dc975124fa1f</config:abstentionPositionIdentification>
+                    <config:position>6</config:position>
+                  </config:abstentionPosition>
+                  <config:abstentionPosition>
+                    <config:abstentionPositionIdentification>fc091141-5506-393a-97b2-bd2005bdf3f1</config:abstentionPositionIdentification>
+                    <config:position>7</config:position>
+                  </config:abstentionPosition>
+                </config:abstentionPositions>
+              </config:election>
+            </config:elections>
+          </config:electionGroup>
         </config:electionGroups>
       </config:presentationGroup>
       <config:presentationGroup>
-        <config:presentationGroupIdentification>PRESENTATION_GROUP_3</config:presentationGroupIdentification>
+        <config:presentationGroupIdentification>25295b7d-a01d-3374-9316-03ecdf09bb21</config:presentationGroupIdentification>
         <config:presentationGroupDescriptions>
           <config:presentationGroupDescription>
             <config:language>de</config:language>
@@ -3900,10 +3957,23 @@
             <config:description>Elecziuns d'exempel cun Write-Ins</config:description>
           </config:presentationGroupDescription>
         </config:presentationGroupDescriptions>
-        <config:abstention>false</config:abstention>
         <config:position>3</config:position>
+        <config:abstentionAllowed>true</config:abstentionAllowed>
         <config:electionGroups>
-          <config:electionGroupIdentification>majorz_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
+          <config:electionGroup>
+            <config:electionGroupIdentification>majorz_e66defd3-8542-4c5b-88bb-7e80cdbdb769</config:electionGroupIdentification>
+            <config:elections>
+              <config:election>
+                <config:electionIdentification>majorz_test</config:electionIdentification>
+                <config:abstentionPositions>
+                  <config:abstentionPosition>
+                    <config:abstentionPositionIdentification>7719a794-153e-3d8a-b4c1-aff317cf0cb3</config:abstentionPositionIdentification>
+                    <config:position>1</config:position>
+                  </config:abstentionPosition>
+                </config:abstentionPositions>
+              </config:election>
+            </config:elections>
+          </config:electionGroup>
         </config:electionGroups>
       </config:presentationGroup>
     </config:presentationGroups>
@@ -5804,10 +5874,10 @@
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>GhYUTw5RU/HdsJD9G7Oh4izuI7LycT8qAHVFAF08zsw=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>Wkf2cdAnqThrjFe5g94RHe9ig6gDHgFmHknlM3lBxL+w1Px46c0KX3USpbMJYIEtYMTMHBCKC/na&#13;
-QcaEGX3J92DsxRgv17Z7awD0CPKteLjU7vn4BZXGlx396XaihH0UB4KABR6/50NB/ysyfdITyFNP&#13;
-8DxV4+aX3Si8V/6vg1J9pXvBC05hIvm104gdr2V1De+l+lZKT5dZRypfdPZfNMK8w8/fNOFecUqd&#13;
-kPgDhHuhy42h/0jtQg3I49zYg2QeahESSgBLqCtUJYt/QXTFt5Ro1jsB8xCLZDzmXssmeHp0nv9z&#13;
-0wYIEQ1oESrLp4MLI51OFapBdJHsuuvhxkfaw7G0tOhYE79EehJXCsXXvo3UI6iqkcH1HjKPYAym&#13;
-uDzY5U7Dc3uSwEH7sLYbEWTmzsMosPy69S0T6bF5wXsPvngWnfVxZ00CsTouD/l8vaq492NETwhw&#13;
-YdQwI3JGBP+dwdAcgTX7+DY9vHk05tn+FWtrRKm+U+VK/2uCCL5Vw6Ke</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>jxyEzd1yJv8tYYPiOqMDUIiAt2K1j8AKxHzaAMGc6aU=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>iibv36ijws1UnCm5tu+E+CXIqhPPFT0JxIv47Qo5wbuf+U/f7p8auHWArhNYZ6+jreuxbnyxaQU5&#13;
+nPl1GxzuE9YgJWQ4zHBf85zxZksoTqw4IzanfKdruvKMPubutD1htli/dgOVXQf9tQ8vGZ2ERw5x&#13;
+xvQvfSz5dUEZ1Kn9oejw35BsdnZmqxG3uklMGry6tRRkTHJe2I7p4V7ZlvuVnl1JGsOYrOXsAv++&#13;
+vWT3q/CGc5v/H/AVWKY9CDCCHcIA126amwdTcEXfdqKvXWnjWymWykyQ9CNcNcf3Ky4BtPea/yD2&#13;
+HvdU4ilXsecPmuTBU7bsCN/XgzB3VMSQeDjowzfzoySZpLX4uSCoqy75/4jUdrR1RO/1pslznxUK&#13;
+TZnBnop1TqWTvVdDjasV1QKmPe067gNmbWmlCKpG9TWHvkSAm0ytmjZPfL6Ig0ZEHGbAWCzVa4Yp&#13;
++kKUg4N9siDyjsidyjeW7SL5Q9YhfD7lN4Zem5KsJuQWEMHD77T3baXn</ds:SignatureValue></ds:Signature></config:configuration>
