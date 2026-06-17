@@ -94,40 +94,48 @@
             "RM": ""
         }
     },
-    "additionalLegalTerms": {
+    "explanationSection": {
         "mainTitle": {
             "DE": "Gesetzliche Bestimmungen",
-            "FR": "Dispositions pénales",
-            "IT": "Disposizioni di legge",
-            "RM": "Disposiziuns legalas",
+            "FR": "Explications et dispositions pénales",
+			"IT": "Spiegazioni e disposizioni di legge",
+			"RM": "Explicaziuns e disposiziuns legalas",
             "EN": "Explanations and legal regulations"
         },
-        "sections": [
-            {
-                "sectionTitle": {
-                    "DE": "Teilnahme an der elektronischen Stimmabgabe",
-                    "FR": "Participation au vote électronique",
-                    "IT": "Partecipazione al voto elettronico",
-                    "RM": "Participaziun a la votaziun electronica",
-                    "EN": "Participation in electronic voting"
-                },
-                "terms": [
-                    {
-                        "DE": "Mit der elektronischen Abgabe Ihrer Stimme nehmen Sie am Urnengang teil, wie wenn Sie Ihre Stimme brieflich oder persönlich abgeben.",
-                        "FR": "En soumettant électroniquement votre vote, vous participez au scrutin comme si vous votiez par correspondance ou à l’urne.",
-                        "IT": "Con la consegna elettronica del vostro voto, partecipate alla votazione come se votaste per corrispondenza o di persona.",
-                        "RM": "Cun dar giu Vossa vusch sin via electronica participais Vus a la votaziun/elecziun, sco sche Vus votassas per correspundenza u a l’urna.",
-                        "EN": "By electronically submitting your vote, you participate in the vote as if you were voting by mail or in person."
-                    }
-                ],
-                "confirm": {
-                    "DE": "Ich gebe meine Stimme elektronisch ab.",
-                    "FR": "Je soumets mon vote électroniquement.",
-                    "IT": "Esprimo il mio voto elettronicamente.",
-                    "RM": "Jau votesch sin via electronica.",
-                    "EN": "I cast my vote electronically."
-                }
-            }
-        ]
+		"sectionTitle": {
+			"DE": "Erläuterungen zu den Abstimmungsvorlagen",
+			"FR": "Explications relatives aux objets soumis au vote",
+			"IT": "Spiegazioni relative agli oggetti sottoposti a votazione",
+			"RM": "Explicaziuns davart ils objects suttamess a la votaziun",
+			"EN": "Explanations on the matters submitted to the vote"
+		},
+        "terms": [{
+            "DE": "Die Erläuterungen des Bundesrates zu den eidgenössischen Abstimmungsvorlagen sowie die Erläuterungen zu den kantonalen, regionalen und kommunalen Vorlagen werden elektronisch bereitgestellt.",
+			"FR": "Les explications du Conseil fédéral concernant les objets soumis au vote au niveau fédéral, ainsi que les explications relatives aux objets cantonaux, régionaux et communaux, sont mises à disposition sous forme électronique.",
+			"IT": "Le spiegazioni del Consiglio federale relative agli oggetti sottoposti a votazione a livello federale, nonché le spiegazioni relative agli oggetti cantonali, regionali e comunali, sono messe a disposizione in forma elettronica.",
+			"RM": "Las explicaziuns dal Cussegl federal davart ils objects suttamess a la votaziun sin plaun federal sco er las explicaziuns davart ils objects chantunals, regiunals e communals vegnan messas a disposiziun en furma electronica.",
+			"EN": "The Federal Council's explanations concerning the matters submitted to the federal vote, as well as the explanations concerning cantonal, regional and municipal matters, are made available electronically."
+		}],
+		"buttonText": {
+			"DE": "Erläuterungen öffnen",
+			"FR": "Ouvrir les explications",
+			"IT": "Aprire le spiegazioni",
+			"RM": "Avrir las explicaziuns",
+			"EN": "Open the explanations"
+		},
+		"buttonLink": {
+			"DE": "https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#book_2/tit_14",
+			"FR": "https://www.fedlex.admin.ch/eli/cc/54/757_781_799/fr#book_2/tit_14",
+			"IT": "https://www.fedlex.admin.ch/eli/cc/54/757_781_799/it#book_2/tit_14",
+			"RM": "https://www.fedlex.admin.ch/eli/cc/54/757_781_799/rm#book_2/tit_14",
+			"EN": "https://www.fedlex.admin.ch/eli/cc/54/757_781_799/en#book_2/tit_14"
+		},
+		"confirm": {
+			"DE": "Ich habe Zugang zu den Erläuterungen, habe die gesetzlichen Bestimmungen zur Kenntnis genommen und gebe meine Stimme elektronisch ab.",
+			"FR": "J’ai accès aux explications, j’ai pris connaissance des dispositions pénales et je transmets mon vote par voie électronique.",
+			"IT": "Ho accesso alle spiegazioni, ho preso conoscenza delle disposizioni di legge e esprimo il mio voto per via elettronica.",
+			"RM": "Jau hai access a las explicaziuns, hai prendì enconuschientscha da las novitads penalas e votesch sin via electronica.",
+			"EN": "I have access to the explanations, have taken note of the penal provisions and submit my vote electronically."
+		}
     }
 }
