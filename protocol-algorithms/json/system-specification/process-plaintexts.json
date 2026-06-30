@@ -388,7 +388,8 @@
 						"correctnessInformation": "C|nrw_test"
 					}
 				]
-			}
+			},
+			"presentationGroups": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 		},
 		"input": {
 			"plaintextVotes": [
@@ -799,7 +800,8 @@
 						"correctnessInformation": "C|nrw_test"
 					}
 				]
-			}
+			},
+			"presentationGroups": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 		},
 		"input": {
 			"plaintextVotes": [
@@ -1547,7 +1549,8 @@
 						"correctnessInformation": "C|majorz_test"
 					}
 				]
-			}
+			},
+			"presentationGroups": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 		},
 		"input": {
 			"plaintextVotes": [
@@ -1780,7 +1783,8 @@
 						"correctnessInformation": "C|majorz_test"
 					}
 				]
-			}
+			},
+			"presentationGroups": [0]
 		},
 		"input": {
 			"plaintextVotes": [
