@@ -1,5 +1,12 @@
 # Changelog
 
+## Release 1.6.0
+
+Release 1.6.0 contains maintenance updates with the following changes:
+
+* Updated files to new interface versions.
+* Alignments of test data.
+
 ## Release 1.5.3
 
 Release 1.5.3 contains maintenance updates with the following changes:
