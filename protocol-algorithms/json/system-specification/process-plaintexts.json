@@ -388,7 +388,23 @@
 						"correctnessInformation": "C|nrw_test"
 					}
 				]
-			}
+			},
+			"numberOfSelectionsVector": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				6
+			],
+			"presentationGroupsVector": [
+				0,
+				0,
+				0,
+				0,
+				1,
+				1
+			]
 		},
 		"input": {
 			"plaintextVotes": [
@@ -799,7 +815,23 @@
 						"correctnessInformation": "C|nrw_test"
 					}
 				]
-			}
+			},
+			"numberOfSelectionsVector": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				6
+			],
+			"presentationGroupsVector": [
+				0,
+				0,
+				0,
+				0,
+				1,
+				1
+			]
 		},
 		"input": {
 			"plaintextVotes": [
@@ -1547,7 +1579,25 @@
 						"correctnessInformation": "C|majorz_test"
 					}
 				]
-			}
+			},
+			"numberOfSelectionsVector": [
+				1,
+				1,
+				1,
+				1,
+				1,
+				6,
+				1
+			],
+			"presentationGroupsVector": [
+				0,
+				0,
+				0,
+				0,
+				1,
+				1,
+				2
+			]
 		},
 		"input": {
 			"plaintextVotes": [
@@ -1780,7 +1830,13 @@
 						"correctnessInformation": "C|majorz_test"
 					}
 				]
-			}
+			},
+			"numberOfSelectionsVector": [
+				1
+			],
+			"presentationGroupsVector": [
+				0
+			]
 		},
 		"input": {
 			"plaintextVotes": [
