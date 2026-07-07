@@ -1,1 +1,5 @@
-{"electionEventId":"57B5E9249B83F931DAD322766181685B","electionVersion":"1.6.0.0-SNAPSHOT","exportType":"TALLY"}
+{
+	"electionEventId": "A7837373830511AA2DB9C7D27B9BE278",
+	"electionVersion": "1.6.0.0-SNAPSHOT",
+	"exportType": "TALLY"
+}
