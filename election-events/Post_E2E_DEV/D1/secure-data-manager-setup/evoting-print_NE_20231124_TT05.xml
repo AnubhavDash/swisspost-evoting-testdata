@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<print:votingCardList xmlns:print="http://www.evoting.ch/xmlns/print/3" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><print:votingCardList xmlns:print="http://www.evoting.ch/xmlns/print/3" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
 	<print:contest>
 		<print:contestIdentification>Post_E2E_DEV</print:contestIdentification>
 		<print:votingCard>
@@ -9208,25 +9207,11 @@
 			</print:abstentionGroup>
 		</print:votingCard>
 	</print:contest>
-	<ds:Signature>
-		<ds:SignedInfo>
-			<ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/>
-			<ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/>
-			<ds:Reference URI="">
-				<ds:Transforms>
-					<ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
-				</ds:Transforms>
-				<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
-				<ds:DigestValue>iX/v4Y77SuqDTtBH/OsPYpcRNUsZbzjNbXDIyK32dkI=</ds:DigestValue>
-			</ds:Reference>
-		</ds:SignedInfo>
-		<ds:SignatureValue>XE78qWWxaXCyae3zxdCLf9e9DnPe0+eYczQWPJLssDvjw9Qn9gMbWBU9T5+aIfGkMhehAAD8bPjy&#13;
-			WqCJ028XJbNhJ5T76isiRvUVPqHnV8qOJ1+E1QK+Y8zXxqKv7Q12lXPVHdSlTVKpiUp83zmDA/eQ&#13;
-			WEvNN6/oyhcCBmlj2FKmNI3azMqhCnU9opIIW/6/85kwM2JuqeGeAcN8r4PL0+ePf7mpapLU3eRg&#13;
-			p3bBY2BwSL21asbOL9+MN1fNWJjA7fifjYi8c9nYfInzj/6E0h2I1qIJCdrAVy+nV0aTyVzAheKW&#13;
-			bMtxzyjK1uVQFsBO6HIYZGFHAG1oKRWhl86dwAjaM1EsKmx/U0Cd+tB9xNar/+2ffueeCYIKT1fN&#13;
-			1Kazs0HrhtxkaCHJBHEcKfgZNpdruK9U8E8S7PXmOGtURD5EDvFst7tmcDC0fF8+Eqjr5Rrx9Y3P&#13;
-			LSUX1ziUq/POGq5z9s3C2B3BILnFHUSXSjqqRySeeGqhZ/CtGDAmuyrb
-		</ds:SignatureValue>
-	</ds:Signature>
-</print:votingCardList>
+	
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Sen2jsUaUx9/lJe9tt7WnMquchw6C1KuZf5YmUPbw2k=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>Pa1LnMf0EOLeTRqAoPVPquNSz90SLw9eRQvPOrhLAs5fswqueeTXo4rszodZAMk/cpM2kDeSw/+c&#13;
+9sdEtBNHZFK8IHRWr3MRaWDpvzqUvaEO6xFhfLBZ8YlKa1jhY9Qk6tqlIdK199gy+f14hZbBAGlT&#13;
+kheLLYsSs3EmIot4fxzPhBTJ+J69FzQdsPz4ZwrXsyLlQwk6DFMom/Cx6GO/VMfrmVz4Y1+ROqlO&#13;
+p39LNhU8AiDJoyQYn0/RUExiPG7U9zyyVDq9FvErQf+S7QaelVCaB3mFKgWYKQ7LFz+Rh4berPnI&#13;
+kxvVmRgA7004snMs53//QI4HoqR4Ln8ND2yrteiJOZ2nq57E35IMMEpy0tEvcGTRiMgDBRB240iM&#13;
+T6xH6oOJSlV5UZQqb6p/roxmgUlVd+i9g3SxySy4eS2tsF8fTafVICGyWl28PcHxGQziyU2kJ1t0&#13;
+a+BblGMG2l1f98TijiWLcWu596dCbgPCAxJ/IutIqtVFgqGSEhIAP5xi</ds:SignatureValue></ds:Signature></print:votingCardList>
