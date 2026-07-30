@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<parameter xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.evoting.ch/xmlns/parameter/5" xsi:schemaLocation="http://www.evoting.ch/xmlns/parameter/5">
+<parameter xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.evoting.ch/xmlns/parameter/6" xsi:schemaLocation="http://www.evoting.ch/xmlns/parameter/6">
 	<contest>
 		<defaultLanguage>de</defaultLanguage>
 		<evotingFromDate>2023-12-06T07:00:00</evotingFromDate>
@@ -45,6 +45,37 @@
 				<positionNumber>1</positionNumber>
 			</vote>
 		</sorting>
+		<presentationGroups>
+			<presentationGroup>
+				<presentationGroupIdentification>pg_mixed</presentationGroupIdentification>
+				<presentationGroupDescriptions>
+					<presentationGroupDescription>
+						<language>de</language>
+						<description>Gemischte Vorlage und Wahlen</description>
+					</presentationGroupDescription>
+					<presentationGroupDescription>
+						<language>fr</language>
+						<description>Objet et élections mixtes</description>
+					</presentationGroupDescription>
+					<presentationGroupDescription>
+						<language>it</language>
+						<description>Oggetto ed elezioni misti</description>
+					</presentationGroupDescription>
+					<presentationGroupDescription>
+						<language>rm</language>
+						<description>Object ed elecziuns maschdads</description>
+					</presentationGroupDescription>
+				</presentationGroupDescriptions>
+				<abstentionAllowed>true</abstentionAllowed>
+				<position>1</position>
+				<votes>
+					<voteIdentification>ch_test</voteIdentification>
+				</votes>
+				<electionGroups>
+					<electionGroupIdentification>nrw_e66defd3-8542-4c5b-88bb-7e80cdbdb769</electionGroupIdentification>
+				</electionGroups>
+			</presentationGroup>
+		</presentationGroups>
 	</contest>
 	<plugins>
 		<afterReadVoter>
