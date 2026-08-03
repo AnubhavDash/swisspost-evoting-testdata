@@ -1,5 +1,12 @@
 # Changelog
 
+## Release 1.6.1
+
+Release 1.6.1 contains the following changes:
+
+* Minor test data updates.
+* Updated file.param configuration to version 6.0.
+
 ## Release 1.6.0
 
 Release 1.6.0 contains maintenance updates with the following changes:
