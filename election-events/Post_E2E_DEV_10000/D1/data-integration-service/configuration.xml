@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/9" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-07-03T11:38:35</config:fileDate>
+    <config:fileDate>2026-07-31T15:12:46</config:fileDate>
     <config:voterTotal>10000</config:voterTotal>
   </config:header>
   <config:contest>
@@ -2771,23 +2771,23 @@
             <config:emptyPositionTextInfo>
               <config:positionText>
                 <config:language>de</config:language>
-                <config:positionTextShort>Kein Name ausgewählt</config:positionTextShort>
-                <config:positionTextLong>Kein Name ausgewählt</config:positionTextLong>
+                <config:positionTextShort>Leere Linie 1</config:positionTextShort>
+                <config:positionTextLong>Leere Linie 1</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>fr</config:language>
-                <config:positionTextShort>Aucun nom sélectionné</config:positionTextShort>
-                <config:positionTextLong>Aucun nom sélectionné</config:positionTextLong>
+                <config:positionTextShort>Ligne laissée vide 1</config:positionTextShort>
+                <config:positionTextLong>Ligne laissée vide 1</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>it</config:language>
-                <config:positionTextShort>Nessun nome selezionato</config:positionTextShort>
-                <config:positionTextLong>Nessun nome selezionato</config:positionTextLong>
+                <config:positionTextShort>Riga vuota 1</config:positionTextShort>
+                <config:positionTextLong>Riga vuota 1</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>rm</config:language>
-                <config:positionTextShort>Selecziunà nagin num</config:positionTextShort>
-                <config:positionTextLong>Selecziunà nagin num</config:positionTextLong>
+                <config:positionTextShort>Lingia vida 1</config:positionTextShort>
+                <config:positionTextLong>Lingia vida 1</config:positionTextLong>
               </config:positionText>
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
@@ -2797,23 +2797,23 @@
             <config:emptyPositionTextInfo>
               <config:positionText>
                 <config:language>de</config:language>
-                <config:positionTextShort>Kein Name ausgewählt</config:positionTextShort>
-                <config:positionTextLong>Kein Name ausgewählt</config:positionTextLong>
+                <config:positionTextShort>Leere Linie 2</config:positionTextShort>
+                <config:positionTextLong>Leere Linie 2</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>fr</config:language>
-                <config:positionTextShort>Aucun nom sélectionné</config:positionTextShort>
-                <config:positionTextLong>Aucun nom sélectionné</config:positionTextLong>
+                <config:positionTextShort>Ligne laissée vide 2</config:positionTextShort>
+                <config:positionTextLong>Ligne laissée vide 2</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>it</config:language>
-                <config:positionTextShort>Nessun nome selezionato</config:positionTextShort>
-                <config:positionTextLong>Nessun nome selezionato</config:positionTextLong>
+                <config:positionTextShort>Riga vuota 2</config:positionTextShort>
+                <config:positionTextLong>Riga vuota 2</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>rm</config:language>
-                <config:positionTextShort>Selecziunà nagin num</config:positionTextShort>
-                <config:positionTextLong>Selecziunà nagin num</config:positionTextLong>
+                <config:positionTextShort>Lingia vida 2</config:positionTextShort>
+                <config:positionTextLong>Lingia vida 2</config:positionTextLong>
               </config:positionText>
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
@@ -2823,23 +2823,23 @@
             <config:emptyPositionTextInfo>
               <config:positionText>
                 <config:language>de</config:language>
-                <config:positionTextShort>Kein Name ausgewählt</config:positionTextShort>
-                <config:positionTextLong>Kein Name ausgewählt</config:positionTextLong>
+                <config:positionTextShort>Leere Linie 3</config:positionTextShort>
+                <config:positionTextLong>Leere Linie 3</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>fr</config:language>
-                <config:positionTextShort>Aucun nom sélectionné</config:positionTextShort>
-                <config:positionTextLong>Aucun nom sélectionné</config:positionTextLong>
+                <config:positionTextShort>Ligne laissée vide 3</config:positionTextShort>
+                <config:positionTextLong>Ligne laissée vide 3</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>it</config:language>
-                <config:positionTextShort>Nessun nome selezionato</config:positionTextShort>
-                <config:positionTextLong>Nessun nome selezionato</config:positionTextLong>
+                <config:positionTextShort>Riga vuota 3</config:positionTextShort>
+                <config:positionTextLong>Riga vuota 3</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>rm</config:language>
-                <config:positionTextShort>Selecziunà nagin num</config:positionTextShort>
-                <config:positionTextLong>Selecziunà nagin num</config:positionTextLong>
+                <config:positionTextShort>Lingia vida 3</config:positionTextShort>
+                <config:positionTextLong>Lingia vida 3</config:positionTextLong>
               </config:positionText>
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
@@ -2849,23 +2849,23 @@
             <config:emptyPositionTextInfo>
               <config:positionText>
                 <config:language>de</config:language>
-                <config:positionTextShort>Kein Name ausgewählt</config:positionTextShort>
-                <config:positionTextLong>Kein Name ausgewählt</config:positionTextLong>
+                <config:positionTextShort>Leere Linie 4</config:positionTextShort>
+                <config:positionTextLong>Leere Linie 4</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>fr</config:language>
-                <config:positionTextShort>Aucun nom sélectionné</config:positionTextShort>
-                <config:positionTextLong>Aucun nom sélectionné</config:positionTextLong>
+                <config:positionTextShort>Ligne laissée vide 4</config:positionTextShort>
+                <config:positionTextLong>Ligne laissée vide 4</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>it</config:language>
-                <config:positionTextShort>Nessun nome selezionato</config:positionTextShort>
-                <config:positionTextLong>Nessun nome selezionato</config:positionTextLong>
+                <config:positionTextShort>Riga vuota 4</config:positionTextShort>
+                <config:positionTextLong>Riga vuota 4</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>rm</config:language>
-                <config:positionTextShort>Selecziunà nagin num</config:positionTextShort>
-                <config:positionTextLong>Selecziunà nagin num</config:positionTextLong>
+                <config:positionTextShort>Lingia vida 4</config:positionTextShort>
+                <config:positionTextLong>Lingia vida 4</config:positionTextLong>
               </config:positionText>
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
@@ -2875,23 +2875,23 @@
             <config:emptyPositionTextInfo>
               <config:positionText>
                 <config:language>de</config:language>
-                <config:positionTextShort>Kein Name ausgewählt</config:positionTextShort>
-                <config:positionTextLong>Kein Name ausgewählt</config:positionTextLong>
+                <config:positionTextShort>Leere Linie 5</config:positionTextShort>
+                <config:positionTextLong>Leere Linie 5</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>fr</config:language>
-                <config:positionTextShort>Aucun nom sélectionné</config:positionTextShort>
-                <config:positionTextLong>Aucun nom sélectionné</config:positionTextLong>
+                <config:positionTextShort>Ligne laissée vide 5</config:positionTextShort>
+                <config:positionTextLong>Ligne laissée vide 5</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>it</config:language>
-                <config:positionTextShort>Nessun nome selezionato</config:positionTextShort>
-                <config:positionTextLong>Nessun nome selezionato</config:positionTextLong>
+                <config:positionTextShort>Riga vuota 5</config:positionTextShort>
+                <config:positionTextLong>Riga vuota 5</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>rm</config:language>
-                <config:positionTextShort>Selecziunà nagin num</config:positionTextShort>
-                <config:positionTextLong>Selecziunà nagin num</config:positionTextLong>
+                <config:positionTextShort>Lingia vida 5</config:positionTextShort>
+                <config:positionTextLong>Lingia vida 5</config:positionTextLong>
               </config:positionText>
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
@@ -2901,23 +2901,23 @@
             <config:emptyPositionTextInfo>
               <config:positionText>
                 <config:language>de</config:language>
-                <config:positionTextShort>Kein Name ausgewählt</config:positionTextShort>
-                <config:positionTextLong>Kein Name ausgewählt</config:positionTextLong>
+                <config:positionTextShort>Leere Linie 6</config:positionTextShort>
+                <config:positionTextLong>Leere Linie 6</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>fr</config:language>
-                <config:positionTextShort>Aucun nom sélectionné</config:positionTextShort>
-                <config:positionTextLong>Aucun nom sélectionné</config:positionTextLong>
+                <config:positionTextShort>Ligne laissée vide 6</config:positionTextShort>
+                <config:positionTextLong>Ligne laissée vide 6</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>it</config:language>
-                <config:positionTextShort>Nessun nome selezionato</config:positionTextShort>
-                <config:positionTextLong>Nessun nome selezionato</config:positionTextLong>
+                <config:positionTextShort>Riga vuota 6</config:positionTextShort>
+                <config:positionTextLong>Riga vuota 6</config:positionTextLong>
               </config:positionText>
               <config:positionText>
                 <config:language>rm</config:language>
-                <config:positionTextShort>Selecziunà nagin num</config:positionTextShort>
-                <config:positionTextLong>Selecziunà nagin num</config:positionTextLong>
+                <config:positionTextShort>Lingia vida 6</config:positionTextShort>
+                <config:positionTextLong>Lingia vida 6</config:positionTextLong>
               </config:positionText>
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
@@ -413546,10 +413546,10 @@
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>fc8nkWM4HxdeHmMtFM+kio0PlkK1SJ7xLF4XXKdOl2Y=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>VnQ8J1VvWIoo31IsYhikZEHny3uurah5VpU1rlFsfjNUtyYm6NF+WSGP64uPtliGP+EHHL41ssxL&#13;
-0mZl0oIZi1kc+SVwxDKeQ1jYHp+6/TiaF4utAyDXz0WPeKWrYSeDIIMDCCWW1EXVzE8nOusIUo+a&#13;
-bKgTMj+B9+reyIIb+Bpc/QfTxkl3mNGkyGRVUOEbq6UtwhSj4MmKoba2TBFepUNnjeYiavkb0kMJ&#13;
-ciYtksS28AeCS3zzMnEGsdAuIqSHRNwTeLa+AhCIzzMs143byYFpiqDNXtEYb8ACX3pInzNQbMzE&#13;
-5LZT98jsbcDM3/4b0wIxRjquq/gKf0TgoK/iXDfh+1/guB+yA7xj+vo1wKP4aSftY/+wx3p9tv24&#13;
-KIQCOEP8FZHwU8a3HZunR+WAk7zWRpGRP9zGKeKaU5Po+P6qVXhlTiIvoddM73t3d77NBAJser4g&#13;
-E7LWVISQGr4bJgaIXDEb0Jrljvs/R7YgpXf4LoGed4mIxHnMc9pRTlZt</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>bBQ6VKronIXZ2ylRBPGrETZRvpw98VAAiWtCfe/aeeY=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>LAeE3fveBd/TkhoeSC1s9jxNs6fXxJR+xRYa7Q7y2I10+DXGf0B9nGAVHm4oNDwBRmvQl0QDehaB&#13;
+6Dh4xQiK6UqgYP1mZiAScfJu5P91e2WpOQkE2zV+XJTWkRbucbif7GdSIhty3bsEti35cZASTqJp&#13;
+CM8Cj5JqN72lxovAyktYziPam296sEvTkBxpDPF7qNG9alMXXyZXMeqjqJQ7n5A/sA48I4lu9lUS&#13;
+TJy6nfSDOXBYdR9LeaUXQIgIyTSrkKvTkpkPVquWMohSdFL8q9Vr+bPNYV2KpG9yyA5b1VMjw1Au&#13;
+HEwglu9SBrgf+74CggQHEFfuHm8d5o/9OU6mLwrQ9zC1se7Mer1wvQ6qYZQ5M1imBbxmWK9NnvQj&#13;
+UjsQJHFWck6cEvls1szAIEWqH9qIWNBvCAAfNMb5UqqSYnapEoUy8aEFBhgJkIu2EqmRDmWjbFAY&#13;
+6kXzkOKxugo044vQ26nDO8m4883saL+79/XH7vO51L2Qa39r0RmuP+Uz</ds:SignatureValue></ds:Signature></config:configuration>
