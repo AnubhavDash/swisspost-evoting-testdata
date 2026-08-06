@@ -3,7 +3,7 @@
     "contestsCapabilities": {
         "writeIns": true
     },
-    "landingPageRedirectUrl": "",
+    "landingPageRedirectUrl": "https://demo.evoting.ch",
     "requestTimeout": {
         "authenticateVoter": 30000,
         "sendVote": 120000,
@@ -24,49 +24,49 @@
             "RM": "La Posta"
         },
         "voting_card_1": {
-            "EN": "card 1",
+            "EN": "voting card",
             "DE": "Stimmrechtsausweis",
             "FR": "carte de vote",
-            "IT": "carta 1",
-            "RM": "**Karte 1"
+            "IT": "carta di legittimazione",
+            "RM": "attest da votar"
         },
         "voting_card_2": {
-            "EN": "card 2",
-            "DE": "dem Stimmrechtsausweis",
-            "FR": "la carte de vote",
-            "IT": "carta 2",
-            "RM": "**Karte 2"
+            "EN": "on your voting card",
+            "DE": "auf Ihrem Stimmrechtsausweis",
+            "FR": "sur votre carte de vote",
+            "IT": "sulla Sua carta di legittimazione",
+            "RM": "sin Voss attest da votar"
         },
         "voting_card_3": {
-            "EN": "card 3",
-            "DE": "Dieser Stimmrechtsausweis",
-            "FR": "Cette carte de vote",
-            "IT": "carta 3",
-            "RM": "**Karte 3"
+            "EN": "Your voting card is inactive",
+            "DE": "Ihr Stimmrechtsausweis ist inaktiv",
+            "FR": "Votre carte de vote est inactive",
+            "IT": "La Sua carta di legittimazione non è attiva",
+            "RM": "Voss attest da votar è inactiv"
         },
         "voting_card_4": {
-            "EN": "card 4",
+            "EN": "the voting card",
             "DE": "der Stimmrechtsausweis",
             "FR": "la carte de vote",
-            "IT": "carta 4",
-            "RM": "**Karte 4"
+            "IT": "la carta di legittimazione",
+            "RM": "l’attest da votar"
         },
         "voting_card_5": {
-            "EN": "card 5",
+            "EN": "Your voting card",
             "DE": "Ihr Stimmrechtsausweis",
             "FR": "Votre carte de vote",
-            "IT": "carta 5",
-            "RM": "**Karte 5"
+            "IT": "La Sua carta di legittimazione",
+            "RM": "Voss attest da votar"
         },
         "voting_card_6": {
-            "EN": "card 6",
-            "DE": "Karte 6",
-            "FR": "la",
-            "IT": "carta 6",
-            "RM": "**Karte 6"
+            "EN": "On your voting card",
+            "DE": "Auf Ihrem Stimmrechtsausweis",
+            "FR": "Sur votre carte de vote",
+            "IT": "Sulla Sua carta di legittimazione",
+            "RM": "Sin Voss attest da votar"
         },
         "support": {
-            "EN": "the [support team](mailto:en@support.ch)",
+            "EN": "the <a href=\"mailto:en@support.ch\">support team</a>",
             "DE": "das Supportteam (evoting@post.ch)",
             "FR": "l’équipe d’assistance (evoting@post.ch)",
             "IT": "l’assistenza (evoting@post.ch)",
@@ -74,24 +74,24 @@
         },
         "voting_card_remark_1": {
             "EN": "There you can also obtain the voting materials for postal voting or voting at the ballot box.",
-            "DE": "",
-            "FR": "",
-            "IT": "",
-            "RM": ""
+            "DE": "Dort erhalten Sie auch das Stimmmaterial für die Stimmabgabe per Brief oder an der Urne.",
+            "FR": "Là, vous pouvez également obtenir le matériel de vote pour le vote par correspondance ou dans l’urne.",
+            "IT": "Lì può anche ottenere il materiale di voto per la votazione per corrispondenza o all'urna.",
+            "RM": "Là survegnis Vus er il material per vuschar per posta u a l’urna."
         },
         "voting_card_remark_2": {
-            "EN": "You can obtain the voting materials for postal voting or voting at the ballot box from <a href=\"https://www.evoting.ch\" target=\"_blank\">your municipality</a>.",
-            "DE": "",
-            "FR": "",
-            "IT": "",
-            "RM": ""
+            "EN": "You can obtain the voting materials for postal voting or voting at the ballot box from <a href=\"https://demo.evoting.ch\" target=\"_blank\">your municipality</a>.",
+            "DE": "Das Stimmmaterial für die Stimmabgabe per Brief oder an der Urne erhalten Sie bei <a href=\"https://demo.evoting.ch\" target=\"_blank\">Ihrer Gemeinde</a>.",
+            "FR": "Vous pouvez obtenir le matériel de vote pour le vote par correspondance ou dans l’urne auprès de <a href=\"https://demo.evoting.ch\" target=\"_blank\">votre commune</a>.",
+            "IT": "Può ottenere il materiale di voto per la votazione per corrispondenza o all'urna presso <a href=\"https://demo.evoting.ch\" target=\"_blank\">il Suo comune</a>.",
+            "RM": "Il material da vuschar per posta u a l’urna survegnis Vus tar <a href=\"https://demo.evoting.ch\" target=\"_blank\">Vossa vischnanca</a>."
         },
         "voting_card_remark_3": {
-            "EN": "As long as you have not entered the confirmation code, you can cancel the electronic voting process and instead vote by mail or at the polling station. You can obtain the voting material for postal voting or voting at the polling station from <a href=\"https://www.evoting.ch\" target=\"_blank\">your municipality</a>.",
-            "DE": "",
-            "FR": "",
-            "IT": "",
-            "RM": ""
+            "EN": "As long as you have not entered the confirmation code, you can cancel the electronic voting process and instead vote by mail or at the polling station. You can obtain the voting material for postal voting or voting at the polling station from <a href=\"https://demo.evoting.ch\" target=\"_blank\">your municipality</a>.",
+            "DE": "Solange Sie den Bestätigungscode noch nicht eingegeben haben, können Sie den Prozess der elektronischen Stimmabgabe abbrechen und stattdessen brieflich oder an der Urne abstimmen bzw. wählen. Das Stimmmaterial für die Stimmabgabe per Brief oder an der Urne erhalten Sie bei <a href=\"https://demo.evoting.ch\" target=\"_blank\">Ihrer Gemeinde</a>.",
+            "FR": "Tant que vous n’avez pas saisi le code de confirmation, vous pouvez annuler le processus de vote électronique et choisir de voter par correspondance ou dans un bureau de vote. Vous pouvez obtenir le matériel de vote pour le vote par correspondance ou dans un bureau de vote auprès de <a href=\"https://demo.evoting.ch\" target=\"_blank\">votre commune</a>.",
+            "IT": "Fintanto che non ha inserito il codice di conferma, può annullare il processo di voto elettronico e invece votare per corrispondenza o al seggio elettorale. Il materiale di voto per la votazione per corrispondenza o al seggio elettorale può essere ottenuto presso <a href=\"https://demo.evoting.ch\" target=\"_blank\">il Suo comune</a>.",
+            "RM": "Dumogn che vus n’avais betg ancunterà il code da confermaziun, pudais vus interrumper il process da votaziun electronic e votar empè per posta o a l’urna. Il material da votaziun per la votaziun per posta o a l’urna pudais retrer tar <a href=\"https://demo.evoting.ch\" target=\"_blank\">Vossa vischnanca</a>."
         }
     },
     "explanationSection": {
