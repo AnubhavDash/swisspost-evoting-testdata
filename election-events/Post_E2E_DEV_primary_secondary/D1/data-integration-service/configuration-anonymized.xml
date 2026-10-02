@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/9" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-07-31T15:14:37</config:fileDate>
+    <config:fileDate>2026-09-29T14:28:15</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -183,18 +183,18 @@
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>fr</config:language>
-              <config:partyAffiliationShort>Grüne</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Grüne Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PV</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Parti vert</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>it</config:language>
-              <config:partyAffiliationShort>Grüne</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Grüne Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PV</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partito verde</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>rm</config:language>
-              <config:partyAffiliationShort>Grüne</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Grüne Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PV</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partida verda</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
           </config:partyAffiliation>
           <config:eligibility>explicit</config:eligibility>
@@ -259,15 +259,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Grüne Partei</config:displayLineText>
+              <config:displayLineText>Parti vert</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Grüne Partei</config:displayLineText>
+              <config:displayLineText>Partito verde</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Grüne Partei</config:displayLineText>
+              <config:displayLineText>Partida verda</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine4>
         </config:candidate>
@@ -335,18 +335,18 @@
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>fr</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PR</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Parti rouge</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>it</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PR</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partito rosso</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>rm</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PC</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partida cotschna</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
           </config:partyAffiliation>
           <config:eligibility>explicit</config:eligibility>
@@ -393,15 +393,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Parti rouge</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Partito rosso</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Partida cotschna</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine4>
         </config:candidate>
@@ -487,18 +487,18 @@
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>fr</config:language>
-              <config:partyAffiliationShort>GePa</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Gelbe Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PJ</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Parti jaune</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>it</config:language>
-              <config:partyAffiliationShort>GePa</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Gelbe Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PG</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partito giallo</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>rm</config:language>
-              <config:partyAffiliationShort>GePa</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Gelbe Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PM</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partida melna</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
           </config:partyAffiliation>
           <config:eligibility>explicit</config:eligibility>
@@ -563,15 +563,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Gelbe Partei</config:displayLineText>
+              <config:displayLineText>Parti jaune</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Gelbe Partei</config:displayLineText>
+              <config:displayLineText>Partito giallo</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Gelbe Partei</config:displayLineText>
+              <config:displayLineText>Partida melna</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine4>
         </config:candidate>
@@ -639,18 +639,18 @@
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>fr</config:language>
-              <config:partyAffiliationShort>Grüne</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Grüne Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PV</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Parti vert</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>it</config:language>
-              <config:partyAffiliationShort>Grüne</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Grüne Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PV</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partito verde</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>rm</config:language>
-              <config:partyAffiliationShort>Grüne</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Grüne Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PV</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partida verda</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
           </config:partyAffiliation>
           <config:eligibility>explicit</config:eligibility>
@@ -697,15 +697,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Grüne Partei</config:displayLineText>
+              <config:displayLineText>Parti vert</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Grüne Partei</config:displayLineText>
+              <config:displayLineText>Partito verde</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Grüne Partei</config:displayLineText>
+              <config:displayLineText>Partida verda</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine4>
         </config:candidate>
@@ -791,18 +791,18 @@
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>fr</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PR</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Parti rouge</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>it</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PR</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partito rosso</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>rm</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PC</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partida cotschna</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
           </config:partyAffiliation>
           <config:eligibility>explicit</config:eligibility>
@@ -867,15 +867,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Parti rouge</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Partito rosso</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Partida cotschna</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine4>
         </config:candidate>
@@ -943,18 +943,18 @@
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>fr</config:language>
-              <config:partyAffiliationShort>GePa</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Gelbe Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PJ</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Parti jaune</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>it</config:language>
-              <config:partyAffiliationShort>GePa</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Gelbe Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PG</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partito giallo</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>rm</config:language>
-              <config:partyAffiliationShort>GePa</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Gelbe Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PM</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partida melna</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
           </config:partyAffiliation>
           <config:eligibility>explicit</config:eligibility>
@@ -1001,15 +1001,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Gelbe Partei</config:displayLineText>
+              <config:displayLineText>Parti jaune</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Gelbe Partei</config:displayLineText>
+              <config:displayLineText>Partito giallo</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Gelbe Partei</config:displayLineText>
+              <config:displayLineText>Partida melna</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine4>
         </config:candidate>
@@ -1095,18 +1095,18 @@
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>fr</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PR</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Parti rouge</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>it</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PR</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partito rosso</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>rm</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PC</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partida cotschna</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
           </config:partyAffiliation>
           <config:eligibility>explicit</config:eligibility>
@@ -1171,15 +1171,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Parti rouge</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Partito rosso</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Partida cotschna</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine4>
         </config:candidate>
@@ -1247,18 +1247,18 @@
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>fr</config:language>
-              <config:partyAffiliationShort>GePa</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Gelbe Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PJ</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Parti jaune</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>it</config:language>
-              <config:partyAffiliationShort>GePa</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Gelbe Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PG</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partito giallo</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>rm</config:language>
-              <config:partyAffiliationShort>GePa</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Gelbe Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PM</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partida melna</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
           </config:partyAffiliation>
           <config:eligibility>explicit</config:eligibility>
@@ -1305,15 +1305,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Gelbe Partei</config:displayLineText>
+              <config:displayLineText>Parti jaune</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Gelbe Partei</config:displayLineText>
+              <config:displayLineText>Partito giallo</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Gelbe Partei</config:displayLineText>
+              <config:displayLineText>Partida melna</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine4>
         </config:candidate>
@@ -1723,18 +1723,18 @@
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>fr</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PR</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Parti rouge</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>it</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PR</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partito rosso</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>rm</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PC</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partida cotschna</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
           </config:partyAffiliation>
           <config:eligibility>implicit</config:eligibility>
@@ -1781,15 +1781,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Parti rouge</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Partito rosso</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Partida cotschna</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine4>
         </config:candidate>
@@ -1875,18 +1875,18 @@
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>fr</config:language>
-              <config:partyAffiliationShort>GP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Grüne Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PV</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Parti vert</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>it</config:language>
-              <config:partyAffiliationShort>GP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Grüne Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PV</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partito verde</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>rm</config:language>
-              <config:partyAffiliationShort>GP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Grüne Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PV</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partida verda</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
           </config:partyAffiliation>
           <config:eligibility>explicit</config:eligibility>
@@ -1951,15 +1951,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Grüne Partei</config:displayLineText>
+              <config:displayLineText>Parti vert</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Grüne Partei</config:displayLineText>
+              <config:displayLineText>Partito verde</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Grüne Partei</config:displayLineText>
+              <config:displayLineText>Partida verda</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine4>
         </config:candidate>
@@ -2027,18 +2027,18 @@
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>fr</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PR</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Parti rouge</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>it</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PR</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partito rosso</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
             <config:partyAffiliationInfo>
               <config:language>rm</config:language>
-              <config:partyAffiliationShort>RP</config:partyAffiliationShort>
-              <config:partyAffiliationLong>Rote Partei</config:partyAffiliationLong>
+              <config:partyAffiliationShort>PC</config:partyAffiliationShort>
+              <config:partyAffiliationLong>Partida cotschna</config:partyAffiliationLong>
             </config:partyAffiliationInfo>
           </config:partyAffiliation>
           <config:eligibility>explicit</config:eligibility>
@@ -2085,15 +2085,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Parti rouge</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Partito rosso</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Rote Partei</config:displayLineText>
+              <config:displayLineText>Partida cotschna</config:displayLineText>
             </config:displayLineInfo>
           </config:displayCandidateLine4>
         </config:candidate>
@@ -2815,10 +2815,10 @@
       <config:voterType>SWISSABROAD</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>8vIZqIwkF9mJEo4IR25FFRj6l3NuUPjklezFKHWbCyk=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>Fp8CR8m15zScfyqApjd7/+LlbdOtQOgq/Rb4CKaVlib7st8uuBr2L8F2Si3eiFcphx15x8/16lW/&#13;
-sHxwBEuMFLpO2KFAasbJ62rlrr1i87EifIz5OgdyY5VcmJkNMNDOd+lM/zKCe6CQB7pZ6jD1Eeap&#13;
-AGI2nXQLzWNlm8mXLo2qJyo7K8QkYNWiRP+tMLJGh6IoDTi020XRyJX7+b15xgnRExkybkOSe3VZ&#13;
-dAwfZCwu8OYDuMyUjO0zWQ8Oq1USFmtFi8541lD0mMSBVEEEp1WpeEy4NiTyZblhIDKPBbz4AB+X&#13;
-xc9+be01jqqWQBKhFrVDZCHOkaNpDwCNBn+hItszJ2WbRrAxoI0VZain6y5UPfqXJxXtXgabOuyG&#13;
-BiZfL/xau7bcxDB4xy1ctQWhih/LeFHDA8e8jRxMx/5Frr16o4zGmXd7wQzy9f/0m6ZlwZLlp4ts&#13;
-pet/2wBrwHl9974N8j1kwGS8pOPItDaFS6EhcmznArCz0TtADMaVKP4Y</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>KNsVDr9wx4Ecds+7nI6w6du1ZPG2bQWr4aztb5FpBWc=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>b9uM9YQKyjliLUS3UYaHl2+3Cm6WnBw9O8dT46wr3HINYDuQfxQWe5Qu021FExl6pHwEgi8vQ9EV&#13;
+g6K7fu3v/HFmdtnafjMAe6hJihrP+ahIm0txEWOwdXWA3gLe9CHiLAHMTmBArXbM+qqxicO0+zXz&#13;
+N0QXQkcgBrNRFtMCFw/VdYRb+uWwxqrWJn4qDvYQvxP/jqKrXTSpVo4FFFOtHrSxVA6P5V40aXgf&#13;
+nXrJdqZoHFRZ7q5hIaNf/gCdwkwNwMf6iP2sDXC9INxzFCqwxB7SjuXSXQK6KXO7Ke45tyLmyGo0&#13;
+5QKX7xrI+PSVGQWq2Pq81EeoScHfPOLlZbly+TRdkySnmrnl5CS+jgMrsePYA+mqj40fHbfQSKWu&#13;
+Ss8nfTH5vVTkOYnc7TGMxDEULrJh1O872goyajj988VOo7Plm1I6qlfpH9QxPjVmxfipZzOD2wwO&#13;
+MTVMR3MlS5WoIKDOmNL+UlfS4/dlx2GZREQP7SEsse/pG2fUNhNAQZz7</ds:SignatureValue></ds:Signature></config:configuration>

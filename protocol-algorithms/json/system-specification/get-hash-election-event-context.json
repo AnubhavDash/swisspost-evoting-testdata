@@ -123,31 +123,31 @@
 								{
 									"actualVotingOption": "nrw_test|244ab111-a5d4-4090-bed3-79f850a27fa1",
 									"encodedVotingOption": 173,
-									"semanticInformation": "NON_BLANK|Partei 01|Partei 01|Partei 01|Partei 01",
+									"semanticInformation": "NON_BLANK|Partei 01|Parti 01|Partito 01|Partida 01",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
 									"actualVotingOption": "nrw_test|50504845-5222-4e70-8d34-f812fce04009",
 									"encodedVotingOption": 181,
-									"semanticInformation": "NON_BLANK|Partei 02|Partei 02|Partei 02|Partei 02",
+									"semanticInformation": "NON_BLANK|Partei 02|Parti 02|Partito 02|Partida 02",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
 									"actualVotingOption": "nrw_test|9ef97382-006e-4e3d-b079-1b7e53da339b",
 									"encodedVotingOption": 191,
-									"semanticInformation": "NON_BLANK|Partei 03|Partei 03|Partei 03|Partei 03",
+									"semanticInformation": "NON_BLANK|Partei 03|Parti 03|Partito 03|Partida 03",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
 									"actualVotingOption": "nrw_test|97e7687a-9ce7-4724-91bb-17396344b50c",
 									"encodedVotingOption": 197,
-									"semanticInformation": "NON_BLANK|Partei 10|Partei 10|Partei 10|Partei 10",
+									"semanticInformation": "NON_BLANK|Partei 10|Parti 10|Partito 10|Partida 10",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
 									"actualVotingOption": "nrw_test|99",
 									"encodedVotingOption": 211,
-									"semanticInformation": "BLANK|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung",
+									"semanticInformation": "BLANK|Wahlzettel ohne Parteibezeichnung|Bulletin sans dénomination de parti|Scheda senza denominazione di partito|Cedel electoral senza denominaziun da partida",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
@@ -599,31 +599,31 @@
 								{
 									"actualVotingOption": "nrw_test|244ab111-a5d4-4090-bed3-79f850a27fa1",
 									"encodedVotingOption": 173,
-									"semanticInformation": "NON_BLANK|Partei 01|Partei 01|Partei 01|Partei 01",
+									"semanticInformation": "NON_BLANK|Partei 01|Parti 01|Partito 01|Partida 01",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
 									"actualVotingOption": "nrw_test|50504845-5222-4e70-8d34-f812fce04009",
 									"encodedVotingOption": 181,
-									"semanticInformation": "NON_BLANK|Partei 02|Partei 02|Partei 02|Partei 02",
+									"semanticInformation": "NON_BLANK|Partei 02|Parti 02|Partito 02|Partida 02",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
 									"actualVotingOption": "nrw_test|9ef97382-006e-4e3d-b079-1b7e53da339b",
 									"encodedVotingOption": 191,
-									"semanticInformation": "NON_BLANK|Partei 03|Partei 03|Partei 03|Partei 03",
+									"semanticInformation": "NON_BLANK|Partei 03|Parti 03|Partito 03|Partida 03",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
 									"actualVotingOption": "nrw_test|97e7687a-9ce7-4724-91bb-17396344b50c",
 									"encodedVotingOption": 197,
-									"semanticInformation": "NON_BLANK|Partei 10|Partei 10|Partei 10|Partei 10",
+									"semanticInformation": "NON_BLANK|Partei 10|Parti 10|Partito 10|Partida 10",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
 									"actualVotingOption": "nrw_test|99",
 									"encodedVotingOption": 211,
-									"semanticInformation": "BLANK|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung",
+									"semanticInformation": "BLANK|Wahlzettel ohne Parteibezeichnung|Bulletin sans dénomination de parti|Scheda senza denominazione di partito|Cedel electoral senza denominaziun da partida",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
@@ -1168,31 +1168,31 @@
 								{
 									"actualVotingOption": "nrw_test|244ab111-a5d4-4090-bed3-79f850a27fa1",
 									"encodedVotingOption": 173,
-									"semanticInformation": "NON_BLANK|Partei 01|Partei 01|Partei 01|Partei 01",
+									"semanticInformation": "NON_BLANK|Partei 01|Parti 01|Partito 01|Partida 01",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
 									"actualVotingOption": "nrw_test|50504845-5222-4e70-8d34-f812fce04009",
 									"encodedVotingOption": 181,
-									"semanticInformation": "NON_BLANK|Partei 02|Partei 02|Partei 02|Partei 02",
+									"semanticInformation": "NON_BLANK|Partei 02|Parti 02|Partito 02|Partida 02",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
 									"actualVotingOption": "nrw_test|9ef97382-006e-4e3d-b079-1b7e53da339b",
 									"encodedVotingOption": 191,
-									"semanticInformation": "NON_BLANK|Partei 03|Partei 03|Partei 03|Partei 03",
+									"semanticInformation": "NON_BLANK|Partei 03|Parti 03|Partito 03|Partida 03",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
 									"actualVotingOption": "nrw_test|97e7687a-9ce7-4724-91bb-17396344b50c",
 									"encodedVotingOption": 197,
-									"semanticInformation": "NON_BLANK|Partei 10|Partei 10|Partei 10|Partei 10",
+									"semanticInformation": "NON_BLANK|Partei 10|Parti 10|Partito 10|Partida 10",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
 									"actualVotingOption": "nrw_test|99",
 									"encodedVotingOption": 211,
-									"semanticInformation": "BLANK|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung",
+									"semanticInformation": "BLANK|Wahlzettel ohne Parteibezeichnung|Bulletin sans dénomination de parti|Scheda senza denominazione di partito|Cedel electoral senza denominaziun da partida",
 									"correctnessInformation": "L|nrw_test"
 								},
 								{
@@ -2261,9 +2261,9 @@
 												"listIndentureNumber": "01a",
 												"listDescription": {
 													"DE": "Partei 01",
-													"FR": "Partei 01",
-													"IT": "Partei 01",
-													"RM": "Partei 01"
+													"FR": "Parti 01",
+													"IT": "Partito 01",
+													"RM": "Partida 01"
 												},
 												"listOrderOfPrecedence": 1,
 												"candidatePositions": [
@@ -2300,15 +2300,15 @@
 												],
 												"displayListLine1": {
 													"DE": "01a Partei 01",
-													"FR": "01a Partei 01",
-													"IT": "01a Partei 01",
-													"RM": "01a Partei 01"
+													"FR": "01a Parti 01",
+													"IT": "01a Partito 01",
+													"RM": "01a Partida 01"
 												},
 												"displayListLine2": {
 													"DE": "Vereinigte Liste 1: Partei 01 - Partei 02 - Partei 03",
-													"FR": "Apparentement 1 : Partei 01 - Partei 02 - Partei 03",
-													"IT": "Lista unita 1: Partei 01 - Partei 02 - Partei 03",
-													"RM": "Glista unida 1: Partei 01 - Partei 02 - Partei 03"
+													"FR": "Apparentement 1 : Parti 01 - Parti 02 - Parti 03",
+													"IT": "Lista unita 1: Partito 01 - Partito 02 - Partito 03",
+													"RM": "Glista unida 1: Partida 01 - Partida 02 - Partida 03"
 												}
 											},
 											{
@@ -2316,9 +2316,9 @@
 												"listIndentureNumber": "02a",
 												"listDescription": {
 													"DE": "Partei 02",
-													"FR": "Partei 02",
-													"IT": "Partei 02",
-													"RM": "Partei 02"
+													"FR": "Parti 02",
+													"IT": "Partito 02",
+													"RM": "Partida 02"
 												},
 												"listOrderOfPrecedence": 5,
 												"candidatePositions": [
@@ -2355,21 +2355,21 @@
 												],
 												"displayListLine1": {
 													"DE": "02a Partei 02",
-													"FR": "02a Partei 02",
-													"IT": "02a Partei 02",
-													"RM": "02a Partei 02"
+													"FR": "02a Parti 02",
+													"IT": "02a Partito 02",
+													"RM": "02a Partida 02"
 												},
 												"displayListLine2": {
 													"DE": "Vereinigte Liste 1: Partei 01 - Partei 02 - Partei 03",
-													"FR": "Apparentement 1 : Partei 01 - Partei 02 - Partei 03",
-													"IT": "Lista unita 1: Partei 01 - Partei 02 - Partei 03",
-													"RM": "Glista unida 1: Partei 01 - Partei 02 - Partei 03"
+													"FR": "Apparentement 1 : Parti 01 - Parti 02 - Parti 03",
+													"IT": "Lista unita 1: Partito 01 - Partito 02 - Partito 03",
+													"RM": "Glista unida 1: Partida 01 - Partida 02 - Partida 03"
 												},
 												"displayListLine3": {
 													"DE": "Vereinigte Subliste 1a: Partei 02 - Partei 03",
-													"FR": "Sous-apparentement 1a : Partei 02 - Partei 03",
-													"IT": "Sublistino unito 1a: Partei 02 - Partei 03",
-													"RM": "Sutglista unida 1a: Partei 02 - Partei 03"
+													"FR": "Sous-apparentement 1a : Parti 02 - Parti 03",
+													"IT": "Sublistino unito 1a: Partito 02 - Partito 03",
+													"RM": "Sutglista unida 1a: Partida 02 - Partida 03"
 												}
 											},
 											{
@@ -2377,9 +2377,9 @@
 												"listIndentureNumber": "03a",
 												"listDescription": {
 													"DE": "Partei 03",
-													"FR": "Partei 03",
-													"IT": "Partei 03",
-													"RM": "Partei 03"
+													"FR": "Parti 03",
+													"IT": "Partito 03",
+													"RM": "Partida 03"
 												},
 												"listOrderOfPrecedence": 9,
 												"candidatePositions": [
@@ -2416,21 +2416,21 @@
 												],
 												"displayListLine1": {
 													"DE": "03a Partei 03",
-													"FR": "03a Partei 03",
-													"IT": "03a Partei 03",
-													"RM": "03a Partei 03"
+													"FR": "03a Parti 03",
+													"IT": "03a Partito 03",
+													"RM": "03a Partida 03"
 												},
 												"displayListLine2": {
 													"DE": "Vereinigte Liste 1: Partei 01 - Partei 02 - Partei 03",
-													"FR": "Apparentement 1 : Partei 01 - Partei 02 - Partei 03",
-													"IT": "Lista unita 1: Partei 01 - Partei 02 - Partei 03",
-													"RM": "Glista unida 1: Partei 01 - Partei 02 - Partei 03"
+													"FR": "Apparentement 1 : Parti 01 - Parti 02 - Parti 03",
+													"IT": "Lista unita 1: Partito 01 - Partito 02 - Partito 03",
+													"RM": "Glista unida 1: Partida 01 - Partida 02 - Partida 03"
 												},
 												"displayListLine3": {
 													"DE": "Vereinigte Subliste 1a: Partei 02 - Partei 03",
-													"FR": "Sous-apparentement 1a : Partei 02 - Partei 03",
-													"IT": "Sublistino unito 1a: Partei 02 - Partei 03",
-													"RM": "Sutglista unida 1a: Partei 02 - Partei 03"
+													"FR": "Sous-apparentement 1a : Parti 02 - Parti 03",
+													"IT": "Sublistino unito 1a: Partito 02 - Partito 03",
+													"RM": "Sutglista unida 1a: Partida 02 - Partida 03"
 												}
 											},
 											{
@@ -2438,9 +2438,9 @@
 												"listIndentureNumber": "10",
 												"listDescription": {
 													"DE": "Partei 10",
-													"FR": "Partei 10",
-													"IT": "Partei 10",
-													"RM": "Partei 10"
+													"FR": "Parti 10",
+													"IT": "Partito 10",
+													"RM": "Partida 10"
 												},
 												"listOrderOfPrecedence": 22,
 												"candidatePositions": [
@@ -2467,9 +2467,9 @@
 												],
 												"displayListLine1": {
 													"DE": "10 Partei 10",
-													"FR": "10 Partei 10",
-													"IT": "10 Partei 10",
-													"RM": "10 Partei 10"
+													"FR": "10 Parti 10",
+													"IT": "10 Partito 10",
+													"RM": "10 Partida 10"
 												}
 											}
 										],
@@ -2478,9 +2478,9 @@
 											"listIndentureNumber": "99",
 											"listDescription": {
 												"DE": "Wahlzettel ohne Parteibezeichnung",
-												"FR": "Wahlzettel ohne Parteibezeichnung",
-												"IT": "Wahlzettel ohne Parteibezeichnung",
-												"RM": "Wahlzettel ohne Parteibezeichnung"
+												"FR": "Bulletin sans dénomination de parti",
+												"IT": "Scheda senza denominazione di partito",
+												"RM": "Cedel electoral senza denominaziun da partida"
 											},
 											"emptyPositions": [
 												{
@@ -2550,9 +2550,9 @@
 												"listUnionIdentification": "9bf162c8-0fc3-41ab-8aa3-2bde4d8cd26a",
 												"listUnionDescription": {
 													"DE": "Vereinigte Liste 1: Partei 01 - Partei 02 - Partei 03",
-													"FR": "Apparentement 1 : Partei 01 - Partei 02 - Partei 03",
-													"IT": "Lista unita 1: Partei 01 - Partei 02 - Partei 03",
-													"RM": "Glista unida 1: Partei 01 - Partei 02 - Partei 03"
+													"FR": "Apparentement 1 : Parti 01 - Parti 02 - Parti 03",
+													"IT": "Lista unita 1: Partito 01 - Partito 02 - Partito 03",
+													"RM": "Glista unida 1: Partida 01 - Partida 02 - Partida 03"
 												},
 												"listUnionType": 1,
 												"referencedList": [
@@ -2565,9 +2565,9 @@
 												"listUnionIdentification": "dff349df-53da-489a-a4ea-a79704caf8bf",
 												"listUnionDescription": {
 													"DE": "Vereinigte Subliste 1a: Partei 02 - Partei 03",
-													"FR": "Sous-apparentement 1a : Partei 02 - Partei 03",
-													"IT": "Sublistino unito 1a: Partei 02 - Partei 03",
-													"RM": "Sutglista unida 1a: Partei 02 - Partei 03"
+													"FR": "Sous-apparentement 1a : Parti 02 - Parti 03",
+													"IT": "Sublistino unito 1a: Partito 02 - Partito 03",
+													"RM": "Sutglista unida 1a: Partida 02 - Partida 03"
 												},
 												"listUnionType": 2,
 												"referencedList": [
@@ -2655,9 +2655,9 @@
 												"eligibility": "EXPLICIT",
 												"displayCandidateLine1": {
 													"DE": "1 Rot Doris Rote Partei",
-													"FR": "1 Rot Doris Rote Partei",
-													"IT": "1 Rot Doris Rote Partei",
-													"RM": "1 Rot Doris Rote Partei"
+													"FR": "1 Rot Doris Parti rouge",
+													"IT": "1 Rot Doris Partito rosso",
+													"RM": "1 Rot Doris Partida cotschna"
 												},
 												"displayCandidateLine2": {
 													"DE": "29.11.1961, Wil",
@@ -2674,9 +2674,9 @@
 												"eligibility": "EXPLICIT",
 												"displayCandidateLine1": {
 													"DE": "2 Gelb Henry Gelbe Partei",
-													"FR": "2 Gelb Henry Gelbe Partei",
-													"IT": "2 Gelb Henry Gelbe Partei",
-													"RM": "2 Gelb Henry Gelbe Partei"
+													"FR": "2 Gelb Henry Parti jaune",
+													"IT": "2 Gelb Henry Partito giallo",
+													"RM": "2 Gelb Henry Partida melna"
 												},
 												"displayCandidateLine2": {
 													"DE": "29.11.1954, Wil",
@@ -2859,31 +2859,31 @@
 								[
 									"nrw_test|244ab111-a5d4-4090-bed3-79f850a27fa1",
 									173,
-									"NON_BLANK|Partei 01|Partei 01|Partei 01|Partei 01",
+									"NON_BLANK|Partei 01|Parti 01|Partito 01|Partida 01",
 									"L|nrw_test"
 								],
 								[
 									"nrw_test|50504845-5222-4e70-8d34-f812fce04009",
 									181,
-									"NON_BLANK|Partei 02|Partei 02|Partei 02|Partei 02",
+									"NON_BLANK|Partei 02|Parti 02|Partito 02|Partida 02",
 									"L|nrw_test"
 								],
 								[
 									"nrw_test|9ef97382-006e-4e3d-b079-1b7e53da339b",
 									191,
-									"NON_BLANK|Partei 03|Partei 03|Partei 03|Partei 03",
+									"NON_BLANK|Partei 03|Parti 03|Partito 03|Partida 03",
 									"L|nrw_test"
 								],
 								[
 									"nrw_test|97e7687a-9ce7-4724-91bb-17396344b50c",
 									197,
-									"NON_BLANK|Partei 10|Partei 10|Partei 10|Partei 10",
+									"NON_BLANK|Partei 10|Parti 10|Partito 10|Partida 10",
 									"L|nrw_test"
 								],
 								[
 									"nrw_test|99",
 									211,
-									"BLANK|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung",
+									"BLANK|Wahlzettel ohne Parteibezeichnung|Bulletin sans dénomination de parti|Scheda senza denominazione di partito|Cedel electoral senza denominaziun da partida",
 									"L|nrw_test"
 								],
 								[
@@ -3335,31 +3335,31 @@
 								[
 									"nrw_test|244ab111-a5d4-4090-bed3-79f850a27fa1",
 									173,
-									"NON_BLANK|Partei 01|Partei 01|Partei 01|Partei 01",
+									"NON_BLANK|Partei 01|Parti 01|Partito 01|Partida 01",
 									"L|nrw_test"
 								],
 								[
 									"nrw_test|50504845-5222-4e70-8d34-f812fce04009",
 									181,
-									"NON_BLANK|Partei 02|Partei 02|Partei 02|Partei 02",
+									"NON_BLANK|Partei 02|Parti 02|Partito 02|Partida 02",
 									"L|nrw_test"
 								],
 								[
 									"nrw_test|9ef97382-006e-4e3d-b079-1b7e53da339b",
 									191,
-									"NON_BLANK|Partei 03|Partei 03|Partei 03|Partei 03",
+									"NON_BLANK|Partei 03|Parti 03|Partito 03|Partida 03",
 									"L|nrw_test"
 								],
 								[
 									"nrw_test|97e7687a-9ce7-4724-91bb-17396344b50c",
 									197,
-									"NON_BLANK|Partei 10|Partei 10|Partei 10|Partei 10",
+									"NON_BLANK|Partei 10|Parti 10|Partito 10|Partida 10",
 									"L|nrw_test"
 								],
 								[
 									"nrw_test|99",
 									211,
-									"BLANK|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung",
+									"BLANK|Wahlzettel ohne Parteibezeichnung|Bulletin sans dénomination de parti|Scheda senza denominazione di partito|Cedel electoral senza denominaziun da partida",
 									"L|nrw_test"
 								],
 								[
@@ -3904,31 +3904,31 @@
 								[
 									"nrw_test|244ab111-a5d4-4090-bed3-79f850a27fa1",
 									173,
-									"NON_BLANK|Partei 01|Partei 01|Partei 01|Partei 01",
+									"NON_BLANK|Partei 01|Parti 01|Partito 01|Partida 01",
 									"L|nrw_test"
 								],
 								[
 									"nrw_test|50504845-5222-4e70-8d34-f812fce04009",
 									181,
-									"NON_BLANK|Partei 02|Partei 02|Partei 02|Partei 02",
+									"NON_BLANK|Partei 02|Parti 02|Partito 02|Partida 02",
 									"L|nrw_test"
 								],
 								[
 									"nrw_test|9ef97382-006e-4e3d-b079-1b7e53da339b",
 									191,
-									"NON_BLANK|Partei 03|Partei 03|Partei 03|Partei 03",
+									"NON_BLANK|Partei 03|Parti 03|Partito 03|Partida 03",
 									"L|nrw_test"
 								],
 								[
 									"nrw_test|97e7687a-9ce7-4724-91bb-17396344b50c",
 									197,
-									"NON_BLANK|Partei 10|Partei 10|Partei 10|Partei 10",
+									"NON_BLANK|Partei 10|Parti 10|Partito 10|Partida 10",
 									"L|nrw_test"
 								],
 								[
 									"nrw_test|99",
 									211,
-									"BLANK|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung",
+									"BLANK|Wahlzettel ohne Parteibezeichnung|Bulletin sans dénomination de parti|Scheda senza denominazione di partito|Cedel electoral senza denominaziun da partida",
 									"L|nrw_test"
 								],
 								[
@@ -4276,7 +4276,7 @@
 				12,
 				2
 			],
-			"d": "C5IoOWsPKCf+KS2ekgesL67ssZRjFGZ6+qLwZFyiFhs="
+			"d": "ZW/Y5T6GDuYbUwGC6kNmb3ZRES11MGirMCO9tjlFR/I="
 		}
 	}
 ]
