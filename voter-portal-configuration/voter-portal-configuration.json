@@ -16,6 +16,13 @@
         }
     },
     "translatePlaceholders": {
+		"page_title": {
+			"DE": "Wahl- und Abstimmungsportal der Schweizerischen Post",
+			"FR": "Portail de vote et d’élection de la Poste Suisse",
+			"IT": "Portale di voto ed elezione della Posta Svizzera",
+			"RM": "Portal da votar e d’eleger da la Posta Svizra",
+			"EN": "Voting and election portal of Swiss Post"
+		},
         "logo_title": {
             "EN": "Swiss Post",
             "DE": "Die Post",
