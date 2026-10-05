@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/9" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-09-21T17:02:53</config:fileDate>
+    <config:fileDate>2026-09-29T14:18:51</config:fileDate>
     <config:voterTotal>10000</config:voterTotal>
   </config:header>
   <config:contest>
@@ -1952,18 +1952,18 @@
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>fr</config:language>
-              <config:listDescriptionShort>Partei 01</config:listDescriptionShort>
-              <config:listDescription>Partei 01</config:listDescription>
+              <config:listDescriptionShort>Parti 01</config:listDescriptionShort>
+              <config:listDescription>Parti 01</config:listDescription>
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>it</config:language>
-              <config:listDescriptionShort>Partei 01</config:listDescriptionShort>
-              <config:listDescription>Partei 01</config:listDescription>
+              <config:listDescriptionShort>Partito 01</config:listDescriptionShort>
+              <config:listDescription>Partito 01</config:listDescription>
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>rm</config:language>
-              <config:listDescriptionShort>Partei 01</config:listDescriptionShort>
-              <config:listDescription>Partei 01</config:listDescription>
+              <config:listDescriptionShort>Partida 01</config:listDescriptionShort>
+              <config:listDescription>Partida 01</config:listDescription>
             </config:listDescriptionInfo>
           </config:listDescription>
           <config:listOrderOfPrecedence>1</config:listOrderOfPrecedence>
@@ -2118,15 +2118,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>01a Partei 01</config:displayLineText>
+              <config:displayLineText>01a Parti 01</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>01a Partei 01</config:displayLineText>
+              <config:displayLineText>01a Partito 01</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>01a Partei 01</config:displayLineText>
+              <config:displayLineText>01a Partida 01</config:displayLineText>
             </config:displayLineInfo>
           </config:displayListLine1>
           <config:displayListLine2>
@@ -2136,15 +2136,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Apparentement 1 : Partei 01 - Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Apparentement 1 : Parti 01 - Parti 02 - Parti 03</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Lista unita 1: Partei 01 - Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Lista unita 1: Partito 01 - Partito 02 - Partito 03</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Glista unida 1: Partei 01 - Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Glista unida 1: Partida 01 - Partida 02 - Partida 03</config:displayLineText>
             </config:displayLineInfo>
           </config:displayListLine2>
         </config:list>
@@ -2159,18 +2159,18 @@
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>fr</config:language>
-              <config:listDescriptionShort>Partei 02</config:listDescriptionShort>
-              <config:listDescription>Partei 02</config:listDescription>
+              <config:listDescriptionShort>Parti 02</config:listDescriptionShort>
+              <config:listDescription>Parti 02</config:listDescription>
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>it</config:language>
-              <config:listDescriptionShort>Partei 02</config:listDescriptionShort>
-              <config:listDescription>Partei 02</config:listDescription>
+              <config:listDescriptionShort>Partito 02</config:listDescriptionShort>
+              <config:listDescription>Partito 02</config:listDescription>
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>rm</config:language>
-              <config:listDescriptionShort>Partei 02</config:listDescriptionShort>
-              <config:listDescription>Partei 02</config:listDescription>
+              <config:listDescriptionShort>Partida 02</config:listDescriptionShort>
+              <config:listDescription>Partida 02</config:listDescription>
             </config:listDescriptionInfo>
           </config:listDescription>
           <config:listOrderOfPrecedence>5</config:listOrderOfPrecedence>
@@ -2325,15 +2325,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>02a Partei 02</config:displayLineText>
+              <config:displayLineText>02a Parti 02</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>02a Partei 02</config:displayLineText>
+              <config:displayLineText>02a Partito 02</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>02a Partei 02</config:displayLineText>
+              <config:displayLineText>02a Partida 02</config:displayLineText>
             </config:displayLineInfo>
           </config:displayListLine1>
           <config:displayListLine2>
@@ -2343,15 +2343,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Apparentement 1 : Partei 01 - Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Apparentement 1 : Parti 01 - Parti 02 - Parti 03</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Lista unita 1: Partei 01 - Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Lista unita 1: Partito 01 - Partito 02 - Partito 03</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Glista unida 1: Partei 01 - Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Glista unida 1: Partida 01 - Partida 02 - Partida 03</config:displayLineText>
             </config:displayLineInfo>
           </config:displayListLine2>
           <config:displayListLine3>
@@ -2361,15 +2361,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Sous-apparentement 1a : Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Sous-apparentement 1a : Parti 02 - Parti 03</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Sublistino unito 1a: Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Sublistino unito 1a: Partito 02 - Partito 03</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Sutglista unida 1a: Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Sutglista unida 1a: Partida 02 - Partida 03</config:displayLineText>
             </config:displayLineInfo>
           </config:displayListLine3>
         </config:list>
@@ -2384,18 +2384,18 @@
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>fr</config:language>
-              <config:listDescriptionShort>Partei 03</config:listDescriptionShort>
-              <config:listDescription>Partei 03</config:listDescription>
+              <config:listDescriptionShort>Parti 03</config:listDescriptionShort>
+              <config:listDescription>Parti 03</config:listDescription>
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>it</config:language>
-              <config:listDescriptionShort>Partei 03</config:listDescriptionShort>
-              <config:listDescription>Partei 03</config:listDescription>
+              <config:listDescriptionShort>Partito 03</config:listDescriptionShort>
+              <config:listDescription>Partito 03</config:listDescription>
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>rm</config:language>
-              <config:listDescriptionShort>Partei 03</config:listDescriptionShort>
-              <config:listDescription>Partei 03</config:listDescription>
+              <config:listDescriptionShort>Partida 03</config:listDescriptionShort>
+              <config:listDescription>Partida 03</config:listDescription>
             </config:listDescriptionInfo>
           </config:listDescription>
           <config:listOrderOfPrecedence>9</config:listOrderOfPrecedence>
@@ -2550,15 +2550,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>03a Partei 03</config:displayLineText>
+              <config:displayLineText>03a Parti 03</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>03a Partei 03</config:displayLineText>
+              <config:displayLineText>03a Partito 03</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>03a Partei 03</config:displayLineText>
+              <config:displayLineText>03a Partida 03</config:displayLineText>
             </config:displayLineInfo>
           </config:displayListLine1>
           <config:displayListLine2>
@@ -2568,15 +2568,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Apparentement 1 : Partei 01 - Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Apparentement 1 : Parti 01 - Parti 02 - Parti 03</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Lista unita 1: Partei 01 - Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Lista unita 1: Partito 01 - Partito 02 - Partito 03</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Glista unida 1: Partei 01 - Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Glista unida 1: Partida 01 - Partida 02 - Partida 03</config:displayLineText>
             </config:displayLineInfo>
           </config:displayListLine2>
           <config:displayListLine3>
@@ -2586,15 +2586,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>Sous-apparentement 1a : Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Sous-apparentement 1a : Parti 02 - Parti 03</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>Sublistino unito 1a: Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Sublistino unito 1a: Partito 02 - Partito 03</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>Sutglista unida 1a: Partei 02 - Partei 03</config:displayLineText>
+              <config:displayLineText>Sutglista unida 1a: Partida 02 - Partida 03</config:displayLineText>
             </config:displayLineInfo>
           </config:displayListLine3>
         </config:list>
@@ -2609,18 +2609,18 @@
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>fr</config:language>
-              <config:listDescriptionShort>Partei 10</config:listDescriptionShort>
-              <config:listDescription>Partei 10</config:listDescription>
+              <config:listDescriptionShort>Parti 10</config:listDescriptionShort>
+              <config:listDescription>Parti 10</config:listDescription>
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>it</config:language>
-              <config:listDescriptionShort>Partei 10</config:listDescriptionShort>
-              <config:listDescription>Partei 10</config:listDescription>
+              <config:listDescriptionShort>Partito 10</config:listDescriptionShort>
+              <config:listDescription>Partito 10</config:listDescription>
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>rm</config:language>
-              <config:listDescriptionShort>Partei 10</config:listDescriptionShort>
-              <config:listDescription>Partei 10</config:listDescription>
+              <config:listDescriptionShort>Partida 10</config:listDescriptionShort>
+              <config:listDescription>Partida 10</config:listDescription>
             </config:listDescriptionInfo>
           </config:listDescription>
           <config:listOrderOfPrecedence>22</config:listOrderOfPrecedence>
@@ -2727,15 +2727,15 @@
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>fr</config:language>
-              <config:displayLineText>10 Partei 10</config:displayLineText>
+              <config:displayLineText>10 Parti 10</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>it</config:language>
-              <config:displayLineText>10 Partei 10</config:displayLineText>
+              <config:displayLineText>10 Partito 10</config:displayLineText>
             </config:displayLineInfo>
             <config:displayLineInfo>
               <config:language>rm</config:language>
-              <config:displayLineText>10 Partei 10</config:displayLineText>
+              <config:displayLineText>10 Partida 10</config:displayLineText>
             </config:displayLineInfo>
           </config:displayListLine1>
         </config:list>
@@ -2750,18 +2750,18 @@
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>fr</config:language>
-              <config:listDescriptionShort>WoP</config:listDescriptionShort>
-              <config:listDescription>Wahlzettel ohne Parteibezeichnung</config:listDescription>
+              <config:listDescriptionShort>BSP</config:listDescriptionShort>
+              <config:listDescription>Bulletin sans dénomination de parti</config:listDescription>
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>it</config:language>
-              <config:listDescriptionShort>WoP</config:listDescriptionShort>
-              <config:listDescription>Wahlzettel ohne Parteibezeichnung</config:listDescription>
+              <config:listDescriptionShort>SSP</config:listDescriptionShort>
+              <config:listDescription>Scheda senza denominazione di partito</config:listDescription>
             </config:listDescriptionInfo>
             <config:listDescriptionInfo>
               <config:language>rm</config:language>
-              <config:listDescriptionShort>WoP</config:listDescriptionShort>
-              <config:listDescription>Wahlzettel ohne Parteibezeichnung</config:listDescription>
+              <config:listDescriptionShort>CSP</config:listDescriptionShort>
+              <config:listDescription>Cedel electoral senza denominaziun da partida</config:listDescription>
             </config:listDescriptionInfo>
           </config:listDescription>
           <config:listOrderOfPrecedence>99</config:listOrderOfPrecedence>
@@ -2931,15 +2931,15 @@
             </config:listUnionDescriptionInfo>
             <config:listUnionDescriptionInfo>
               <config:language>fr</config:language>
-              <config:listUnionDescription>Apparentement 1 : Partei 01 - Partei 02 - Partei 03</config:listUnionDescription>
+              <config:listUnionDescription>Apparentement 1 : Parti 01 - Parti 02 - Parti 03</config:listUnionDescription>
             </config:listUnionDescriptionInfo>
             <config:listUnionDescriptionInfo>
               <config:language>it</config:language>
-              <config:listUnionDescription>Lista unita 1: Partei 01 - Partei 02 - Partei 03</config:listUnionDescription>
+              <config:listUnionDescription>Lista unita 1: Partito 01 - Partito 02 - Partito 03</config:listUnionDescription>
             </config:listUnionDescriptionInfo>
             <config:listUnionDescriptionInfo>
               <config:language>rm</config:language>
-              <config:listUnionDescription>Glista unida 1: Partei 01 - Partei 02 - Partei 03</config:listUnionDescription>
+              <config:listUnionDescription>Glista unida 1: Partida 01 - Partida 02 - Partida 03</config:listUnionDescription>
             </config:listUnionDescriptionInfo>
           </config:listUnionDescription>
           <config:listUnionType>1</config:listUnionType>
@@ -2956,15 +2956,15 @@
             </config:listUnionDescriptionInfo>
             <config:listUnionDescriptionInfo>
               <config:language>fr</config:language>
-              <config:listUnionDescription>Sous-apparentement 1a : Partei 02 - Partei 03</config:listUnionDescription>
+              <config:listUnionDescription>Sous-apparentement 1a : Parti 02 - Parti 03</config:listUnionDescription>
             </config:listUnionDescriptionInfo>
             <config:listUnionDescriptionInfo>
               <config:language>it</config:language>
-              <config:listUnionDescription>Sublistino unito 1a: Partei 02 - Partei 03</config:listUnionDescription>
+              <config:listUnionDescription>Sublistino unito 1a: Partito 02 - Partito 03</config:listUnionDescription>
             </config:listUnionDescriptionInfo>
             <config:listUnionDescriptionInfo>
               <config:language>rm</config:language>
-              <config:listUnionDescription>Sutglista unida 1a: Partei 02 - Partei 03</config:listUnionDescription>
+              <config:listUnionDescription>Sutglista unida 1a: Partida 02 - Partida 03</config:listUnionDescription>
             </config:listUnionDescriptionInfo>
           </config:listUnionDescription>
           <config:listUnionType>2</config:listUnionType>
@@ -123513,10 +123513,10 @@
       <config:voterType>SWISSRESIDENT</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>y7jJHMA1Viazg8CwJVnYus33yg5mNreyiEce4puYh38=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>FMxJ+c7dknMLeayJ4qnlbE8ylyNXhxJgec0e4ZCC/6SaofRp6JjhZiD5aPnJdxZuKrrmlIHRoyDW&#13;
-oVpM2CgdWcNh3G0/tdCespbP6HtUMrvmTIz/wYoBDluK+RhJB+1ZMXFTbM2RHlBJUyY6WpbdZvxp&#13;
-gwjKlBOYDxXVRQhaURQzHybUSqSJP/ChC9cClQ3lkk6rFgq9Z4Id55cLK2OjNJk4huezU92a68gz&#13;
-KBYxUZps2NfzdtheOym4TvTtGbbCeKTDC4DhcqTMZxRSERELvO2TxoO3EvMZbz0ekXgnqmFiCYKO&#13;
-RYWkqj1eeF4yrbb83RZkbExTBYkoPFSE6OFx50KeSPPFVRYo0eX83l32I/9QZ/77n8Kj9d/iDy0K&#13;
-Y0ahSUbNB6Do522YWMWSaFoP/A0AS9mjt9UNAGM3GcvLtaDBKinL7CzEQDxu5De15l3DR9suyhqL&#13;
-OAs6nZmw4ugMucMl7Irc41zxpmIx7e6bo7lDwGDkQ+yZE9fmOTyUjuz2</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>xWAnSnUn2sjxvB7hRUuL04sCKvRh+EnA7vWAeq3vnmg=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>b6Tz9cio+cJeJF7ZrY5pZpXrIQpRQ1p0reXlD3PUXbOGo4Qv6ixm9/qjj7wxxKAU/HjBLg3q86QF&#13;
+ITr1CrEhepHU4y3z4c744VQ4NIYLjS1iOkIjx60NwN6hrYiAODglNi5NRXNeeU2GVLKaDF9aeMlg&#13;
+P+ju2O51UztFMM2ea+3QmJ89j21grnYTLHSAW8+wX31Szb2jiqtF6KGSqVcXnzVMCuvhRINqUG4h&#13;
+pL8DrGAZIX/QVYqfl9BlQF3zRurkqW7P13VI2fKtmZJtVxmHIyJXeXLXKszvlrvVFJGzCLIHwUk+&#13;
+LCPQodt+g0iQj+77511iwlElnCt7taXA4wg+UTwof45Or/9e1uJJhH/dm72tV34vNs90whY3jD8D&#13;
+RsKh5fsMWBoie47fdz3PaSHB2Wa8QlQ9AA3TXOOIzUPHpYakuXdxz3Ix94eO+ipoHlrOknatq1QG&#13;
+0RuAXj2IsTTn6WSxbwfTa26PFCbIVcqLkZ5qQL6oeC1Ra7UN6+pvWHuP</ds:SignatureValue></ds:Signature></config:configuration>

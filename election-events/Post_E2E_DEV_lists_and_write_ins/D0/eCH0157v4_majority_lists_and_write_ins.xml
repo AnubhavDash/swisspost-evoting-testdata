@@ -31,11 +31,11 @@
 				</eCH-0155:contestDescriptionInfo>
 				<eCH-0155:contestDescriptionInfo>
 					<eCH-0155:language>it</eCH-0155:language>
-					<eCH-0155:contestDescription>Urnengang Template</eCH-0155:contestDescription>
+					<eCH-0155:contestDescription>Urnengang Template (it)</eCH-0155:contestDescription>
 				</eCH-0155:contestDescriptionInfo>
 				<eCH-0155:contestDescriptionInfo>
 					<eCH-0155:language>rm</eCH-0155:language>
-					<eCH-0155:contestDescription>Urnengang Template</eCH-0155:contestDescription>
+					<eCH-0155:contestDescription>Urnengang Template (rm)</eCH-0155:contestDescription>
 				</eCH-0155:contestDescriptionInfo>
 			</eCH-0155:contestDescription>
 		</eCH-0157:contest>
@@ -119,18 +119,18 @@
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PR</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Parti rouge</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PR</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partito rosso</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PC</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partida cotschna</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 					</eCH-0155:partyAffiliation>
 				</eCH-0157:candidate>
@@ -182,18 +182,18 @@
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PR</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Parti rouge</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PR</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partito rosso</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PC</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partida cotschna</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 					</eCH-0155:partyAffiliation>
 				</eCH-0157:candidate>
@@ -260,18 +260,18 @@
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PR</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Parti rouge</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PR</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partito rosso</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PC</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partida cotschna</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 					</eCH-0155:partyAffiliation>
 				</eCH-0157:candidate>
@@ -323,18 +323,18 @@
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PR</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Parti rouge</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PR</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partito rosso</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PC</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partida cotschna</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 					</eCH-0155:partyAffiliation>
 				</eCH-0157:candidate>
@@ -400,18 +400,18 @@
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PR</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Parti rouge</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PR</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partito rosso</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PC</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partida cotschna</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 					</eCH-0155:partyAffiliation>
 				</eCH-0157:candidate>
@@ -463,18 +463,18 @@
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PR</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Parti rouge</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PR</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partito rosso</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>RP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Rote Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PC</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partida cotschna</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 					</eCH-0155:partyAffiliation>
 				</eCH-0157:candidate>
@@ -526,18 +526,18 @@
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PJ</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Parti jaune</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PG</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partito giallo</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PM</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partida melna</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 					</eCH-0155:partyAffiliation>
 				</eCH-0157:candidate>
@@ -589,18 +589,18 @@
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PJ</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Parti jaune</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PG</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partito giallo</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PM</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partida melna</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 					</eCH-0155:partyAffiliation>
 				</eCH-0157:candidate>
@@ -652,18 +652,18 @@
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PJ</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Parti jaune</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PG</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partito giallo</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PM</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partida melna</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 					</eCH-0155:partyAffiliation>
 				</eCH-0157:candidate>
@@ -715,18 +715,18 @@
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PJ</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Parti jaune</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PG</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partito giallo</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PM</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partida melna</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 					</eCH-0155:partyAffiliation>
 				</eCH-0157:candidate>
@@ -778,18 +778,18 @@
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PJ</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Parti jaune</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PG</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partito giallo</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PM</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partida melna</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 					</eCH-0155:partyAffiliation>
 				</eCH-0157:candidate>
@@ -841,18 +841,18 @@
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PJ</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Parti jaune</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PG</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partito giallo</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 						<eCH-0155:partyAffiliationInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:partyAffiliationShort>GP</eCH-0155:partyAffiliationShort>
-							<eCH-0155:partyAffiliationLong>Gelbe Partei</eCH-0155:partyAffiliationLong>
+							<eCH-0155:partyAffiliationShort>PM</eCH-0155:partyAffiliationShort>
+							<eCH-0155:partyAffiliationLong>Partida melna</eCH-0155:partyAffiliationLong>
 						</eCH-0155:partyAffiliationInfo>
 					</eCH-0155:partyAffiliation>
 				</eCH-0157:candidate>
@@ -867,18 +867,18 @@
 						</eCH-0155:listDescriptionInfo>
 						<eCH-0155:listDescriptionInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:listDescriptionShort>Rote Partei</eCH-0155:listDescriptionShort>
-							<eCH-0155:listDescription>Rote Partei</eCH-0155:listDescription>
+							<eCH-0155:listDescriptionShort>Parti rouge</eCH-0155:listDescriptionShort>
+							<eCH-0155:listDescription>Parti rouge</eCH-0155:listDescription>
 						</eCH-0155:listDescriptionInfo>
 						<eCH-0155:listDescriptionInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:listDescriptionShort>Rote Partei</eCH-0155:listDescriptionShort>
-							<eCH-0155:listDescription>Rote Partei</eCH-0155:listDescription>
+							<eCH-0155:listDescriptionShort>Partito rosso</eCH-0155:listDescriptionShort>
+							<eCH-0155:listDescription>Partito rosso</eCH-0155:listDescription>
 						</eCH-0155:listDescriptionInfo>
 						<eCH-0155:listDescriptionInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:listDescriptionShort>Rote Partei</eCH-0155:listDescriptionShort>
-							<eCH-0155:listDescription>Rote Partei</eCH-0155:listDescription>
+							<eCH-0155:listDescriptionShort>Partida cotschna</eCH-0155:listDescriptionShort>
+							<eCH-0155:listDescription>Partida cotschna</eCH-0155:listDescription>
 						</eCH-0155:listDescriptionInfo>
 					</eCH-0155:listDescription>
 					<eCH-0155:isEmptyList>false</eCH-0155:isEmptyList>
@@ -1035,18 +1035,18 @@
 						</eCH-0155:listDescriptionInfo>
 						<eCH-0155:listDescriptionInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:listDescriptionShort>Gelbe Partei</eCH-0155:listDescriptionShort>
-							<eCH-0155:listDescription>Gelbe Partei</eCH-0155:listDescription>
+							<eCH-0155:listDescriptionShort>Parti jaune</eCH-0155:listDescriptionShort>
+							<eCH-0155:listDescription>Parti jaune</eCH-0155:listDescription>
 						</eCH-0155:listDescriptionInfo>
 						<eCH-0155:listDescriptionInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:listDescriptionShort>Gelbe Partei</eCH-0155:listDescriptionShort>
-							<eCH-0155:listDescription>Gelbe Partei</eCH-0155:listDescription>
+							<eCH-0155:listDescriptionShort>Partito giallo</eCH-0155:listDescriptionShort>
+							<eCH-0155:listDescription>Partito giallo</eCH-0155:listDescription>
 						</eCH-0155:listDescriptionInfo>
 						<eCH-0155:listDescriptionInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:listDescriptionShort>Gelbe Partei</eCH-0155:listDescriptionShort>
-							<eCH-0155:listDescription>Gelbe Partei</eCH-0155:listDescription>
+							<eCH-0155:listDescriptionShort>Partida melna</eCH-0155:listDescriptionShort>
+							<eCH-0155:listDescription>Partida melna</eCH-0155:listDescription>
 						</eCH-0155:listDescriptionInfo>
 					</eCH-0155:listDescription>
 					<eCH-0155:isEmptyList>false</eCH-0155:isEmptyList>
@@ -1203,18 +1203,18 @@
 						</eCH-0155:listDescriptionInfo>
 						<eCH-0155:listDescriptionInfo>
 							<eCH-0155:language>fr</eCH-0155:language>
-							<eCH-0155:listDescriptionShort>WoP</eCH-0155:listDescriptionShort>
-							<eCH-0155:listDescription>Wahlzettel ohne Parteibezeichnung</eCH-0155:listDescription>
+							<eCH-0155:listDescriptionShort>BSP</eCH-0155:listDescriptionShort>
+							<eCH-0155:listDescription>Bulletin sans dénomination de parti</eCH-0155:listDescription>
 						</eCH-0155:listDescriptionInfo>
 						<eCH-0155:listDescriptionInfo>
 							<eCH-0155:language>it</eCH-0155:language>
-							<eCH-0155:listDescriptionShort>WoP</eCH-0155:listDescriptionShort>
-							<eCH-0155:listDescription>Wahlzettel ohne Parteibezeichnung</eCH-0155:listDescription>
+							<eCH-0155:listDescriptionShort>SSP</eCH-0155:listDescriptionShort>
+							<eCH-0155:listDescription>Scheda senza denominazione di partito</eCH-0155:listDescription>
 						</eCH-0155:listDescriptionInfo>
 						<eCH-0155:listDescriptionInfo>
 							<eCH-0155:language>rm</eCH-0155:language>
-							<eCH-0155:listDescriptionShort>WoP</eCH-0155:listDescriptionShort>
-							<eCH-0155:listDescription>Wahlzettel ohne Parteibezeichnung</eCH-0155:listDescription>
+							<eCH-0155:listDescriptionShort>CSP</eCH-0155:listDescriptionShort>
+							<eCH-0155:listDescription>Cedel electoral senza denominaziun da partida</eCH-0155:listDescription>
 						</eCH-0155:listDescriptionInfo>
 					</eCH-0155:listDescription>
 					<eCH-0155:isEmptyList>true</eCH-0155:isEmptyList>

@@ -84,31 +84,31 @@
 					{
 						"actualVotingOption": "nrw_test|244ab111-a5d4-4090-bed3-79f850a27fa1",
 						"encodedVotingOption": 107,
-						"semanticInformation": "NON_BLANK|Partei 01|Partei 01|Partei 01|Partei 01",
+						"semanticInformation": "NON_BLANK|Partei 01|Parti 01|Partito 01|Partida 01",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
 						"actualVotingOption": "nrw_test|50504845-5222-4e70-8d34-f812fce04009",
 						"encodedVotingOption": 109,
-						"semanticInformation": "NON_BLANK|Partei 02|Partei 02|Partei 02|Partei 02",
+						"semanticInformation": "NON_BLANK|Partei 02|Parti 02|Partito 02|Partida 02",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
 						"actualVotingOption": "nrw_test|9ef97382-006e-4e3d-b079-1b7e53da339b",
 						"encodedVotingOption": 149,
-						"semanticInformation": "NON_BLANK|Partei 03|Partei 03|Partei 03|Partei 03",
+						"semanticInformation": "NON_BLANK|Partei 03|Parti 03|Partito 03|Partida 03",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
 						"actualVotingOption": "nrw_test|97e7687a-9ce7-4724-91bb-17396344b50c",
 						"encodedVotingOption": 163,
-						"semanticInformation": "NON_BLANK|Partei 10|Partei 10|Partei 10|Partei 10",
+						"semanticInformation": "NON_BLANK|Partei 10|Parti 10|Partito 10|Partida 10",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
 						"actualVotingOption": "nrw_test|99",
 						"encodedVotingOption": 173,
-						"semanticInformation": "BLANK|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung",
+						"semanticInformation": "BLANK|Wahlzettel ohne Parteibezeichnung|Bulletin sans dénomination de parti|Scheda senza denominazione di partito|Cedel electoral senza denominaziun da partida",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
@@ -511,31 +511,31 @@
 					{
 						"actualVotingOption": "nrw_test|244ab111-a5d4-4090-bed3-79f850a27fa1",
 						"encodedVotingOption": 107,
-						"semanticInformation": "NON_BLANK|Partei 01|Partei 01|Partei 01|Partei 01",
+						"semanticInformation": "NON_BLANK|Partei 01|Parti 01|Partito 01|Partida 01",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
 						"actualVotingOption": "nrw_test|50504845-5222-4e70-8d34-f812fce04009",
 						"encodedVotingOption": 109,
-						"semanticInformation": "NON_BLANK|Partei 02|Partei 02|Partei 02|Partei 02",
+						"semanticInformation": "NON_BLANK|Partei 02|Parti 02|Partito 02|Partida 02",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
 						"actualVotingOption": "nrw_test|9ef97382-006e-4e3d-b079-1b7e53da339b",
 						"encodedVotingOption": 149,
-						"semanticInformation": "NON_BLANK|Partei 03|Partei 03|Partei 03|Partei 03",
+						"semanticInformation": "NON_BLANK|Partei 03|Parti 03|Partito 03|Partida 03",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
 						"actualVotingOption": "nrw_test|97e7687a-9ce7-4724-91bb-17396344b50c",
 						"encodedVotingOption": 163,
-						"semanticInformation": "NON_BLANK|Partei 10|Partei 10|Partei 10|Partei 10",
+						"semanticInformation": "NON_BLANK|Partei 10|Parti 10|Partito 10|Partida 10",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
 						"actualVotingOption": "nrw_test|99",
 						"encodedVotingOption": 173,
-						"semanticInformation": "BLANK|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung",
+						"semanticInformation": "BLANK|Wahlzettel ohne Parteibezeichnung|Bulletin sans dénomination de parti|Scheda senza denominazione di partito|Cedel electoral senza denominaziun da partida",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
@@ -1251,31 +1251,31 @@
 					{
 						"actualVotingOption": "nrw_test|244ab111-a5d4-4090-bed3-79f850a27fa1",
 						"encodedVotingOption": 107,
-						"semanticInformation": "NON_BLANK|Partei 01|Partei 01|Partei 01|Partei 01",
+						"semanticInformation": "NON_BLANK|Partei 01|Parti 01|Partito 01|Partida 01",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
 						"actualVotingOption": "nrw_test|50504845-5222-4e70-8d34-f812fce04009",
 						"encodedVotingOption": 109,
-						"semanticInformation": "NON_BLANK|Partei 02|Partei 02|Partei 02|Partei 02",
+						"semanticInformation": "NON_BLANK|Partei 02|Parti 02|Partito 02|Partida 02",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
 						"actualVotingOption": "nrw_test|9ef97382-006e-4e3d-b079-1b7e53da339b",
 						"encodedVotingOption": 149,
-						"semanticInformation": "NON_BLANK|Partei 03|Partei 03|Partei 03|Partei 03",
+						"semanticInformation": "NON_BLANK|Partei 03|Parti 03|Partito 03|Partida 03",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
 						"actualVotingOption": "nrw_test|97e7687a-9ce7-4724-91bb-17396344b50c",
 						"encodedVotingOption": 163,
-						"semanticInformation": "NON_BLANK|Partei 10|Partei 10|Partei 10|Partei 10",
+						"semanticInformation": "NON_BLANK|Partei 10|Parti 10|Partito 10|Partida 10",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
 						"actualVotingOption": "nrw_test|99",
 						"encodedVotingOption": 173,
-						"semanticInformation": "BLANK|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung|Wahlzettel ohne Parteibezeichnung",
+						"semanticInformation": "BLANK|Wahlzettel ohne Parteibezeichnung|Bulletin sans dénomination de parti|Scheda senza denominazione di partito|Cedel electoral senza denominaziun da partida",
 						"correctnessInformation": "L|nrw_test"
 					},
 					{
