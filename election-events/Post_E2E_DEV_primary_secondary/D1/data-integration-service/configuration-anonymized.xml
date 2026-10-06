@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/9" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-09-29T14:28:15</config:fileDate>
+    <config:fileDate>2026-10-05T14:27:54</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -1318,7 +1318,7 @@
           </config:displayCandidateLine4>
         </config:candidate>
         <config:emptyList>
-          <config:listIdentification>641f8d10-9c47-3ac4-b076-ed4f3fe500eb</config:listIdentification>
+          <config:listIdentification>8347e2d2-a983-3ce2-8f7b-9da2659f24d6</config:listIdentification>
           <config:listIndentureNumber>99</config:listIndentureNumber>
           <config:listDescription>
             <config:listDescriptionInfo>
@@ -1344,7 +1344,7 @@
           </config:listDescription>
           <config:listOrderOfPrecedence>99</config:listOrderOfPrecedence>
           <config:emptyPosition>
-            <config:emptyPositionIdentification>37455c5c-a518-394c-a95a-bab90e424d15</config:emptyPositionIdentification>
+            <config:emptyPositionIdentification>0d89409f-6c56-3513-bfe5-fa05dcfb8cd7</config:emptyPositionIdentification>
             <config:positionOnList>1</config:positionOnList>
             <config:emptyPositionTextInfo>
               <config:positionText>
@@ -1370,7 +1370,7 @@
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
           <config:emptyPosition>
-            <config:emptyPositionIdentification>189c0832-0cc2-32ff-9313-c938d39ce766</config:emptyPositionIdentification>
+            <config:emptyPositionIdentification>6d09828e-a255-3c63-aaae-f39bd70339e4</config:emptyPositionIdentification>
             <config:positionOnList>2</config:positionOnList>
             <config:emptyPositionTextInfo>
               <config:positionText>
@@ -1396,7 +1396,7 @@
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
           <config:emptyPosition>
-            <config:emptyPositionIdentification>011548ff-7dbd-3b31-a4f8-c9b45d3cdfbf</config:emptyPositionIdentification>
+            <config:emptyPositionIdentification>8b62a95a-8021-3cab-a1bd-acb649ecdd2e</config:emptyPositionIdentification>
             <config:positionOnList>3</config:positionOnList>
             <config:emptyPositionTextInfo>
               <config:positionText>
@@ -1422,7 +1422,7 @@
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
           <config:emptyPosition>
-            <config:emptyPositionIdentification>56856bae-6227-350d-b4d4-e3c423d75bd1</config:emptyPositionIdentification>
+            <config:emptyPositionIdentification>813c074a-32de-31ec-ae17-d0ed9b632f24</config:emptyPositionIdentification>
             <config:positionOnList>4</config:positionOnList>
             <config:emptyPositionTextInfo>
               <config:positionText>
@@ -1448,7 +1448,7 @@
             </config:emptyPositionTextInfo>
           </config:emptyPosition>
           <config:emptyPosition>
-            <config:emptyPositionIdentification>a8b77f79-d43d-3cda-9ef8-353c7082aa40</config:emptyPositionIdentification>
+            <config:emptyPositionIdentification>6cc45bcd-c1a4-3b87-8843-375221f8bfa6</config:emptyPositionIdentification>
             <config:positionOnList>5</config:positionOnList>
             <config:emptyPositionTextInfo>
               <config:positionText>
@@ -1475,7 +1475,7 @@
           </config:emptyPosition>
         </config:emptyList>
         <config:writeInPosition>
-          <config:writeInPositionIdentification>ce7f57f0-b888-3ed0-9bd6-698217cdfa88</config:writeInPositionIdentification>
+          <config:writeInPositionIdentification>f6327a66-87b0-3e84-af65-17047c7a14f9</config:writeInPositionIdentification>
           <config:position>1</config:position>
           <config:returnCodeWriteInDescriptionInfo>
             <config:positionText>
@@ -1501,7 +1501,7 @@
           </config:returnCodeWriteInDescriptionInfo>
         </config:writeInPosition>
         <config:writeInPosition>
-          <config:writeInPositionIdentification>6b008d02-115a-361b-a8df-de507956729b</config:writeInPositionIdentification>
+          <config:writeInPositionIdentification>3b24e18b-9c2e-34ca-800d-644086fca1c3</config:writeInPositionIdentification>
           <config:position>2</config:position>
           <config:returnCodeWriteInDescriptionInfo>
             <config:positionText>
@@ -1527,7 +1527,7 @@
           </config:returnCodeWriteInDescriptionInfo>
         </config:writeInPosition>
         <config:writeInPosition>
-          <config:writeInPositionIdentification>e4af76cb-5c85-3a07-a1cb-c89eec0a3af7</config:writeInPositionIdentification>
+          <config:writeInPositionIdentification>7ae8fdf3-6812-3803-a088-0db217298675</config:writeInPositionIdentification>
           <config:position>3</config:position>
           <config:returnCodeWriteInDescriptionInfo>
             <config:positionText>
@@ -1553,7 +1553,7 @@
           </config:returnCodeWriteInDescriptionInfo>
         </config:writeInPosition>
         <config:writeInPosition>
-          <config:writeInPositionIdentification>3c1d73c1-6503-3e01-bbe3-644ff10b9160</config:writeInPositionIdentification>
+          <config:writeInPositionIdentification>69ab281f-2108-3067-93a3-5c7ea79d7a42</config:writeInPositionIdentification>
           <config:position>4</config:position>
           <config:returnCodeWriteInDescriptionInfo>
             <config:positionText>
@@ -1579,7 +1579,7 @@
           </config:returnCodeWriteInDescriptionInfo>
         </config:writeInPosition>
         <config:writeInPosition>
-          <config:writeInPositionIdentification>015b48e3-2a90-398a-94a2-8fd6a0ed7cb1</config:writeInPositionIdentification>
+          <config:writeInPositionIdentification>ba3c8333-4429-3740-bc70-827bb4694877</config:writeInPositionIdentification>
           <config:position>5</config:position>
           <config:returnCodeWriteInDescriptionInfo>
             <config:positionText>
@@ -2098,7 +2098,7 @@
           </config:displayCandidateLine4>
         </config:candidate>
         <config:emptyList>
-          <config:listIdentification>599ae7c2-9c46-3fa5-8fbb-372d5f279df9</config:listIdentification>
+          <config:listIdentification>aaa6210e-ac3e-3515-aa71-0e0988ccd89a</config:listIdentification>
           <config:listIndentureNumber>99</config:listIndentureNumber>
           <config:listDescription>
             <config:listDescriptionInfo>
@@ -2124,7 +2124,7 @@
           </config:listDescription>
           <config:listOrderOfPrecedence>99</config:listOrderOfPrecedence>
           <config:emptyPosition>
-            <config:emptyPositionIdentification>9c86dab1-6a2d-31a8-8084-18fd7ec012cc</config:emptyPositionIdentification>
+            <config:emptyPositionIdentification>b9913763-e959-3b67-8b1a-c272f6c64008</config:emptyPositionIdentification>
             <config:positionOnList>1</config:positionOnList>
             <config:emptyPositionTextInfo>
               <config:positionText>
@@ -2151,7 +2151,7 @@
           </config:emptyPosition>
         </config:emptyList>
         <config:writeInPosition>
-          <config:writeInPositionIdentification>f97317bc-ba1c-37d0-8ddd-59755e1dd4da</config:writeInPositionIdentification>
+          <config:writeInPositionIdentification>c0b1bff3-9eb8-361b-a954-567991807ce2</config:writeInPositionIdentification>
           <config:position>1</config:position>
           <config:returnCodeWriteInDescriptionInfo>
             <config:positionText>
@@ -2182,7 +2182,7 @@
     </config:electionGroup>
     <config:presentationGroups>
       <config:presentationGroup>
-        <config:presentationGroupIdentification>b6f508d4-37b5-309e-9d2d-84a07d219779</config:presentationGroupIdentification>
+        <config:presentationGroupIdentification>99f07969-464a-3cf7-a7c8-104b8878f389</config:presentationGroupIdentification>
         <config:presentationGroupDescriptions>
           <config:presentationGroupDescription>
             <config:language>de</config:language>
@@ -2221,7 +2221,7 @@
   </config:contest>
   <config:authorizations>
     <config:authorization>
-      <config:authorizationIdentification>db10f39d-a0c8-3692-a984-f81f9203f555</config:authorizationIdentification>
+      <config:authorizationIdentification>9ce458dc-b836-3737-9f4a-fdfde79a7f25</config:authorizationIdentification>
       <config:authorizationName>CH_Testurne1</config:authorizationName>
       <config:authorizationTest>true</config:authorizationTest>
       <config:authorizationFromDate>2023-12-06T07:00:00</config:authorizationFromDate>
@@ -2240,7 +2240,7 @@
       </config:authorizationObject>
     </config:authorization>
     <config:authorization>
-      <config:authorizationIdentification>8ac4e5dc-f643-330c-b919-ed6c685fec52</config:authorizationIdentification>
+      <config:authorizationIdentification>1f644a35-98f4-346e-8c8e-d64c497d78a2</config:authorizationIdentification>
       <config:authorizationName>CH_Testurne2</config:authorizationName>
       <config:authorizationTest>true</config:authorizationTest>
       <config:authorizationFromDate>2023-12-06T07:00:00</config:authorizationFromDate>
@@ -2259,7 +2259,7 @@
       </config:authorizationObject>
     </config:authorization>
     <config:authorization>
-      <config:authorizationIdentification>7228df42-9812-3434-a123-7af149a88672</config:authorizationIdentification>
+      <config:authorizationIdentification>a0a776b5-7866-3783-9b34-ae20e8425445</config:authorizationIdentification>
       <config:authorizationName>CH_Testurne3</config:authorizationName>
       <config:authorizationTest>true</config:authorizationTest>
       <config:authorizationFromDate>2023-12-06T07:00:00</config:authorizationFromDate>
@@ -2278,7 +2278,7 @@
       </config:authorizationObject>
     </config:authorization>
     <config:authorization>
-      <config:authorizationIdentification>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorizationIdentification>
+      <config:authorizationIdentification>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorizationIdentification>
       <config:authorizationName>CH_Testurne4</config:authorizationName>
       <config:authorizationTest>true</config:authorizationTest>
       <config:authorizationFromDate>2023-12-06T07:00:00</config:authorizationFromDate>
@@ -2300,7 +2300,7 @@
   <config:register>
     <config:voter>
       <config:voterIdentification>100001</config:voterIdentification>
-      <config:authorization>db10f39d-a0c8-3692-a984-f81f9203f555</config:authorization>
+      <config:authorization>9ce458dc-b836-3737-9f4a-fdfde79a7f25</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2312,7 +2312,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>200001</config:voterIdentification>
-      <config:authorization>8ac4e5dc-f643-330c-b919-ed6c685fec52</config:authorization>
+      <config:authorization>1f644a35-98f4-346e-8c8e-d64c497d78a2</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2324,7 +2324,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>200002</config:voterIdentification>
-      <config:authorization>8ac4e5dc-f643-330c-b919-ed6c685fec52</config:authorization>
+      <config:authorization>1f644a35-98f4-346e-8c8e-d64c497d78a2</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2336,7 +2336,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>200003</config:voterIdentification>
-      <config:authorization>8ac4e5dc-f643-330c-b919-ed6c685fec52</config:authorization>
+      <config:authorization>1f644a35-98f4-346e-8c8e-d64c497d78a2</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2348,7 +2348,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>200004</config:voterIdentification>
-      <config:authorization>8ac4e5dc-f643-330c-b919-ed6c685fec52</config:authorization>
+      <config:authorization>1f644a35-98f4-346e-8c8e-d64c497d78a2</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2360,7 +2360,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>200005</config:voterIdentification>
-      <config:authorization>8ac4e5dc-f643-330c-b919-ed6c685fec52</config:authorization>
+      <config:authorization>1f644a35-98f4-346e-8c8e-d64c497d78a2</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2372,7 +2372,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>300001</config:voterIdentification>
-      <config:authorization>7228df42-9812-3434-a123-7af149a88672</config:authorization>
+      <config:authorization>a0a776b5-7866-3783-9b34-ae20e8425445</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2384,7 +2384,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>300002</config:voterIdentification>
-      <config:authorization>7228df42-9812-3434-a123-7af149a88672</config:authorization>
+      <config:authorization>a0a776b5-7866-3783-9b34-ae20e8425445</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2396,7 +2396,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>300003</config:voterIdentification>
-      <config:authorization>7228df42-9812-3434-a123-7af149a88672</config:authorization>
+      <config:authorization>a0a776b5-7866-3783-9b34-ae20e8425445</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2408,7 +2408,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>300004</config:voterIdentification>
-      <config:authorization>7228df42-9812-3434-a123-7af149a88672</config:authorization>
+      <config:authorization>a0a776b5-7866-3783-9b34-ae20e8425445</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2420,7 +2420,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>300005</config:voterIdentification>
-      <config:authorization>7228df42-9812-3434-a123-7af149a88672</config:authorization>
+      <config:authorization>a0a776b5-7866-3783-9b34-ae20e8425445</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2432,7 +2432,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400001</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2444,7 +2444,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400002</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2456,7 +2456,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400003</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2468,7 +2468,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400004</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2480,7 +2480,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400005</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2492,7 +2492,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400006</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2504,7 +2504,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400007</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2516,7 +2516,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400008</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2528,7 +2528,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400009</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2540,7 +2540,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400010</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2552,7 +2552,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400011</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2564,7 +2564,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400012</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2576,7 +2576,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400013</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2588,7 +2588,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400014</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2600,7 +2600,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400015</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2612,7 +2612,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400016</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2624,7 +2624,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400017</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2636,7 +2636,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400018</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2648,7 +2648,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400019</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2660,7 +2660,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400020</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2672,7 +2672,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400021</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2684,7 +2684,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400022</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2696,7 +2696,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400023</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2708,7 +2708,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400024</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2720,7 +2720,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400025</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2732,7 +2732,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400026</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2744,7 +2744,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400027</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2756,7 +2756,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400028</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2768,7 +2768,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400029</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2780,7 +2780,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400030</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2792,7 +2792,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400031</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2804,7 +2804,7 @@
     </config:voter>
     <config:voter>
       <config:voterIdentification>400032</config:voterIdentification>
-      <config:authorization>50c0b461-93a0-33fb-82b7-d55d1d5423dc</config:authorization>
+      <config:authorization>16787d72-2ce7-32ae-95d4-c73bbac2784e</config:authorization>
       <config:extendedAuthenticationKeys>
         <config:extendedAuthenticationKey>
           <config:name>birthDate</config:name>
@@ -2815,10 +2815,10 @@
       <config:voterType>SWISSABROAD</config:voterType>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>KNsVDr9wx4Ecds+7nI6w6du1ZPG2bQWr4aztb5FpBWc=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>b9uM9YQKyjliLUS3UYaHl2+3Cm6WnBw9O8dT46wr3HINYDuQfxQWe5Qu021FExl6pHwEgi8vQ9EV&#13;
-g6K7fu3v/HFmdtnafjMAe6hJihrP+ahIm0txEWOwdXWA3gLe9CHiLAHMTmBArXbM+qqxicO0+zXz&#13;
-N0QXQkcgBrNRFtMCFw/VdYRb+uWwxqrWJn4qDvYQvxP/jqKrXTSpVo4FFFOtHrSxVA6P5V40aXgf&#13;
-nXrJdqZoHFRZ7q5hIaNf/gCdwkwNwMf6iP2sDXC9INxzFCqwxB7SjuXSXQK6KXO7Ke45tyLmyGo0&#13;
-5QKX7xrI+PSVGQWq2Pq81EeoScHfPOLlZbly+TRdkySnmrnl5CS+jgMrsePYA+mqj40fHbfQSKWu&#13;
-Ss8nfTH5vVTkOYnc7TGMxDEULrJh1O872goyajj988VOo7Plm1I6qlfpH9QxPjVmxfipZzOD2wwO&#13;
-MTVMR3MlS5WoIKDOmNL+UlfS4/dlx2GZREQP7SEsse/pG2fUNhNAQZz7</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>8eNnvbdyEfFB6Y+vTYpcpni1gu/KyXkGfC5xfMjcfno=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>EJ0wq8N25kz1LQUo/6KEnU9g45eDmDTPxvx1VbKwb2Q9looAewDO13pemiQEfxQLI9P/0hYAr/rK&#13;
+TC99p4SqZcaM+VRxd5J3oi6qT8BOYxNaWKqlxH68ndj0540QOyj/PP8LYEY+QlD/zdYOXOHHXYMg&#13;
+TxqOC2JmbIz4p62uD+Irs7PPvntnDFWmwmXs6ai0xBlP+jr9GTQpoVYI9AHjHzCBa1zVWKH9VSiF&#13;
+rIU4pNZe9U9AAFDf7z2bVXZRfp+gHtc2tMU38tcUAG69zyn6LunesiPYhgtE+eXWk8MU3+agfgNJ&#13;
+Ip21yTSk3ODWT7aDiCkLaPnt7EQT3MiEYhSacYLschKn6ZGl7lKSGD9/jVZa8aRZGLMw+6cxgD60&#13;
+68opUEVsPsm+LB/A57IzOBhWf4Cak5M1Acw6Vcrhgi7eWT4kEhPv1d40NU7qmmsV6NMOyZlQGe9v&#13;
+LNLR/XyiYIVtmsyX8Syhg48hNkuU0kvT3RXm31gephwqdvey6+eJkWtw</ds:SignatureValue></ds:Signature></config:configuration>
