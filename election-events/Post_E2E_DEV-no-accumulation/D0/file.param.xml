@@ -6,9 +6,9 @@
 		<evotingToDate>2027-11-25T23:00:00</evotingToDate>
 		<evotingTestBallotBoxesFromDate>2023-12-06T07:00:00</evotingTestBallotBoxesFromDate>
 		<electoralBoard>
-			<electoralBoardIdentification>Post_E2E_DEV</electoralBoardIdentification>
-			<electoralBoardName>Post_E2E_DEV</electoralBoardName>
-			<electoralBoardDescription>Post_E2E_DEV</electoralBoardDescription>
+			<electoralBoardIdentification>f6c5b046-9454-38ba-ab84-d8776e212a26</electoralBoardIdentification>
+			<electoralBoardName>EB_Post_E2E_DEV-no-accumulation</electoralBoardName>
+			<electoralBoardDescription>Electoral board Post_E2E_DEV-no-accumulation</electoralBoardDescription>
 			<electoralBoardMembers>
 				<electoralBoardMemberName>EA1</electoralBoardMemberName>
 				<electoralBoardMemberName>EA2</electoralBoardMemberName>
