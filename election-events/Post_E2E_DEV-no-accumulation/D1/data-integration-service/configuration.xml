@@ -3310,8 +3310,8 @@
           <config:returnCodeWriteInDescriptionInfo>
             <config:positionText>
               <config:language>de</config:language>
-              <config:positionTextShort>Nicht genannte Person 1</config:positionTextShort>
-              <config:positionTextLong>Nicht genannte Person 1</config:positionTextLong>
+              <config:positionTextShort>Andere wählbare Person 1</config:positionTextShort>
+              <config:positionTextLong>Andere wählbare Person 1</config:positionTextLong>
             </config:positionText>
             <config:positionText>
               <config:language>fr</config:language>
@@ -5779,10 +5779,10 @@
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>5kM78yUSVFGhztg9/R2FnWEkTcTs+QXOoGKHDtkBUNI=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>Ee+on7hF/sJeBl9Ph2UsBmADdhHfhjuw0n0iSjTs0Jm7J4e47ydAkQwRVdTi9VvZbszZ08JzsMHg&#13;
-0ak1R0XM1NJSnV0yeZlQKbr9ZmqarLd2/aGQ0sxm7PTV8Ir8RiLp9kHMb6nhT2/enxkTnTMrW/F3&#13;
-000mUlrPoZDvj9OvpDBeNhqpdcEKbfziQoSj5jij7CURcBvl8CQdwReIXc7n2l7SIHHi/tiqF62u&#13;
-O7Yrj23DaITB7rRQlR76NKM8bqIFjR82EcmOy78Orq6/m0AxCuUSlqw6QAO6mr8ViOKjAj2ZYakU&#13;
-vDMaaRGhQvNadpxb68k3sB2VuQQL30GZ0A9e/uYIxcWKo5hGCP7L4nRQX3Dka0214DFb7baH+54K&#13;
-62Ub/vuz45golWKQZOc9501wf/cYHI1CAykBbbi6HUPFyerqoFagSWgzZywjbVc8O+N7JMvI+yEx&#13;
-ikwQ+gCIIW0OxOa56Fx7eL6YniyAEgGA119aELJH97JfJ6hRUvAKMJVN</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Yn6AUmBqrKWQjtDuP+OOoPnxcY56eKvJNZJaOq9oxkI=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>XUc6NZD/xwY4NrrzCvJ0yKRQSTbiYG8iXyjKNDCWVEjBqHSHunIX10Xlq5QGhEGRPTcSd3NpGBuD&#13;
+2ugVNWMx+gpCi13rJnqTgC7OGI/2OywJnkv/1FsQ13L7y1PW9fvBeFFCA9GEZhriyjz7QwOOxpzF&#13;
+FAMhoUntPXGtOHd428o/TiS++7z5soNNiLP0E0wb0k5oWgLfnjWa057YM0PqZlVD3DXdXDaAVZYd&#13;
+Tjg1ljAY9jz8yBtlQXZXGz8h+HMMhhC28JHjV/e1qY+87PKIBans1iYwknUnWfRqMbifgNnQ73rs&#13;
+2AxRUtRWpbOjs+jxd3tvF0Vky+xOf/bDQwP7jui7KA87huqZxtNnwS/bR5PsbYopN5qq4mizEu2A&#13;
+F+WQ4B1lohcM4VD3SZttRLXtckkCzHjf0HmgnowlIPoRwaorPiydwZvFm+HVVN1cRlPaJArIi6jh&#13;
+eVdbVdTyTrQdpeOtgc/0Xbh/0fmHzpelt08MiRudlVqYc17OqwwxqzOM</ds:SignatureValue></ds:Signature></config:configuration>

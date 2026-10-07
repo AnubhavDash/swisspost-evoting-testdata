@@ -1480,8 +1480,8 @@
           <config:returnCodeWriteInDescriptionInfo>
             <config:positionText>
               <config:language>de</config:language>
-              <config:positionTextShort>Nicht genannte Person 1</config:positionTextShort>
-              <config:positionTextLong>Nicht genannte Person 1</config:positionTextLong>
+              <config:positionTextShort>Andere wählbare Person 1</config:positionTextShort>
+              <config:positionTextLong>Andere wählbare Person 1</config:positionTextLong>
             </config:positionText>
             <config:positionText>
               <config:language>fr</config:language>
@@ -1506,8 +1506,8 @@
           <config:returnCodeWriteInDescriptionInfo>
             <config:positionText>
               <config:language>de</config:language>
-              <config:positionTextShort>Nicht genannte Person 2</config:positionTextShort>
-              <config:positionTextLong>Nicht genannte Person 2</config:positionTextLong>
+              <config:positionTextShort>Andere wählbare Person 2</config:positionTextShort>
+              <config:positionTextLong>Andere wählbare Person 2</config:positionTextLong>
             </config:positionText>
             <config:positionText>
               <config:language>fr</config:language>
@@ -1532,8 +1532,8 @@
           <config:returnCodeWriteInDescriptionInfo>
             <config:positionText>
               <config:language>de</config:language>
-              <config:positionTextShort>Nicht genannte Person 3</config:positionTextShort>
-              <config:positionTextLong>Nicht genannte Person 3</config:positionTextLong>
+              <config:positionTextShort>Andere wählbare Person 3</config:positionTextShort>
+              <config:positionTextLong>Andere wählbare Person 3</config:positionTextLong>
             </config:positionText>
             <config:positionText>
               <config:language>fr</config:language>
@@ -1558,8 +1558,8 @@
           <config:returnCodeWriteInDescriptionInfo>
             <config:positionText>
               <config:language>de</config:language>
-              <config:positionTextShort>Nicht genannte Person 4</config:positionTextShort>
-              <config:positionTextLong>Nicht genannte Person 4</config:positionTextLong>
+              <config:positionTextShort>Andere wählbare Person 4</config:positionTextShort>
+              <config:positionTextLong>Andere wählbare Person 4</config:positionTextLong>
             </config:positionText>
             <config:positionText>
               <config:language>fr</config:language>
@@ -1584,8 +1584,8 @@
           <config:returnCodeWriteInDescriptionInfo>
             <config:positionText>
               <config:language>de</config:language>
-              <config:positionTextShort>Nicht genannte Person 5</config:positionTextShort>
-              <config:positionTextLong>Nicht genannte Person 5</config:positionTextLong>
+              <config:positionTextShort>Andere wählbare Person 5</config:positionTextShort>
+              <config:positionTextLong>Andere wählbare Person 5</config:positionTextLong>
             </config:positionText>
             <config:positionText>
               <config:language>fr</config:language>
@@ -2156,8 +2156,8 @@
           <config:returnCodeWriteInDescriptionInfo>
             <config:positionText>
               <config:language>de</config:language>
-              <config:positionTextShort>Nicht genannte Person 1</config:positionTextShort>
-              <config:positionTextLong>Nicht genannte Person 1</config:positionTextLong>
+              <config:positionTextShort>Andere wählbare Person 1</config:positionTextShort>
+              <config:positionTextLong>Andere wählbare Person 1</config:positionTextLong>
             </config:positionText>
             <config:positionText>
               <config:language>fr</config:language>
@@ -4105,10 +4105,10 @@
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>N7cFeulxdwYwK99n0MPgANeqsJ0l9yUOD8TKkDpgWq8=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>h6ENSyfl0zx430hOIsiEDD921gBBVJVL3s5fEHd+NXeat4phSVo0MWZcIR7tx6aapVLdGZy8RUyv&#13;
-E6CM5APaPhuGOo5nE1YUHqNnKmcgfDFe7vPHguADah4Tqg3GVqYvfmtyZFzy7yZ54zfpq5geljpB&#13;
-pSHFid/obspDISqASSvPqhy2REeTmdDByzKYZsS2aPSliJNSsxylMvwUGURKMhe138qY/mA/VXgN&#13;
-eViqDPYshVAr++8bcKXXghsWp4276lEwLwzf0vHE7LvmdbHNssruijC8b3YnZpcWYPj730TyOpSs&#13;
-kOxqNxxgoloSNZldoJhvQmX6pjbib8SBJZ7w5E1YD13zK3kcH1aESOybvqynqfb13eIVVRFJZxXR&#13;
-LDuLufNbTdAXdSxV9HzrKp8+WgAdBKZlApKbmSQ74aE4iNGmmlv9jxj48yw6VPWPu41olQJTfjZ2&#13;
-MWZLwCknYhwC2gRxOAtFx2Ki7Fq4rJ1LS5FBmbSdAkb/jmAacvvi8JtT</ds:SignatureValue></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>6GjA73ELQmw/HtspccBqI/aRtwJ58JE+8hxKv8Lt/Tk=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>BAucTsna82WhdmT+CpjKeIZAEit1D3vOia1tCrtqe2ZjfcJeyY/iAavWCUK/2N41rsR30nKT1hDC&#13;
+fzVWekt2b0t0HBJ5PbYTWeM9JVygH8f8Ml7xu1llBs102p10g1cI3FXNX6m5WuBxVIDmVrN/oLA4&#13;
+H6y+VcBz2kcqWX96u/qVpckZ+LILpk+p17IfcJNCqDvdiHJdTr61sQrZaPGB/otlILMUf1kgBTdG&#13;
+AhsDQ3zgyzk30zIDk611KimZpZj1dNlIVGieHnQvuVEFh18mQrgN0np3rnb6+vjUjOvOhzr4mdFG&#13;
+t2PTJUmY2e60bKzJlO0RABfsT/i76Dpabz/94v/qjkSb0o6bpfmGwgPcvWPkXxC9oJhPSrfHsK5x&#13;
+VO2WRssAsZsteu2YR7TOusPyJB5UkkgJ4AOI/pgMxgmaQdxWUCeF1nUygjxAIFN9DrAun7q99ecr&#13;
+3LtfZZIIYLqGg1jHoPgeQ5rmgTxJd+2dF91W2s5E8va71VWZsTauTYOu</ds:SignatureValue></ds:Signature></config:configuration>
