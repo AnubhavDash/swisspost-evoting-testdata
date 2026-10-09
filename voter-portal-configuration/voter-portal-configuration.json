@@ -3,6 +3,7 @@
     "contestsCapabilities": {
         "writeIns": true
     },
+    "optionalCandidateSortModes": ["position", "alphabetical"],
     "landingPageRedirectUrl": "https://demo.evoting.ch",
     "requestTimeout": {
         "authenticateVoter": 30000,
