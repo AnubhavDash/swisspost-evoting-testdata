@@ -1,5 +1,14 @@
 # Changelog
 
+## Release 1.6.2
+
+Release 1.6.2 contains the following changes:
+
+* Corrected the write-in length boundary test cases.
+* Updated tools.
+* Minor alignments of test data.
+* Added documentation of the election event phases and datasets (see [election-events/README.md](election-events/README.md)).
+
 ## Release 1.6.1
 
 Release 1.6.1 contains the following changes:
