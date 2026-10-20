@@ -7,7 +7,7 @@
 
 	<groupId>ch.post.it.evoting</groupId>
 	<artifactId>testdata</artifactId>
-	<version>1.6.1.1-b8</version>
+	<version>1.6.2.0-RC3</version>
 	<name>testdata</name>
 	<packaging>pom</packaging>
 
