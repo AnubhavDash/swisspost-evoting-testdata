@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?><config:configuration xmlns:config="http://www.evoting.ch/xmlns/config/9" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
   <config:header>
-    <config:fileDate>2026-10-20T11:54:14</config:fileDate>
+    <config:fileDate>2026-10-21T10:27:00</config:fileDate>
     <config:voterTotal>43</config:voterTotal>
   </config:header>
   <config:contest>
@@ -5845,10 +5845,10 @@
       </config:person>
     </config:voter>
   </config:register>
-<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Bqd8CLACVMbn1TrV12XA9uGdEpenX87zj/JoY3mGwK4=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>QkyEWna4HTjAkjb9/YEupuQ+85AKcIMdZQ505YHShWzilfUYWZIMKJzluyzh4ubWUtJH107K/lhz&#13;
-5jHkGoL/ePWHJhLNjGy/sZALKr6UaXPkPpt550jkiti1gtCVHk5gaJcEsg69AgIEP9troVIOcakf&#13;
-6GknZtHucNF4o/VNieVABGShleOi+OpSOmFWZ34oIRVnhVz3fDfjDwMwZqtIJtCuel/xCBEIkBVG&#13;
-MPmjvNLSvq2nQpMhdDI6XB9KQ9Yh2Vy+QwRrLUOoCK8qIY6CXi+zARJUe3uZosZaS4l19/oJ73hG&#13;
-vOjvSptTIDsQX42rx4NMrZCKlfmzkK6iFObDyn6BXyTKWBRY+NqkemMxn/bSNLRIbUTpjNiS0qE7&#13;
-xx0C8xO6p/RRto6DZzQENr0xxovsx/Izyb1HF5e21vzfyY/vQ1oHaI1k0j63qgmqT1kU3AL0//GF&#13;
-MB4YohIL2LrMLPbCU8NvivfOdhoductPEe1KFTnP58VEm9bCKBSr+5CM</ds:SignatureValue><ds:KeyInfo><ds:X509Data><ds:X509SubjectName>CN=canton</ds:X509SubjectName><ds:X509IssuerSerial><ds:X509IssuerName>ST=Neuchâtel,L=Neuchatel,O=DT_NE_20240308_TT01,C=CH,CN=canton</ds:X509IssuerName><ds:X509SerialNumber>791883544849400226575062454170330008221178130290</ds:X509SerialNumber></ds:X509IssuerSerial></ds:X509Data></ds:KeyInfo></ds:Signature></config:configuration>
+<ds:Signature><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2007/05/xmldsig-more#rsa-pss"/><ds:Reference URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>heYranu1aP7vupYdL3HfAGtvw4QI6874nMv/kMg6s08=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>UozoiFSUbKixaA5cacbQ1wgkAMpF0EPK9O7KnX5GP3ThSO2dcNDPVYZ25fFMENXbwQJMmpZ/31nw&#13;
+GJl+nfubLPJ7ieWeAH16KA7fkeCy256LerYnHelTRcnXHFoDXt05hP+iBmYUq1g9c+/r90326NkX&#13;
+l+kNYmxa98NRHWuNcUubETZ6H1eDjaiLjTjPNs6GE8RIAy1DaBm7pHo3p4xGH+ouj2DOaeg5pPDC&#13;
+wNickPyYWupwxtxyv1ZUhe+4AYpAhmvlH/+dfFxRGA7phAfos8nChOiLAUjXJRKLyDLTOE1C8dc3&#13;
+1T/4B9BDMhR0SJXlQclRIT/LHYk3C6CnqJNTbxgGF2aoGIpYUhE9jA94Pbbt37a1WQj6e7Y1X8WH&#13;
++2r2pArpQC4SYINOOhFMo72CBg496bI0oIJGCZuzA0qc5Wrn0HiNGEaK4/C0qr3dxOsaQwsGbp6k&#13;
+z6pNOJsTeH6eZTN+crLJTwoI91/uvhqaw8HVd0gIb2Iieh5l7yUjKTAO</ds:SignatureValue><ds:KeyInfo><ds:X509Data><ds:X509SubjectName>CN=canton</ds:X509SubjectName><ds:X509IssuerSerial><ds:X509IssuerName>ST=Neuchâtel,L=Neuchatel,O=DT_NE_20240308_TT01,C=CH,CN=canton</ds:X509IssuerName><ds:X509SerialNumber>791883544849400226575062454170330008221178130290</ds:X509SerialNumber></ds:X509IssuerSerial></ds:X509Data></ds:KeyInfo></ds:Signature></config:configuration>
