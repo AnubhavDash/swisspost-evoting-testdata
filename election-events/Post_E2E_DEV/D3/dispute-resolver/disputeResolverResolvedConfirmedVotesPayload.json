@@ -1,98 +1,88 @@
 {
-	"electionEventId": "31D7BBB0C16C423EC1328475874F017E",
+	"electionEventId": "0C4CA2D6978F0906B1FEB4DB434C57AA",
 	"resolvedConfirmedVotes": [
 		{
-			"verificationCardId": "11A51842A42159B34606624073BFF034",
-			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"verificationCardId": "0663DC4F6DB39FCBF63DE0E7D5803616",
+			"verificationCardSetId": "847353B1BD51701BC1B301B542BC23F8",
 			"hashedLongVoteCastReturnCodeShares": [
-				"NTf7KbghOtbd0LWRKNgFAuK0yLOJOhgYnoDkyBbCztI=",
-				"s6/PR4+7RkIOaqQkictr0900WIjKt0CosZPXhnooGdc=",
-				"7dUG5GdPQ4bUXb1//wIlClw5+eplqdGD0G+0UizXPFw=",
-				"ofyNW0binuhsLlctx2HQG3HwlJdNwA5Ky2paLesHfbs="
+				"8auv8en0A65ULtotwewPnQi19EGdK1VmKgNOCKYU5n0=",
+				"jHahsbuV6peJnmqwEfe4qZGgS9jSU+PffJK4t/TzLdM=",
+				"2MYSh+zaEP8zR4Efi+JnKiVQozV0zLtVHJGvf4lQcyI=",
+				"0vPgTDEFWGONlmsE9TG+bb9vDhQqdLq276uUgnJHGC0="
 			]
 		},
 		{
-			"verificationCardId": "1551506018DC6FE134A3905E6B8E3680",
-			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"verificationCardId": "11F40CF7DB965E238C1F8A2F098D1EC0",
+			"verificationCardSetId": "04FAA331A4E99BCF56859641D4043885",
 			"hashedLongVoteCastReturnCodeShares": [
-				"E4hY0UHV46iRz5xciHfqfd09Hg4D76bWbt1CKzfyBRI=",
-				"aLMd8RJCT6Ni5Ez3pDE2DEAmuT+nXRkCSXHpgYkzRJA=",
-				"KD+sjJcUUwfYv7zkU9N2Q0GrkRvqWELy8GHwDYgRAfI=",
-				"hO7DcGeRDRU6nGtc+Ja1TXEWsLE1F9+BFliSsSuK1YQ="
+				"UQ9l3asJq556DdeGZf8mpAO/X8l9H9tb+RBL8R0yt3c=",
+				"fk2pRQj9YrJfJaLBJ8NjVvTWHJ2IVru3wMF4V5QDH/Q=",
+				"CCRPETg9rSqdKzlHkS5GTlYqlIhHmG8+mxw1Hu/WVIk=",
+				"Sfr5L0k2GuvR2t5Pg7QXjyHYAINNtdUvk8+fod/ptdI="
 			]
 		},
 		{
-			"verificationCardId": "1939C60F6B9D76F3D4FBB0D8AD9BF423",
-			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"verificationCardId": "1BE8FD5790012697BCD1D6DFD233B9A7",
+			"verificationCardSetId": "04FAA331A4E99BCF56859641D4043885",
 			"hashedLongVoteCastReturnCodeShares": [
-				"ZBPcDe/w0lWX/Mtqa+eQ7OomUPSBSjjjwiFtlf3cz3o=",
-				"oyapp5gqjEEVKsBZehMw12VDbz7Vd4fyef3TE9LfpMg=",
-				"0hFI1jjWSbFJPq6ShVaVpzrSla3pp6CCUVmVoAXiAjU=",
-				"WxekVvr5xMZ+9npYGt5wt4PSs9tVp/U16YP7omU8AUY="
+				"zRqg1W/uQ0rQigWSXmjeX1sgGjFLXhEErGqsGFjtgYY=",
+				"Gsiwm3De6/HDgw1JZToZesX7WwGEIIx3ux8xf4h/+34=",
+				"QVkVL1pD8FUqb5d+7zQehlVOTmaM8rcSz2HzO59Qdus=",
+				"kJyQXUKbUp2maU/+OOonp8zAWWM33FU1MPJZPw2966M="
 			]
 		},
 		{
-			"verificationCardId": "32700C8A067C4C406A5ACE06D711B13B",
-			"verificationCardSetId": "71120C400FA3FC1AFD2DB032EC8DFA43",
+			"verificationCardId": "27260AE7894E904F629CCD587A99B3D1",
+			"verificationCardSetId": "A476D6E60DDC4BDB97D58CD95AB09A29",
 			"hashedLongVoteCastReturnCodeShares": [
-				"YBtAsS5demLL+A9tcaZOJ4uviLOrY9hGEk/NvIbthL8=",
-				"HUXKrcgqpSr/ms9qlhTUvM/lVwWj6RBPD+lf9m4TMUs=",
-				"pRP38DdHrQwXnncFmFLlyXXYMwRSYpF3lMY36uvntuo=",
-				"QxZl1Mr87bYyrTkKLjMQ44y9HRjYIIhOewyXJdboonI="
+				"RaSTbB5K4Z4OFimvpsDT8AzDwXl1ONfH4CdD0c91ODo=",
+				"notK/RqxdwKZNjfpsTOqBlvdIW3JOTojKUDtj+kleXM=",
+				"jnY6jLIVpmfL8UQNghdiXTXptMRMqThwNd2Q9w+dZrc=",
+				"sN8PnDN15Vpyctb6ylhoQrYs0xtofWIl+sxghcyte0s="
 			]
 		},
 		{
-			"verificationCardId": "52AAE26BD1BDB6A16C256C52D3A05B7D",
-			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"verificationCardId": "3236C188CD9DFD9099D85713EB6D48FF",
+			"verificationCardSetId": "847353B1BD51701BC1B301B542BC23F8",
 			"hashedLongVoteCastReturnCodeShares": [
-				"3yFNdXwrPx8i9or7MN2YqMsXC/8tU/l9RIwwpq8g5YQ=",
-				"ppplo1ZF5G9oX/Q75zPXPAG/O3uq1TZH4b9LnGjtC8o=",
-				"oPd4SAzP6O+qU000wlmU4VF/PIOJLy1X38Sc1JqSJ/A=",
-				"s49YWLDTLYykKwACgALCr6iDHdKjmir9u1vrKJuJKmE="
+				"AFrd/gP0WAGBts/mknZSAKrsRlkKFDcMPsUr+bsoGuE=",
+				"7d+chOSoXjvdR3Y8KJwnZnmll4IKJdBYIlRDSjkf7ks=",
+				"i7KtWqS0eYUu3U4s6pKjQj3HqE/TKrEPB41N4Yt1eF8=",
+				"KCDo42A4lHBa3wXzw+VNVETuU0LtQVYpCi3w/QIscbM="
 			]
 		},
 		{
-			"verificationCardId": "571F547A95A93EF3285D7E7E83B7F65D",
-			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"verificationCardId": "5490FEA004DF89AEF96726D8D087E818",
+			"verificationCardSetId": "04FAA331A4E99BCF56859641D4043885",
 			"hashedLongVoteCastReturnCodeShares": [
-				"Ern3m9ZvqCRxhQQaB3I1EXnsu6+bDhXCuuztbzqyfVs=",
-				"nH6pvRpQFzal3KRVHpgtMtaHMDQEvhsdJ374ufKQ4Hk=",
-				"YFBz/hyQwITfQD4b8gU+549M0+JDbrwHszMt4/6gof8=",
-				"4sTUyNETmDuuhBmFb4uHCHjLviwqM/PWpd1DO1ZwTnc="
+				"zkX6wAulPVjWAyDIFGsKYWnh4qalmDp84/QfWy95WvU=",
+				"uzkSD6e/7WRZf/NGfDfi4OurJzeJ0a3jKnFqcniik9M=",
+				"zJt7FGieHvJR5SCF8zyh2rnlX+27pWDgEZ9JkO09JKE=",
+				"fTVUQe0t+3NXUw2RVSex3/MmlHfa4gimhUn8gHkkDsw="
 			]
 		},
 		{
-			"verificationCardId": "75A133478E3617F96142EE383D920B27",
-			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"verificationCardId": "94EFD62C822F8F95C6AD52880207B7B3",
+			"verificationCardSetId": "391F334198A22796125AF7EF21D9A69E",
 			"hashedLongVoteCastReturnCodeShares": [
-				"sBpHqcafQOB7IWenFE/WCC2/POv1fHJE5AnrX8bbuOA=",
-				"o56pIKsNDa1eATRXCdMU5hJi/tXZu2Z6o6lfpb8qZ8Q=",
-				"cKKofH5ob+79ymQ/ykWY82w8laAiDrzZGZbrlOaRFkQ=",
-				"YZ5rONC5e0IVR921ghlVIll56Sc426sGXrFA8xTUmzg="
+				"S9/Dyy1VEqpyT48Vfs6Yn93gqKR2nRAqONWJce5sKE0=",
+				"sVSUnwCr41eeB2fBW0KxzZAJPed8ogccDLHf4SALSVk=",
+				"o9Q1C/tFwGq5QkSktlJT/PcyYQSg5qlo25pNS1Xyffs=",
+				"ZKtLv8Qr/vqLrOB10DcfCSSUc1Q3gwmzdbouUkYJzP0="
 			]
 		},
 		{
-			"verificationCardId": "8BB7835A7ADC363748949BCF91A71BCD",
-			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
+			"verificationCardId": "F5FD4D4332633A7249236772017B2BF0",
+			"verificationCardSetId": "04FAA331A4E99BCF56859641D4043885",
 			"hashedLongVoteCastReturnCodeShares": [
-				"pY8ZqsQ1N9HWfO+UgugmuiNI1t9pPq24OCY7qQJEXCw=",
-				"pTU7On++9tafQ5nxh0tmtHY+HmLEBrLBld3PB44fLOc=",
-				"4k7XNCv1Hi/kvTfQrGvQV/RXQ/vNq5dmVxx56yrTfa0=",
-				"BDuBIjNLPse4NXoDhNs0CWzGUBuI6eLiPbnDebcOj2E="
-			]
-		},
-		{
-			"verificationCardId": "ABEFF50BE4A956F3413FFA55FF4114DE",
-			"verificationCardSetId": "09BB13D2990B2479E466A4EF93CE11B0",
-			"hashedLongVoteCastReturnCodeShares": [
-				"VMnh7lozpF3emEbsSSXZfxoaqMUeo5UBWjoIi4HUuQo=",
-				"SNsR3RVZAazBdQKJyCXSUDhiZtmKLtZM28jo8Xgj4Es=",
-				"AWcv2fvjEgk6sSZonFOYnPZUazAng9w9Rga8BbRs4kY=",
-				"CmdCdXkmq6Wps88TO/UKglX8C/Ak9NU5aN3Vd7/fZU8="
+				"gfuvkGfMVufummd8IhvNzpSykJC4ifk9oI4FfC5jMK8=",
+				"y+NKMsuYAy5hM/ZdW88SNjYtw5BSCl9dHTA1EwNdGWA=",
+				"KG+6Qtl+rmlVw75aPAr5rkBIGs+HatsWXkV8MYO/9Js=",
+				"wSnosHhWCNCrdlCeJGNwenBx8X87xTx+vNSGTFx1PXQ="
 			]
 		}
 	],
 	"signature": {
-		"signatureContents": "WLI0A258MbNPPHDI7CpO3dfu2HJcRoN/MYbxky8+1VfswWXRCYCnw1UeQYnfuaDsyDM0UzhZL07RwH6vWiXRIobGSm0Pjh8rXdhgAuxBHWCtCvfgU/keqNX+vAA7T9zxWgDlffE6cJ27PLmBpR2CKrxlbOwr1UkbiWnFWolwj2amMJtZXP/yrQ3uaV82oF8Bb6sUmuSD7GSWz13J9rLbnAAjfWX6mqwcq29vAC2wYSqa49DZa9IbZf6nqguJlX/K+gxttUwAx3//BRfVEpncGiXqGhgVGSnnKyaxucSbAlW6L8/ZaEYtiVcv2+2nb5WTWp5vCvT2TvQ/PMRcO7h4806eH/ps5IzHZX4dWkbqbsiUR1Rpnw58bihaanGSFTzLJtU3S3ajulP5RgQQjgag94mrn4ZpoipXtL0mXgt8zCIXgP5IHzFebiGpPMres0wPDw0v8e+KaeCyGfT7KEDyMBXIGZ04TvXP/uCliT+xUNKjI39KGXPmQJKptP35zqwN"
+		"signatureContents": "meC3H5HDPYRF6ttV+2T0DTybLX5N/l/1qxTA0Lpmg7G8Xc+/iCADxnmpJD928mXvMOGGm5qCcN2mOr96/JeDgIHxjeifkdLRgemayvoaiujAu97Nm56MEPMad0b9kKlc0Zxsca2idUcUFomt+rWkTp45CRVvBFJdoLfo3BBLrnf0uA6Kmd5wqLIaGeOfc1PBTuLPUXE06QVZ59IGyU8/iRi0NN/S03ZvH566xaTbFeBYeKGUBY9iEGXLrMK4cCCOIcfO+Nn+cJfacEBKfPLH6BnvZjvqHVq50il4xK9GNc3bwJUbsPGr4CkbFJUhri+Mz5fWBka90dEPm0jIVObdNE73TfVw+TpF0ht+LMCFR2V1a5dB/yk7oq2XKByZd6QZn1mCSurJxA1eSlzXSrplvz0PcL37xFYpKGHEGBCV1J+gjKLwKkemkwhPgtX2wqy8RB4megYftzeSfWwWhjmO+zZ035+0Mv0a4Zy1iPIZj84dYWMzyM2IqEJQoR/iAuUP"
 	}
 }
