@@ -31,7 +31,7 @@ This repository is used by various applications during their build process to va
 | System Specification   | [System Specification](https://gitlab.com/swisspost-evoting/e-voting/e-voting-documentation/-/blob/master/System/System_Specification.pdf?ref_type=heads)     |
 | Verifier Specification | [Verifier Specification](https://gitlab.com/swisspost-evoting/e-voting/e-voting-documentation/-/blob/master/System/Verifier_Specification.pdf?ref_type=heads) |
 | Architecture Document  | [Architecture Document](https://gitlab.com/swisspost-evoting/e-voting/e-voting-documentation/-/blob/master/System/SwissPost_Voting_System_architecture_document.pdf?ref_type=heads)   |
-| evoting-e2e-dev        | [evoting-e2e-dev](https://gitlab.com/swisspost-evoting/e-voting/evoting-e2e-dev)               |
+| e-voting-infrastructure | [e-voting-infrastructure](https://gitlab.com/swisspost-evoting/e-voting/e-voting-infrastructure) |
 
 ## Contributing
 
